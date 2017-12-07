@@ -1,3 +1,7 @@
-Welcome to the Apache-Spark-Stand-alone-Cluster-and-GraphFrames wiki!
+### Introduction : why do I need a standalone spark cluster?
 
-test 
+
+### Installing Spark-related Stuffs to get the first "pi" result 
+
+
+### Now All Set for sparking the Universe 
