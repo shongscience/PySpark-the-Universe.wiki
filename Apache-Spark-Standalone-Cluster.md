@@ -52,7 +52,7 @@ My hadoop version is a stable release of 2.8.x.
 untar the binary and copy them to /usr/local/hadoop
 ```bash
 cd ~/Downloads/
-tar -xzvf ~/Downloads/
+tar -xzvf hadoop-2.8.3.tar.gz
 sudo mv hadoop-2.8.3 /usr/local/hadoop
 ```
 
