@@ -1,16 +1,20 @@
-### Spark Standalone Cluster at a research institute 
+### a private standalone Hadoop/Spark Cluster with a couple of data/slave nodes  
 
-Cluster crews thankfully install and manage a spark standalone cluster. I can save my research fund by domesticizing most calculation costs. 
+I have set up a single-node hadoop/spark cluster on my iMac. But I realize that recent iMacs are quite horrible for scientific calculations, which require a couple of days at a full-throttle on cpus. Hey, apple! your recent iMac sucks in hardware stability and integrity. 
 
-### Installing Spark-related Stuffs to get the first "pi" result 
-
-Though the cluster crews can handle 
-
-* Brew Java, Scala, and Spark 
-* Install Anaconda for pyspark and Jupyter notebook
-
-simple and easy to launch the local spark mode. 
+So... I need to buy a couple of linux machines as slaves. My iMac still works as a master/name node. 
 
 
+### Installing Hadoop/Spark/PySpark on Mac and PC/ubuntu
 
-### Now All Set for sparking the Universe 
+There are many blogs for Spark/Hadoop settings using a couple of machines. 
+
+1. install java and hadoop  
+
+2. install scala and spark 
+
+3. install anaconda and pyspark 
+
+
+### Now set up an AWS account for larger calculations beyond the capability of a small standalone cluster 
+
