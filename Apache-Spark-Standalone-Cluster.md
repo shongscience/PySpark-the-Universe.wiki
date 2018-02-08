@@ -23,19 +23,19 @@ My working ubuntu version is 16.04.3
 
 To get started, we'll update our package list:
 
-```{r, engine='bash', count_lines}
+```bash
 sudo apt-get update
 ```
 
 Next, we'll install OpenJDK, the default Java Development Kit on Ubuntu 16.04.
 
-```{r, engine='bash', count_lines}
+```bash
 sudo apt-get install default-jdk
 ```
 
 Once the installation is complete, let's check the version.
 
-```{r, engine='bash', count_lines}
+```bash
 $ java -version
 Output
 openjdk version "1.8.xxxxx"
