@@ -5,19 +5,12 @@ I have set up a single-node hadoop/spark cluster on my iMac. But I realize that 
 So... I need to buy a couple of linux machines as slaves. My iMac still works as a master/name node. 
 
 
-## Installing Hadoop/Spark/PySpark on Mac and PC/ubuntu
-
-There are many blogs for Spark/Hadoop settings using a couple of machines. 
-
-1. install java and hadoop  
-
-2. install scala and spark 
-
-3. install anaconda and pyspark 
-
-### Install java/hadoop/scala/spark on pc/ubuntu
+## Installing Hadoop/Spark/PySpark on PC/ubuntu
 
 My working ubuntu version is 16.04.3.
+
+### Install java and hadoop
+
 
 I followed [this link](https://www.digitalocean.com/community/tutorials/how-to-install-hadoop-in-stand-alone-mode-on-ubuntu-16-04)
 
@@ -93,6 +86,14 @@ export JAVA_HOME=$(readlink -f /usr/bin/java | sed "s:bin/java::")
 
 
 how ?
+
+
+### Install scala and spark 
+
+
+
+### Install anaconda and pyspark
+
 
 
 
