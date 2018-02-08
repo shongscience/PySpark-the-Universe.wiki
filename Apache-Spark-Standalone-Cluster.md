@@ -21,7 +21,10 @@ There are many blogs for Spark/Hadoop settings using a couple of machines.
 
 To get started, we'll update our package list:
 
+```
 sudo apt-get update
+```
+
 Next, we'll install OpenJDK, the default Java Development Kit on Ubuntu 16.04.
 
 sudo apt-get install default-jdk
