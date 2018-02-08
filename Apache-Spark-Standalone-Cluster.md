@@ -36,8 +36,7 @@ sudo apt-get install default-jdk
 Once the installation is complete, let's check the version.
 
 ```bash
-$ java -version
-Output
+java -version
 openjdk version "1.8.xxxxx"
 OpenJDK Runtime Environment (build xxxxxx)
 OpenJDK 64-Bit Server VM (build xxxxxx, mixed mode)
