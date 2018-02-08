@@ -90,6 +90,18 @@ how ?
 
 ### Install scala and spark 
 
+scala versioni 2.11.11 
+
+```bash
+$ cd ~/Downloads/
+$ sudo wget www.scala-lang.org/files/archive/scala-2.11.11.deb
+$ sudo dpkg -i scala-2.11.11.deb
+```
+
+
+spark version 2.1.1 
+
+
 
 
 ### Install anaconda and pyspark
