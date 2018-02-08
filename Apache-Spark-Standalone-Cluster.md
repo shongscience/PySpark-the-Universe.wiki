@@ -102,7 +102,7 @@ $ sudo dpkg -i scala-2.11.11.deb
 
 spark version 2.1.1 
 
-
+spark repository : [https://spark.apache.org/downloads.html](https://spark.apache.org/downloads.html)
 
 
 ### Install anaconda and pyspark
