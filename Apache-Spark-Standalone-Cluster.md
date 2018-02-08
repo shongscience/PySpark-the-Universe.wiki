@@ -15,11 +15,11 @@ There are many blogs for Spark/Hadoop settings using a couple of machines.
 
 3. install anaconda and pyspark 
 
-#### Install java/hadoop/scala/spark on pc/ubuntu
+### Install java/hadoop/scala/spark on pc/ubuntu
 
 My working ubuntu version is 16.04.3
 
-1. install java
+#### install java
 
 To get started, we'll update our package list:
 
@@ -43,6 +43,18 @@ OpenJDK 64-Bit Server VM (build xxxxxx, mixed mode)
 ```
 
 This output verifies that OpenJDK has been successfully installed.
+
+
+#### install hadoop
+
+My hadoop version is a stable release of 2.8.x. 
+
+untar the binary and copy them to /usr/local/hadoop
+```bash
+cd ~/Downloads/
+tar -xzvf ~/Downloads/
+sudo mv hadoop-2.8.3 /usr/local/hadoop
+```
 
 
 
