@@ -59,9 +59,7 @@ cd ~/Downloads/
 tar -xzvf hadoop-2.8.3.tar.gz
 sudo mv hadoop-2.8.3 /usr/local/hadoop
 ```
-#### Configure hadoop settings
-
-1. java home 
+#### Configure JAVA_HOME for hadoop
 
 find out where the java home is :
 
@@ -91,9 +89,12 @@ export JAVA_HOME=$(readlink -f /usr/bin/java | sed "s:bin/java::")
 ```
 
 
-2. add this as a data node to the iMac's name node
+#### Add this as a data node to the iMac's name node
+
 
 how ?
+
+
 
 ## Now set up an AWS account for larger calculations beyond the capability of a small standalone cluster 
 
