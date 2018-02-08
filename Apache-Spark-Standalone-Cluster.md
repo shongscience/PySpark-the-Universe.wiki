@@ -105,6 +105,13 @@ spark version 2.1.1
 spark repository : [https://spark.apache.org/downloads.html](https://spark.apache.org/downloads.html)
 
 
+```bash
+$ cd ~/Downloads/
+$ tar -xzvf spark-2.1.1-bin-hadoop2.7.tgz
+$ sudo mv hadoop-2.8.3 /usr/local/spark
+```
+
+
 ### Install anaconda and pyspark
 
 
