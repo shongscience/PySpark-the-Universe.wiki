@@ -19,21 +19,22 @@ I followed [this link](https://www.digitalocean.com/community/tutorials/how-to-i
 To get started, we'll update our package list:
 
 ```bash
-sudo apt-get update
-sudo apt-get install vim
+$ sudo apt-get update
+$ sudo apt-get install vim
+$ sudo apt-get install git
 ```
 
 
 Next, we'll install OpenJDK, the default Java Development Kit on Ubuntu 16.04.
 
 ```bash
-sudo apt-get install default-jdk
+$ sudo apt-get install default-jdk
 ```
 
 Once the installation is complete, let's check the version.
 
 ```bash
-java -version
+$ java -version
 openjdk version "1.8.xxxxx"
 OpenJDK Runtime Environment (build xxxxxx)
 OpenJDK 64-Bit Server VM (build xxxxxx, mixed mode)
@@ -48,23 +49,23 @@ My hadoop version is a stable release of 2.8.3 ([hadoop site](http://hadoop.apac
 
 untar the binary and copy them to /usr/local/hadoop
 ```bash
-cd ~/Downloads/
-tar -xzvf hadoop-2.8.3.tar.gz
-sudo mv hadoop-2.8.3 /usr/local/hadoop
+$ cd ~/Downloads/
+$ tar -xzvf hadoop-2.8.3.tar.gz
+$ sudo mv hadoop-2.8.3 /usr/local/hadoop
 ```
 #### Configure JAVA_HOME for hadoop
 
 find out where the java home is :
 
 ```bash
-readlink -f /usr/bin/java | sed "s:bin/java::"
+$ readlink -f /usr/bin/java | sed "s:bin/java::"
 /usr/lib/jvm/java-8-openjdk-amd64/jre/
 ```
 
 edit the env file
 
 ```
-sudo vim /usr/local/hadoop/etc/hadoop/hadoop-env.sh
+$ sudo vim /usr/local/hadoop/etc/hadoop/hadoop-env.sh
 ```
 
 a. absolute path
