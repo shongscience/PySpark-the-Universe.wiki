@@ -70,6 +70,11 @@ readlink -f /usr/bin/java | sed "s:bin/java::"
 /usr/lib/jvm/java-8-openjdk-amd64/jre/
 ```
 
+edit the env file
+
+```
+sudo vim /usr/local/hadoop/etc/hadoop/hadoop-env.sh
+```
 
 a. absolute path
 
@@ -86,6 +91,9 @@ export JAVA_HOME=$(readlink -f /usr/bin/java | sed "s:bin/java::")
 ```
 
 
+2. add this as a data node to the iMac's name node
+
+how ?
 
 ## Now set up an AWS account for larger calculations beyond the capability of a small standalone cluster 
 
