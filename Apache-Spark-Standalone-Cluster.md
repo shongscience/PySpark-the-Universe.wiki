@@ -17,24 +17,32 @@ There are many blogs for Spark/Hadoop settings using a couple of machines.
 
 #### Install java/hadoop/scala/spark on pc/ubuntu
 
+My working ubuntu version is 16.04.3
+
 1. install java
 
 To get started, we'll update our package list:
 
-```
+```{r, engine='bash', count_lines}
 sudo apt-get update
 ```
 
 Next, we'll install OpenJDK, the default Java Development Kit on Ubuntu 16.04.
 
+```{r, engine='bash', count_lines}
 sudo apt-get install default-jdk
+```
+
 Once the installation is complete, let's check the version.
 
-java -version
+```{r, engine='bash', count_lines}
+$ java -version
 Output
-openjdk version "1.8.0_91"
-OpenJDK Runtime Environment (build 1.8.0_91-8u91-b14-3ubuntu1~16.04.1-b14)
-OpenJDK 64-Bit Server VM (build 25.91-b14, mixed mode)
+openjdk version "1.8.xxxxx"
+OpenJDK Runtime Environment (build xxxxxx)
+OpenJDK 64-Bit Server VM (build xxxxxx, mixed mode)
+```
+
 This output verifies that OpenJDK has been successfully installed.
 
 
