@@ -27,7 +27,9 @@ To get started, we'll update our package list:
 
 ```bash
 sudo apt-get update
+sudo apt-get install vim
 ```
+
 
 Next, we'll install OpenJDK, the default Java Development Kit on Ubuntu 16.04.
 
@@ -57,8 +59,31 @@ cd ~/Downloads/
 tar -xzvf hadoop-2.8.3.tar.gz
 sudo mv hadoop-2.8.3 /usr/local/hadoop
 ```
-#### Hadoop Settings
+#### Configure hadoop settings
 
+1. java home 
+
+find out where the java home is :
+
+```bash
+readlink -f /usr/bin/java | sed "s:bin/java::"
+/usr/lib/jvm/java-8-openjdk-amd64/jre/
+```
+
+
+a. absolute path
+
+```
+#export JAVA_HOME=${JAVA_HOME}
+export JAVA_HOME=/usr/lib/jvm/java-8-openjdk-amd64/jre/
+```
+
+b. dynamical path
+
+```
+#export JAVA_HOME=${JAVA_HOME}
+export JAVA_HOME=$(readlink -f /usr/bin/java | sed "s:bin/java::")
+```
 
 
 
