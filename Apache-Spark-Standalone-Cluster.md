@@ -1,4 +1,4 @@
-### a private standalone Hadoop/Spark Cluster with a couple of data/slave nodes  
+### A private standalone Hadoop/Spark Cluster with a couple of data/slave nodes  
 
 I have set up a single-node hadoop/spark cluster on my iMac. But I realize that recent iMacs are quite horrible for scientific calculations, which require a couple of days at full-throttle on cpus. Hey, apple! your recent iMacs suck in hardware stability and integrity. 
 
