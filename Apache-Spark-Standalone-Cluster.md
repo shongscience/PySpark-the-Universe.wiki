@@ -137,6 +137,13 @@ Download anaconda from [https://repo.continuum.io/archive/](https://repo.continu
 $ cd ~/Downloads
 $ bash Anaconda2-5.0.1-Linux-x86_64.sh -b -p ~/anaconda2
 ```
+Conda pyspark with the version of 2.1.1
+
+```bash
+$ conda install -c conda-forge pyspark=2.1.1
+```
+
+And conda other useful packages
 
 
 ### 4. Environmental Variables 
