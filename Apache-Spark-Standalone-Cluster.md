@@ -149,22 +149,19 @@ And conda other useful packages
 ### 4. Environmental Variables 
 
 ```bash
-# java home and scala home
-#export JAVA_HOME=/usr/lib/jvm/java-7-oracle
-#export PATH=$JAVA_HOME:$PATH
+# Java Home
+export JAVA_HOME=$(readlink -f /usr/bin/java | sed "s:bin/java::")
+export PATH=$JAVA_HOME:$PATH
 
-#export SCALA_HOME=/usr/local/Cellar/scala/2.12.3
-export SCALA_HOME=/usr/local/Cellar/scala@2.11/2.11.11
+# Scala Home
+export SCALA_HOME=/usr/share/scala
 export PATH=$SCALA_HOME/bin:$PATH
 
-
-#spark paths
-export SPARK_HOME=/usr/local/Cellar/apache-spark/2.1.1/libexec
-export PYTHONPATH=/usr/local/Cellar/apache-spark/2.1.1/libexec/python/:$PYTHONPATH
-export PYTHONPATH=/usr/local/Cellar/apache-spark/2.1.1/libexec/python/lib/py4j-0.10.4-src.zip:$PYTHONPATH
-#export SPARK_HOME=/usr/local/Cellar/apache-spark/2.2.0/libexec
-#export PYTHONPATH=/usr/local/Cellar/apache-spark/2.2.0/libexec/python/:$PYTHONPATH
-#export PYTHONPATH=/usr/local/Cellar/apache-spark/2.2.0/libexec/python/lib/py4j-0.10.4-src.zip:$PYTHONPATH
+# Spark Home
+export SPARK_HOME=/usr/local/spark
+export PYTHONPATH=/usr/local/spark/python/:$PYTHONPATH
+export PYTHONPATH=/usr/local/spark/python/lib/py4j-0.10.4-src.zip:$PYTHONPATH
+export PATH=$SPARK_HOME/bin:$PATH
 
 #anaconda and pyspark paths
 export ANACONDA_ROOT=~/anaconda2
