@@ -145,6 +145,10 @@ $ conda install -c conda-forge pyspark=2.1.1
 
 And conda other useful packages
 
+```bash
+$ conda install -c anaconda networkx
+$ 
+```
 
 ### 4. Environmental Variables 
 
