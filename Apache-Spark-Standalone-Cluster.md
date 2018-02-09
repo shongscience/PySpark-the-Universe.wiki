@@ -149,6 +149,7 @@ And conda other useful packages
 $ conda install -c anaconda networkx
 $ conda install -c conda-forge pygraphviz
 $ conda install -c conda-forge python-igraph 
+$ conda install -c anaconda basemap
 ```
 
 ### 4. Environmental Variables 
