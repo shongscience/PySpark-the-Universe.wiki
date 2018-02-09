@@ -161,6 +161,7 @@ export PYTHONPATH=/usr/local/Cellar/apache-spark/2.1.1/libexec/python/lib/py4j-0
 
 #anaconda and pyspark paths
 export ANACONDA_ROOT=~/anaconda2
+export PATH=$ANACONDA_ROOT/bin:$PATH
 #export PYSPARK_DRIVER_PYTHON=$ANACONDA_ROOT/bin/ipython
 export PYSPARK_PYTHON=$ANACONDA_ROOT/bin/python
 export PYSPARK_DRIVER_PYTHON=jupyter
