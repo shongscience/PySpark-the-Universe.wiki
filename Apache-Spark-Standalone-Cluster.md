@@ -148,7 +148,7 @@ And conda other useful packages
 ```bash
 $ conda install -c anaconda networkx
 $ conda install -c conda-forge pygraphviz
-$ conda install -c conda-forge python-igrap
+$ conda install -c conda-forge python-igraph 
 ```
 
 ### 4. Environmental Variables 
