@@ -131,7 +131,12 @@ $ sudo mv spark-2.1.1-bin-hadoop2.7 /usr/local/spark
 
 ### 3. Install anaconda and pyspark
 
+Download anaconda from [https://repo.continuum.io/archive/](https://repo.continuum.io/archive/)
 
+```bash
+$ cd ~/Downloads
+$ bash Anaconda2-5.0.1-Linux-x86_64.sh -b -p ~/anaconda2
+```
 
 
 ### 4. Environmental Variables 
