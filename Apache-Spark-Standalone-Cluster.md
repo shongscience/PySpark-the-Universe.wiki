@@ -134,5 +134,35 @@ $ sudo mv spark-2.1.1-bin-hadoop2.7 /usr/local/spark
 
 
 
+### 4. Environmental Variables 
+
+```bash
+# java home and scala home
+#export JAVA_HOME=/usr/lib/jvm/java-7-oracle
+#export PATH=$JAVA_HOME:$PATH
+
+#export SCALA_HOME=/usr/local/Cellar/scala/2.12.3
+export SCALA_HOME=/usr/local/Cellar/scala@2.11/2.11.11
+export PATH=$SCALA_HOME/bin:$PATH
+
+
+#spark paths
+export SPARK_HOME=/usr/local/Cellar/apache-spark/2.1.1/libexec
+export PYTHONPATH=/usr/local/Cellar/apache-spark/2.1.1/libexec/python/:$PYTHONPATH
+export PYTHONPATH=/usr/local/Cellar/apache-spark/2.1.1/libexec/python/lib/py4j-0.10.4-src.zip:$PYTHONPATH
+#export SPARK_HOME=/usr/local/Cellar/apache-spark/2.2.0/libexec
+#export PYTHONPATH=/usr/local/Cellar/apache-spark/2.2.0/libexec/python/:$PYTHONPATH
+#export PYTHONPATH=/usr/local/Cellar/apache-spark/2.2.0/libexec/python/lib/py4j-0.10.4-src.zip:$PYTHONPATH
+
+#anaconda and pyspark paths
+export ANACONDA_ROOT=~/anaconda2
+#export PYSPARK_DRIVER_PYTHON=$ANACONDA_ROOT/bin/ipython
+export PYSPARK_PYTHON=$ANACONDA_ROOT/bin/python
+export PYSPARK_DRIVER_PYTHON=jupyter
+export PYSPARK_DRIVER_PYTHON_OPTS='notebook'
+```
+
+
+
 ## Now set up an AWS account for larger calculations beyond the capability of a small standalone cluster 
 
