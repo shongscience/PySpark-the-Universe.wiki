@@ -59,6 +59,15 @@ OpenJDK 64-Bit Server VM (build xxxxxx, mixed mode)
 
 This output verifies that OpenJDK has been successfully installed.
 
+#### Install sshd 
+
+Ok, sshd is optional in ubuntu. Install and launch it. 
+
+```bash
+$ sudo apt-get install openssh-server
+$ service ssh restart
+$ service ssh status
+```
 
 #### Install hadoop
 
