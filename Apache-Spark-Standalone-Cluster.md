@@ -80,7 +80,7 @@ $ ssh localhost
 
 Then, put the pub key to the master for passwordless access to it
 ```bash
-$ ssh-copy-id -i /home/shong/.ssh/id_rsa.pub shong@master
+$ ssh-copy-id -i $HOME/.ssh/id_rsa.pub shong@master
 ```
 
 #### Install hadoop
