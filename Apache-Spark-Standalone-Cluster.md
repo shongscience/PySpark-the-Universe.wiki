@@ -69,6 +69,15 @@ $ service ssh restart
 $ service ssh status
 ```
 
+And, do a setup for passwordless localhost access 
+```bash
+$ ssh-keygen -t rsa 
+<then, 'enter' for all questions>
+$ cat ~/.ssh/id_rsa.pub >> ~/.ssh/authorized_keys
+$ chmod og-wx ~/.ssh/authorized_keys
+```
+
+
 #### Install hadoop
 
 My hadoop version is a stable release of 2.8.3 ([hadoop site](http://hadoop.apache.org/releases.html)). 
