@@ -61,7 +61,7 @@ This output verifies that OpenJDK has been successfully installed.
 
 #### Install sshd 
 
-Ok, sshd is optional in ubuntu. Install and launch it. 
+Ok, `sshd` is optional in ubuntu. Install and launch it. 
 
 ```bash
 $ sudo apt-get install openssh-server
@@ -72,7 +72,9 @@ $ service ssh status
 And, do a setup for passwordless localhost access 
 ```bash
 $ ssh-keygen -t rsa 
-<then, 'enter' for all questions>
+```
+> then, 'enter' for all questions
+```bash
 $ cat ~/.ssh/id_rsa.pub >> ~/.ssh/authorized_keys
 $ chmod og-wx ~/.ssh/authorized_keys
 ```
