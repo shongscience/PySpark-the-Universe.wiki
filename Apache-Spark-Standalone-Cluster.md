@@ -4,6 +4,8 @@ I have set up a single-node hadoop/spark cluster on my iMac. But I realize that 
 
 So... I need to buy a couple of linux machines as slaves. My iMac still works as a master/name node. 
 
+follow [this youtube](https://www.youtube.com/watch?v=f_XsaYcETnI)
+
 
 ## Installing Hadoop/Spark/PySpark on Mac/OSX
 
