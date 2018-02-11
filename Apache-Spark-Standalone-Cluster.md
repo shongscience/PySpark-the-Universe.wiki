@@ -24,6 +24,17 @@ Basic set up for brew
 
 
 
+### 4. Misc. settings 
+
+Change hostname on mac
+```bash
+[shong@beethoven:/etc]$ sudo scutil --set HostName master
+[shong@beethoven:/etc]$ hostname
+master
+```
+
+
+
 ## Installing Hadoop/Spark/PySpark on PC/ubuntu
 
 My working ubuntu version is 16.04.3.
