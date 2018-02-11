@@ -28,8 +28,8 @@ Basic set up for brew
 
 Change hostname on mac
 ```bash
-[shong@beethoven:/etc]$ sudo scutil --set HostName master
-[shong@beethoven:/etc]$ hostname
+$ sudo scutil --set HostName master
+$ hostname
 master
 ```
 
