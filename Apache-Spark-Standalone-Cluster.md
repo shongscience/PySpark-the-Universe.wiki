@@ -14,7 +14,34 @@ My working ubuntu version is 16.04.3.
 
 ### 1. Brew java and hadoop
 
-Basic set up for brew
+do
+
+find out where the java home is :
+
+```bash
+$ readlink f /usr/bin/java | sed "s:bin/java::"
+/System/Library/Frameworks/JavaVM.framework/Versions/Current/Commands/java
+```
+
+edit the env file
+
+```
+$ sudo vim /usr/local/hadoop/etc/hadoop/hadoop-env.sh
+```
+
+a. absolute path
+
+```
+#export JAVA_HOME=${JAVA_HOME}
+export JAVA_HOME=/System/Library/Frameworks/JavaVM.framework/Versions/Current/Commands/java
+```
+
+b. dynamical path
+
+```
+#export JAVA_HOME=${JAVA_HOME}
+export JAVA_HOME=$(readlink f /usr/bin/java | sed "s:bin/java::")
+```
 
 
 ### 2. Brew scala and spark 
