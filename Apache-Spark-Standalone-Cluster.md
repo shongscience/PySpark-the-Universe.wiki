@@ -71,6 +71,11 @@ here are three important links :
 
 [http://pushpalankajaya.blogspot.kr/2013/07/hadoop-multi-node-set-up.html](http://pushpalankajaya.blogspot.kr/2013/07/hadoop-multi-node-set-up.html)
 
+#### sparking settings on a yarn cluster
+
+[https://linode.com/docs/databases/hadoop/install-configure-run-spark-on-top-of-hadoop-yarn-cluster/]
+(https://linode.com/docs/databases/hadoop/install-configure-run-spark-on-top-of-hadoop-yarn-cluster/)
+
 
 ## Installing Hadoop/Spark/PySpark on PC/ubuntu
 
