@@ -73,8 +73,7 @@ here are three important links :
 
 #### sparking settings on a yarn cluster
 
-[https://linode.com/docs/databases/hadoop/install-configure-run-spark-on-top-of-hadoop-yarn-cluster/]
-(https://linode.com/docs/databases/hadoop/install-configure-run-spark-on-top-of-hadoop-yarn-cluster/)
+[https://linode.com/docs/databases/hadoop/install-configure-run-spark-on-top-of-hadoop-yarn-cluster/](https://linode.com/docs/databases/hadoop/install-configure-run-spark-on-top-of-hadoop-yarn-cluster/)
 
 
 ## Installing Hadoop/Spark/PySpark on PC/ubuntu
