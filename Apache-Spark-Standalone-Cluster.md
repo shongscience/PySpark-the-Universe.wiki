@@ -102,13 +102,13 @@ and edit `/etc/hostname` for changing the node name if necessary
 
 #### Install hadoop
 
-My hadoop version is a stable release of 2.8.3 ([hadoop site](http://hadoop.apache.org/releases.html)). 
+My hadoop version is a stable release of 2.8.2 ([hadoop site](http://hadoop.apache.org/releases.html)). 
 
 untar the binary and copy them to /usr/local/hadoop
 ```bash
 $ cd ~/Downloads/
-$ tar -xzvf hadoop-2.8.3.tar.gz
-$ sudo mv hadoop-2.8.3 /usr/local/hadoop
+$ tar -xzvf hadoop-2.8.2.tar.gz
+$ sudo mv hadoop-2.8.2 /usr/local/hadoop
 ```
 #### Configure JAVA_HOME for hadoop
 
