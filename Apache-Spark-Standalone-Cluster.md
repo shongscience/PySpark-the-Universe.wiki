@@ -96,7 +96,7 @@ Then, put the pub key to the master for passwordless access to it
 $ ssh-copy-id -i $HOME/.ssh/id_rsa.pub shong@master
 ```
 
-Add host,slave1,slave2 to `/etc/hosts` 
+Add `host`,`slave1`,`slave2` to `/etc/hosts` 
 and edit `/etc/hostname` for changing the node name if necessary 
 
 
