@@ -53,12 +53,18 @@ export JAVA_HOME=$(readlink f /usr/bin/java | sed "s:bin/java::")
 
 ### 4. Misc. settings 
 
-Change hostname on mac
+
+#### Change hostname on mac
 ```bash
 $ sudo scutil --set HostName master
 $ hostname
 master
 ```
+
+#### multi-node hadoop settings 
+
+here are three important links for doing that : 
+[https://xuri.me/2016/03/22/setup-hadoop-on-ubuntu-multi-node-cluster.html](https://xuri.me/2016/03/22/setup-hadoop-on-ubuntu-multi-node-cluster.html)
 
 
 
