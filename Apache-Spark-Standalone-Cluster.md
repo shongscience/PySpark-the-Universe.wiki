@@ -63,9 +63,13 @@ master
 
 #### multi-node hadoop settings 
 
-here are three important links for doing that : 
+here are three important links : 
+
 [https://xuri.me/2016/03/22/setup-hadoop-on-ubuntu-multi-node-cluster.html](https://xuri.me/2016/03/22/setup-hadoop-on-ubuntu-multi-node-cluster.html)
 
+[http://www.michael-noll.com/tutorials/running-hadoop-on-ubuntu-linux-multi-node-cluster/](http://www.michael-noll.com/tutorials/running-hadoop-on-ubuntu-linux-multi-node-cluster/)
+
+[http://pushpalankajaya.blogspot.kr/2013/07/hadoop-multi-node-set-up.html](http://pushpalankajaya.blogspot.kr/2013/07/hadoop-multi-node-set-up.html)
 
 
 ## Installing Hadoop/Spark/PySpark on PC/ubuntu
