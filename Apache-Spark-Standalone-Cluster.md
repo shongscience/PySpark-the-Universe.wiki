@@ -32,6 +32,22 @@ $ sudo chown -R $(whoami) /usr/local
 $ sudo chown -R $(whoami) /Library/Caches/Homebrew
 ```
 
+Install xcode 
+```
+$ xcode-select --install
+```
+
+Finally, `brew` java 
+```
+$ brew cask install java
+```
+and check the java version 
+```
+$ java -version
+java version "1.8.0_144"
+Java(TM) SE Runtime Environment (build 1.8.0_144-b01)
+Java HotSpot(TM) 64-Bit Server VM (build 25.144-b01, mixed mode)
+```
 
 ### 1.2 ~~Brew hadoop~~
 
