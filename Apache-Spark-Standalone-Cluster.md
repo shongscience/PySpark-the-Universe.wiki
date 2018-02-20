@@ -95,11 +95,11 @@ Useful Link(s):
 ### 1.3 Brew scala and spark 
 
 
-### 3. Install anaconda and pyspark 
+### 1.4 Install anaconda and pyspark 
 
 
 
-### 4. Misc. settings 
+### 1.5 Misc. settings 
 
 
 #### Change hostname on mac
