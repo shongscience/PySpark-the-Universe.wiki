@@ -2,8 +2,8 @@
 
 It is somewhat annoying to set up a Hadoop/PySpark multi-nodes cluster for heterogeneous system. But, if you are an iMac user and like to add some slaves for more hdd space (Hadoop) and computing power (PySpark), this journey will be quite rewarding. 
 
-
-follow [this youtube](https://www.youtube.com/watch?v=f_XsaYcETnI)
+Useful Link(s) : 
+[this youtube](https://www.youtube.com/watch?v=f_XsaYcETnI)
 
 
 ## Installing Hadoop/Spark/PySpark on Mac/OSX
