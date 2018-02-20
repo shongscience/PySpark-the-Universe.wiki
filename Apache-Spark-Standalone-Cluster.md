@@ -179,10 +179,13 @@ $ cat ~/.ssh/id_rsa.pub >> ~/.ssh/authorized_keys
 $ chmod og-wx ~/.ssh/authorized_keys
 $ ssh localhost
 ```
-
-Then, put the pub key to the master for passwordless access to it
+This password-less `localhost` access is require for `local` hadoop mode.  
+For cluster mode, put the pub key to the master and slaves for password-less accesses to each other 
 ```bash
 $ ssh-copy-id -i $HOME/.ssh/id_rsa.pub shong@master
+$ ssh-copy-id -i $HOME/.ssh/id_rsa.pub shong@slave1
+$ ssh-copy-id -i $HOME/.ssh/id_rsa.pub shong@slave2
+...
 ```
 
 Add `master`,`slave1`,`slave2` to `/etc/hosts` 
