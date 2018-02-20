@@ -133,9 +133,26 @@ scala> :q
 
 ### 1.4 Install anaconda and pyspark 
 
+`anaconda` repository: [https://conda.io/docs/user-guide/install/index.html](https://conda.io/docs/user-guide/install/index.html)
+
+Install `anaconda` for a current local user at `~/anaconda2` (Python 2.x). 
+
+After setting the binary path of `~/anaconda2`, install `pyspark` 
+```bash
+conda install -c anaconda pyspark
+``` 
+or, for a specific version (e.g., 2.1.1), 
+```bash
+conda install -c anaconda pyspark=2.1.1
+``` 
+
+### 1.5 Environmental Variables 
 
 
-### 1.5 Misc. settings 
+
+
+
+### 1.6 Misc. settings 
 
 
 #### Change hostname on mac
