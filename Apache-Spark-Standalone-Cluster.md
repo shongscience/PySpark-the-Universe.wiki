@@ -81,7 +81,7 @@ export JAVA_HOME=/Library/Java/JavaVirtualMachines/jdk1.8.0_144.jdk/Contents/Hom
 
 ------
 
-* **The issue** is that the `brew`ed hadoop *directories are very different* from general Ubuntu hadoop installations. 
+* **The issue** is that the `brew`ed hadoop **directories are very different** from general Ubuntu hadoop installations. The easiest way to build a spark/hadoop cluster is to use *linux clone computers* which are all identical in hardware specifications and software versions. 
 
 
 Useful Link(s): 
