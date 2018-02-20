@@ -81,7 +81,7 @@ export JAVA_HOME=/Library/Java/JavaVirtualMachines/jdk1.8.0_144.jdk/Contents/Hom
 
 ------
 
-* **The issue** is that the `brew`ed hadoop **directories are very different** from general Ubuntu hadoop installations. The easiest way to build a spark/hadoop cluster is to use *linux clone computers* which are all identical in hardware specifications and software versions. 
+* **The issue** is that the `brew`ed hadoop **directories are very different** from general Ubuntu hadoop installations. The easiest way to build a spark/hadoop cluster is to use **clone PCs** which are all identical in hardware specifications and software versions. Tying up iMac and Linux pc to a cluster has many tedious and annoying path issues. But, if you still want linux slaves to your iMac, you'd better install hadoop, **following the ubuntu method below**. 
 
 
 Useful Link(s): 
