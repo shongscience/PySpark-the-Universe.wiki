@@ -9,12 +9,31 @@ Useful Link(s) :
 
 ## 1. Installing Hadoop/Spark/PySpark on Mac/OSX
 
-My working ubuntu version is 16.04.3.
+My OSX version is 10.12.6. 
+
+Useful Links(2) : 
+
+[https://medium.freecodecamp.org/installing-scala-and-apache-spark-on-mac-os-837ae57d283f](https://medium.freecodecamp.org/installing-scala-and-apache-spark-on-mac-os-837ae57d283f)
 
 
 ### 1.1 Brew some basics and java
 
-### 1.2 Brew hadoop
+Let's install `homebrew` to make our lives easier,  
+```
+$ ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+```
+For testing the installed `homebrew`,
+```
+$ brew doctor
+```
+If there are some permission issues,
+```
+$ sudo chown -R $(whoami) /usr/local
+$ sudo chown -R $(whoami) /Library/Caches/Homebrew
+```
+
+
+### 1.2 ~~Brew hadoop~~
 
 
 
