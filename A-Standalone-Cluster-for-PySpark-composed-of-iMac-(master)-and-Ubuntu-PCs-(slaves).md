@@ -1,4 +1,4 @@
-## A private standalone Hadoop/Spark cluster, composed of iMac/OSX master and PC/Ubuntu slaves   
+# A private standalone Hadoop/Spark cluster, composed of iMac/OSX master and PC/Ubuntu slaves   
 
 It is somewhat annoying to set up a Hadoop/PySpark multi-nodes cluster for heterogeneous system. But, if you are an iMac user and like to add some slaves for more hdd space (Hadoop) and computing power (PySpark), this journey will be quite rewarding. 
 
@@ -7,7 +7,7 @@ Useful Link(s) :
 [this youtube](https://www.youtube.com/watch?v=f_XsaYcETnI)
 
 
-## 1. Installing Hadoop/Spark/PySpark on Mac/OSX
+# 1. Installing Hadoop/Spark/PySpark on Mac/OSX
 
 My OSX version is 10.12.6. 
 
@@ -209,11 +209,11 @@ master
 
 
 
-## Installing Hadoop/Spark/PySpark on PC/ubuntu
+# 2. Installing Hadoop/Spark/PySpark on PC/ubuntu
 
 My working ubuntu version is 16.04.3.
 
-### 1. Install java and hadoop
+### 2.1 Install java and hadoop
 
 
 I followed [this link](https://www.digitalocean.com/community/tutorials/how-to-install-hadoop-in-stand-alone-mode-on-ubuntu-16-04)
@@ -346,7 +346,7 @@ $ sudo mv spark-2.1.1-bin-hadoop2.7 /usr/local/spark
 ```
 
 
-### 3. Install anaconda and pyspark
+### 2.3 Install anaconda and pyspark
 
 Download anaconda from [https://repo.continuum.io/archive/](https://repo.continuum.io/archive/)
 
@@ -369,7 +369,7 @@ $ conda install -c conda-forge python-igraph
 $ conda install -c anaconda basemap
 ```
 
-### 4. Environmental Variables 
+### 2.4 Environmental Variables 
 
 ```bash
 # Java Home
