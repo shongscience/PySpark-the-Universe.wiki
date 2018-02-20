@@ -21,6 +21,8 @@ Useful Links(2) :
 Let's install `homebrew` to make our lives easier,  
 ```
 $ ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+$ brew install caskroom/cask/brew-cask
+$ brew update
 ```
 For testing the installed `homebrew`,
 ```
@@ -50,6 +52,35 @@ Java HotSpot(TM) 64-Bit Server VM (build 25.144-b01, mixed mode)
 ```
 
 ### 1.2 ~~Brew hadoop~~
+
+Basically, you can `brew` hadoop: 
+```
+$ brew install hadoop
+```
+The `brew`ed hadoop path is `/usr/local/Cellar/hadoop`. 
+You can edit the `hadoop-env.sh` in the environment directory `usr/local/Cellar/hadoop/2.8.0/libexec/etc/hadoop`, as follows: 
+
+Change this line 
+```bash
+export HADOOP_OPTS="$HADOOP_OPTS -Djava.net.preferIPv4Stack=true"
+```
+to 
+```bash
+export HADOOP_OPTS="$HADOOP_OPTS -Djava.net.preferIPv4Stack=true -Djava.security.krb5.realm= -Djava.security.krb5.kdc="
+```
+Change the java home 
+```bash
+$ /usr/libexec/java_home
+```
+
+The issue is that the `brew`ed hadoop directories are very different from general Ubuntu hadoop installations. 
+
+
+Useful Link(s): 
+
+[https://isaacchanghau.github.io/2017/06/27/Hadoop-Installation-on-Mac-OS-X/](https://isaacchanghau.github.io/2017/06/27/Hadoop-Installation-on-Mac-OS-X/)
+
+
 
 
 
