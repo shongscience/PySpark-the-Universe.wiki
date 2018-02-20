@@ -81,7 +81,7 @@ export JAVA_HOME=/Library/Java/JavaVirtualMachines/jdk1.8.0_144.jdk/Contents/Hom
 
 ------
 
-The issue is that the `brew`ed hadoop directories are very different from general Ubuntu hadoop installations. 
+* **The issue** is that the `brew`ed hadoop *directories are very different* from general Ubuntu hadoop installations. 
 
 
 Useful Link(s): 
