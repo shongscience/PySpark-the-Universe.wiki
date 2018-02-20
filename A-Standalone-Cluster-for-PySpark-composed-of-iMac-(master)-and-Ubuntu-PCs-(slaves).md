@@ -160,8 +160,7 @@ and launch `pyspark-shell` with the master's address
 ```
 $ pyspark --master spark://master:7077 --packages graphframes:graphframes:0.5.0-spark2.1-s_2.11
 ```
-
-
+* Check the status of `hadoop` and `spark` using *webUI* at `http://master:8088` and `http://master:8080`
 
 
 ### 1.5 Environmental Variables 
