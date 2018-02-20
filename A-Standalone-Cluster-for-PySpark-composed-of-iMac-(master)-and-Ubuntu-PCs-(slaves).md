@@ -166,8 +166,29 @@ $ pyspark --master spark://master:7077 --packages graphframes:graphframes:0.5.0-
 
 ### 1.5 Environmental Variables 
 
+First, on the master node, test `hadoop` and `spark` in local mode as a single-node cluster. 
+After confirming your single-node cluster works well, you can proceed to changing your single-node machine to a *master-node* and add slaves to it. 
 
+There are three processes for migrating from single-node to multi-node cluster, 
+1. Edit accordingly `/etc/hosts` and `/etc/hostname` for labeling machines with easy names such as `master` `slave1` `slave2`.
+2. Set password-less `ssh` accesses among all nodes 
+3. Edit environmental files and launch `master` and `slaves` accordingly. 
 
+The below is the details about how-to for the three processes above. 
+
+#### Multi-node hadoop settings 
+
+Here are three useful links : 
+
+[https://xuri.me/2016/03/22/setup-hadoop-on-ubuntu-multi-node-cluster.html](https://xuri.me/2016/03/22/setup-hadoop-on-ubuntu-multi-node-cluster.html)
+
+[http://www.michael-noll.com/tutorials/running-hadoop-on-ubuntu-linux-multi-node-cluster/](http://www.michael-noll.com/tutorials/running-hadoop-on-ubuntu-linux-multi-node-cluster/)
+
+[http://pushpalankajaya.blogspot.kr/2013/07/hadoop-multi-node-set-up.html](http://pushpalankajaya.blogspot.kr/2013/07/hadoop-multi-node-set-up.html)
+
+#### Sparking settings on yarn cluster
+
+[https://linode.com/docs/databases/hadoop/install-configure-run-spark-on-top-of-hadoop-yarn-cluster/](https://linode.com/docs/databases/hadoop/install-configure-run-spark-on-top-of-hadoop-yarn-cluster/)
 
 
 ### 1.6 Misc. settings 
@@ -180,19 +201,6 @@ $ hostname
 master
 ```
 
-#### Multi-node hadoop settings 
-
-here are three useful links : 
-
-[https://xuri.me/2016/03/22/setup-hadoop-on-ubuntu-multi-node-cluster.html](https://xuri.me/2016/03/22/setup-hadoop-on-ubuntu-multi-node-cluster.html)
-
-[http://www.michael-noll.com/tutorials/running-hadoop-on-ubuntu-linux-multi-node-cluster/](http://www.michael-noll.com/tutorials/running-hadoop-on-ubuntu-linux-multi-node-cluster/)
-
-[http://pushpalankajaya.blogspot.kr/2013/07/hadoop-multi-node-set-up.html](http://pushpalankajaya.blogspot.kr/2013/07/hadoop-multi-node-set-up.html)
-
-#### Sparking settings on yarn cluster
-
-[https://linode.com/docs/databases/hadoop/install-configure-run-spark-on-top-of-hadoop-yarn-cluster/](https://linode.com/docs/databases/hadoop/install-configure-run-spark-on-top-of-hadoop-yarn-cluster/)
 
 
 ## Installing Hadoop/Spark/PySpark on PC/ubuntu
