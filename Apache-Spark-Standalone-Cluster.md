@@ -75,6 +75,7 @@ $ /usr/libexec/java_home
 ```
 and change it accordingly 
 ```bash
+#export JAVA_HOME=${JAVA_HOME}
 export JAVA_HOME=/Library/Java/JavaVirtualMachines/jdk1.8.0_144.jdk/Contents/Home
 ```
 
