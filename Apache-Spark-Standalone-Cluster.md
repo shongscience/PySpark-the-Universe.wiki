@@ -11,7 +11,7 @@ Useful Link(s) :
 
 My OSX version is 10.12.6. 
 
-Useful Links(2) : 
+Useful Link(s) : 
 
 [https://medium.freecodecamp.org/installing-scala-and-apache-spark-on-mac-os-837ae57d283f](https://medium.freecodecamp.org/installing-scala-and-apache-spark-on-mac-os-837ae57d283f)
 
