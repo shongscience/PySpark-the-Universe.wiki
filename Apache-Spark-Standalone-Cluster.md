@@ -1,8 +1,7 @@
-## A private standalone Hadoop/Spark Cluster with a couple of data/slave nodes  
+## A private standalone Hadoop/Spark cluster, composed of iMac/OSX master and PC/Ubuntu slaves   
 
-I have set up a single-node hadoop/spark cluster on my iMac. But I realize that recent iMacs are quite horrible for scientific calculations, which require a couple of days at full-throttle on cpus. Hey, apple! your recent iMacs suck in hardware stability and integrity. 
+It is somewhat annoying to set up a Hadoop/PySpark multi-nodes cluster for heterogeneous system. But, if you are an iMac user and like to add some slaves for more hdd space (Hadoop) and computing power (PySpark), this journey will be quite rewarding. 
 
-So... I need to buy a couple of linux machines as slaves. My iMac still works as a master/name node. 
 
 follow [this youtube](https://www.youtube.com/watch?v=f_XsaYcETnI)
 
