@@ -158,7 +158,9 @@ $ conda install -c anaconda basemap
 $ pyspark --master local[4] --packages graphframes:graphframes:0.5.0-spark2.1-s_2.11
 ```
 
-* For a cluster mode, turn on the master (and slaves) nodes 
+### 1.5 For a cluster mode 
+
+Turn on the master (and slaves) nodes 
 ```bash
 $ start-master.sh -h master # on master node
 $ start-slave.sh spark://master:7077 # on slave node (or, you can control slave nodes on master node using some settings)
@@ -167,10 +169,11 @@ and launch `pyspark-shell` with the master's address
 ```
 $ pyspark --master spark://master:7077 --packages graphframes:graphframes:0.5.0-spark2.1-s_2.11
 ```
-* Check the status of `hadoop` and `spark` using *webUI* at `http://master:8088` and `http://master:8080`
+* Check the status of `hadoop` and `spark` using *webUI* 
+at `http://master:8088` and `http://master:8080`
 
 
-### 1.5 Environmental Variables 
+### 1.6 Environmental Variables 
 
 First, on the master node, test `hadoop` and `spark` in *local mode* as a *single-node cluster*. 
 After confirming your single-node cluster works well, you can proceed to changing your single-node machine to a *master-node* and adding slaves to it. 
