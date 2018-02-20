@@ -90,10 +90,46 @@ Useful Link(s):
 
 
 
-
-
 ### 1.3 Brew scala and spark 
 
+`brew` `scala` and `apache-spark`
+```bash
+$ brew install scala
+$ brew install apache-spark
+```
+For testing the installations, 
+```bash
+$ scala
+Welcome to Scala 2.11.11 (Java HotSpot(TM) 64-Bit Server VM, Java 1.8.0_144).
+Type in expressions for evaluation. Or try :help.
+
+scala>
+scala> :q 
+```
+
+```
+$ spark-shell
+Using Spark's default log4j profile: org/apache/spark/log4j-defaults.properties
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+18/02/20 14:39:31 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+18/02/20 14:39:34 WARN ObjectStore: Failed to get database global_temp, returning NoSuchObjectException
+Spark context Web UI available at http://210.98.30.199:4040
+Spark context available as 'sc' (master = local[*], app id = local-1519105172377).
+Spark session available as 'spark'.
+Welcome to
+      ____              __
+     / __/__  ___ _____/ /__
+    _\ \/ _ \/ _ `/ __/  '_/
+   /___/ .__/\_,_/_/ /_/\_\   version 2.1.1
+      /_/
+         
+Using Scala version 2.11.8 (Java HotSpot(TM) 64-Bit Server VM, Java 1.8.0_144)
+Type in expressions to have them evaluated.
+Type :help for more information.
+scala> 
+scala> :q
+```
 
 ### 1.4 Install anaconda and pyspark 
 
