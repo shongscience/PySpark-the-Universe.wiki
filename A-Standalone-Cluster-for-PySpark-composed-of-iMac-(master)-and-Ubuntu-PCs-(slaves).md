@@ -166,7 +166,7 @@ $ pyspark --master spark://master:7077 --packages graphframes:graphframes:0.5.0-
 
 ### 1.5 Environmental Variables 
 
-First, on the master node, test `hadoop` and `spark` in local mode as a single-node cluster. 
+First, on the master node, test `hadoop` and `spark` in *local mode* as a *single-node cluster*. 
 After confirming your single-node cluster works well, you can proceed to changing your single-node machine to a *master-node* and add slaves to it. 
 
 There are three processes for migrating from single-node to multi-node cluster, 
