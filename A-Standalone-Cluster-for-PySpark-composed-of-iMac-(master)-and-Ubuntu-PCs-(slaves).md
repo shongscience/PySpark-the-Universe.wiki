@@ -98,7 +98,7 @@ $ brew install scala
 $ brew install apache-spark
 ```
 For testing the installations, 
-```bash
+```
 $ scala
 Welcome to Scala 2.11.11 (Java HotSpot(TM) 64-Bit Server VM, Java 1.8.0_144).
 Type in expressions for evaluation. Or try :help.
