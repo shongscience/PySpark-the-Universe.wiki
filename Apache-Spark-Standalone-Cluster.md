@@ -61,9 +61,9 @@ $ hostname
 master
 ```
 
-#### multi-node hadoop settings 
+#### Multi-node hadoop settings 
 
-here are three important links : 
+here are three useful links : 
 
 [https://xuri.me/2016/03/22/setup-hadoop-on-ubuntu-multi-node-cluster.html](https://xuri.me/2016/03/22/setup-hadoop-on-ubuntu-multi-node-cluster.html)
 
@@ -71,7 +71,7 @@ here are three important links :
 
 [http://pushpalankajaya.blogspot.kr/2013/07/hadoop-multi-node-set-up.html](http://pushpalankajaya.blogspot.kr/2013/07/hadoop-multi-node-set-up.html)
 
-#### sparking settings on a yarn cluster
+#### Sparking settings on yarn cluster
 
 [https://linode.com/docs/databases/hadoop/install-configure-run-spark-on-top-of-hadoop-yarn-cluster/](https://linode.com/docs/databases/hadoop/install-configure-run-spark-on-top-of-hadoop-yarn-cluster/)
 
