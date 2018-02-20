@@ -152,8 +152,9 @@ $ pyspark --master local[4] --packages graphframes:graphframes:0.5.0-spark2.1-s_
 ```
 
 * For a cluster mode, turn on the master (and slaves) nodes 
-```
-$ start-master.sh -h master
+```bash
+$ start-master.sh -h master # on master node
+$ start-slave.sh spark://master:7077 # on slave node (or, you can control slave nodes on master node using some settings)
 ```
 and launch `pyspark-shell` with the master's address
 ```
