@@ -7,7 +7,7 @@ Useful Link(s) :
 [this youtube](https://www.youtube.com/watch?v=f_XsaYcETnI)
 
 
-##1. Installing Hadoop/Spark/PySpark on Mac/OSX
+## 1. Installing Hadoop/Spark/PySpark on Mac/OSX
 
 My working ubuntu version is 16.04.3.
 
@@ -15,7 +15,6 @@ My working ubuntu version is 16.04.3.
 ### 1.1 Brew some basics and java
 
 ### 1.2 Brew hadoop
-***
 
 
 
