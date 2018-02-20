@@ -3,47 +3,23 @@
 It is somewhat annoying to set up a Hadoop/PySpark multi-nodes cluster for heterogeneous system. But, if you are an iMac user and like to add some slaves for more hdd space (Hadoop) and computing power (PySpark), this journey will be quite rewarding. 
 
 Useful Link(s) : 
+
 [this youtube](https://www.youtube.com/watch?v=f_XsaYcETnI)
 
 
-## Installing Hadoop/Spark/PySpark on Mac/OSX
+##1. Installing Hadoop/Spark/PySpark on Mac/OSX
 
 My working ubuntu version is 16.04.3.
 
 
-### 1. Brew java and hadoop
+### 1.1 Brew some basics and java
 
-do
-
-find out where the java home is :
-
-```bash
-$ readlink f /usr/bin/java | sed "s:bin/java::"
-/System/Library/Frameworks/JavaVM.framework/Versions/Current/Commands/java
-```
-
-edit the env file
-
-```
-$ sudo vim /usr/local/hadoop/etc/hadoop/hadoop-env.sh
-```
-
-a. absolute path
-
-```
-#export JAVA_HOME=${JAVA_HOME}
-export JAVA_HOME=/System/Library/Frameworks/JavaVM.framework/Versions/Current/Commands/java
-```
-
-b. dynamical path
-
-```
-#export JAVA_HOME=${JAVA_HOME}
-export JAVA_HOME=$(readlink f /usr/bin/java | sed "s:bin/java::")
-```
+### 1.2 Brew hadoop
+***
 
 
-### 2. Brew scala and spark 
+
+### 1.3 Brew scala and spark 
 
 
 ### 3. Install anaconda and pyspark 
