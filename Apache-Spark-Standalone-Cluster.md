@@ -68,11 +68,17 @@ to
 ```bash
 export HADOOP_OPTS="$HADOOP_OPTS -Djava.net.preferIPv4Stack=true -Djava.security.krb5.realm= -Djava.security.krb5.kdc="
 ```
-Change the java home 
+Find the java home 
 ```bash
 $ /usr/libexec/java_home
 /Library/Java/JavaVirtualMachines/jdk1.8.0_144.jdk/Contents/Home
 ```
+and change it accordingly 
+```bash
+export JAVA_HOME=/Library/Java/JavaVirtualMachines/jdk1.8.0_144.jdk/Contents/Home
+```
+
+------
 
 The issue is that the `brew`ed hadoop directories are very different from general Ubuntu hadoop installations. 
 
