@@ -133,11 +133,11 @@ scala> :q
 
 ### 1.4 Install anaconda and pyspark 
 
-`anaconda` repository: [https://conda.io/docs/user-guide/install/index.html](https://conda.io/docs/user-guide/install/index.html)
+* `anaconda` repository: [https://conda.io/docs/user-guide/install/index.html](https://conda.io/docs/user-guide/install/index.html)
 
-Install `anaconda` for a current local user at `~/anaconda2` (Python 2.x). 
+* Install `anaconda` for a current local user at `~/anaconda2` (Python 2.x). 
 
-After setting the binary path of `~/anaconda2`, install `pyspark` 
+* After setting the binary path of `~/anaconda2`, install `pyspark` 
 ```bash
 conda install -c anaconda pyspark
 ``` 
@@ -145,6 +145,23 @@ or, for a specific version (e.g., 2.1.1),
 ```bash
 conda install -c anaconda pyspark=2.1.1
 ``` 
+
+* Edit `.bashrc` to set `Jupyter Notebook` as a pyspark driver, then launch `pyspark` with your own options:
+```
+$ pyspark --master local[4] --packages graphframes:graphframes:0.5.0-spark2.1-s_2.11
+```
+
+* For a cluster mode, turn on the master (and slaves) nodes 
+```
+$ start-master.sh -h master
+```
+and launch `pyspark-shell` with the master's address
+```
+$ pyspark --master spark://master:7077 --packages graphframes:graphframes:0.5.0-spark2.1-s_2.11
+```
+
+
+
 
 ### 1.5 Environmental Variables 
 
