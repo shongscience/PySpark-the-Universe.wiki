@@ -145,6 +145,13 @@ or, for a specific version (e.g., 2.1.1),
 ```bash
 conda install -c anaconda pyspark=2.1.1
 ``` 
+* And `conda` some useful packages 
+```bash
+$ conda install -c anaconda networkx
+$ conda install -c conda-forge pygraphviz
+$ conda install -c conda-forge python-igraph 
+$ conda install -c anaconda basemap
+```
 
 * Edit `.bashrc` to set `Jupyter Notebook` as a pyspark driver, then launch `pyspark` with your own options:
 ```
