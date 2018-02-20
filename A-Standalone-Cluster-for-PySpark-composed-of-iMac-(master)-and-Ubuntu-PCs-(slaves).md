@@ -1,4 +1,4 @@
-# A private standalone Hadoop/Spark cluster, composed of iMac/OSX master and PC/Ubuntu slaves   
+## A private standalone Hadoop/Spark cluster, composed of iMac/OSX master and PC/Ubuntu slaves   
 
 It is somewhat annoying to set up a Hadoop/PySpark multi-nodes cluster for heterogeneous system. But, if you are an iMac user and like to add some slaves for more hdd space (Hadoop) and computing power (PySpark), this journey will be quite rewarding. 
 
@@ -7,7 +7,7 @@ Useful Link(s) :
 [this youtube](https://www.youtube.com/watch?v=f_XsaYcETnI)
 
 
-# 1. Installing Hadoop/Spark/PySpark on Mac/OSX
+## 1. Installing Hadoop/Spark/PySpark on Mac/OSX
 
 My OSX version is 10.12.6. 
 
@@ -209,7 +209,7 @@ master
 
 
 
-# 2. Installing Hadoop/Spark/PySpark on PC/ubuntu
+## 2. Installing Hadoop/Spark/PySpark on PC/ubuntu
 
 My working ubuntu version is 16.04.3.
 
