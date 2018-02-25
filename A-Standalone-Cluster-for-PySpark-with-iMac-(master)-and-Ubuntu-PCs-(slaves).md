@@ -210,6 +210,18 @@ $ hostname
 master
 ```
 
+#### Wipe and recreate HDFS directories 
+```bash
+$ sudo rm -rf /hdfs
+$ sudo mkdir -pv /hdfs/tmp/dfs
+$ sudo chown -R shong /hdfs
+```
+sometimes, we also need to have permissions to `hadoop dir`. 
+```bash
+$ sudo chown -R shong /usr/local/hadoop
+```
+
+
 
 
 ## 2. Installing Hadoop/Spark/PySpark on PC/ubuntu
