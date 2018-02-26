@@ -335,7 +335,14 @@ export JAVA_HOME=$(readlink -f /usr/bin/java | sed "s:bin/java::")
 #### Add this as a data node to the iMac's name node
 
 
-how ?
+Copy environment files to `/usr/local/hadoop/etc/hadoop`, 
+```bash
+$ sudo cp ~/Downloads/hadoopetcfiles/core-site.xml /usr/local/hadoop/etc/hadoop
+$ sudo cp ~/Downloads/hadoopetcfiles/mapred-site.xml /usr/local/hadoop/etc/hadoop
+$ sudo cp ~/Downloads/hadoopetcfiles/hdfs-site.xml /usr/local/hadoop/etc/hadoop
+$ sudo cp ~/Downloads/hadoopetcfiles/yarn-site.xml /usr/local/hadoop/etc/hadoop
+```
+
 
 
 ### 2. Install scala and spark 
