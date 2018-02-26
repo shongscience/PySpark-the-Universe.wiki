@@ -418,6 +418,6 @@ export PYSPARK_DRIVER_PYTHON_OPTS='notebook'
 ```
 
 
+## 3. Running Hadoop in a cluster mode (OSX name node, Ubuntu data node)
 
-## Now set up an AWS account for larger calculations beyond the capability of a small standalone cluster 
 
