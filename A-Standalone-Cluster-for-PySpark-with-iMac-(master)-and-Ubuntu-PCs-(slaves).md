@@ -280,7 +280,7 @@ $ chmod og-wx ~/.ssh/authorized_keys
 $ ssh localhost
 ```
 This password-less `localhost` access is require for `local` hadoop mode.  
-For cluster mode, put the pub key to the master and slaves for password-less accesses to each other 
+**For cluster mode**, put the pub key to the master and slaves for password-less accesses to each other 
 ```bash
 $ ssh-copy-id -i $HOME/.ssh/id_rsa.pub shong@master
 $ ssh-copy-id -i $HOME/.ssh/id_rsa.pub shong@slave1
