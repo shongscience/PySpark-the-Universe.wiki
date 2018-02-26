@@ -374,7 +374,7 @@ Download anaconda from [https://repo.continuum.io/archive/](https://repo.continu
 
 ```bash
 $ cd ~/Downloads
-$ bash Anaconda2-5.0.1-Linux-x86_64.sh -b -p ~/anaconda2
+$ bash Anaconda2-5.1.0-Linux-x86_64.sh -b -p ~/anaconda2
 ```
 Conda pyspark 2.1.1
 
