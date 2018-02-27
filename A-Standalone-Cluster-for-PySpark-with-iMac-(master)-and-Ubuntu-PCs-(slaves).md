@@ -154,6 +154,11 @@ $ conda install -c anaconda basemap
 conda install -c conda-forge gsl
 ```
 
+* Edit `.bashrc` to set `Jupyter Notebook` as a pyspark driver, then launch `pyspark` with your own options:
+```
+$ pyspark --master local[4] --packages graphframes:graphframes:0.5.0-spark2.1-s_2.11
+```
+
 * Install `CorrFunc` if you want this for pythonian 2pt estimator 
 
 Details : [https://github.com/manodeep/Corrfunc](https://github.com/manodeep/Corrfunc)
@@ -165,12 +170,6 @@ $ make
 $ make install
 $ python setup.py install (--user)
 $ make tests
-```
-
-
-* Edit `.bashrc` to set `Jupyter Notebook` as a pyspark driver, then launch `pyspark` with your own options:
-```
-$ pyspark --master local[4] --packages graphframes:graphframes:0.5.0-spark2.1-s_2.11
 ```
 
 ### 1.5 For a cluster mode 
