@@ -151,7 +151,7 @@ $ conda install -c anaconda networkx
 $ conda install -c conda-forge pygraphviz
 $ conda install -c conda-forge python-igraph 
 $ conda install -c anaconda basemap
-conda install -c conda-forge gsl
+$ conda install -c conda-forge gsl
 ```
 
 * Edit `.bashrc` to set `Jupyter Notebook` as a pyspark driver, then launch `pyspark` with your own options:
@@ -159,7 +159,7 @@ conda install -c conda-forge gsl
 $ pyspark --master local[4] --packages graphframes:graphframes:0.5.0-spark2.1-s_2.11
 ```
 
-* Install `CorrFunc` if you want this for pythonian 2pt estimator 
+* Install `CorrFunc` if you want this for a pythonian 2pt estimator 
 
 Details : [https://github.com/manodeep/Corrfunc](https://github.com/manodeep/Corrfunc)
 
