@@ -230,7 +230,8 @@ $ sudo rm -rf /hdfs
 $ sudo mkdir -pv /hdfs/tmp/dfs
 $ sudo chown -R shong /hdfs
 ```
-sometimes, we also need to have permissions to `hadoop dir`. 
+then, reformat namenode `$ hdfs namenode -format`. 
+Sometimes, we may need permissions to `hadoop dir` too: 
 ```bash
 $ sudo chown -R shong /usr/local/hadoop
 ```
