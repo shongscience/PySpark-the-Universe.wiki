@@ -137,13 +137,16 @@ scala> :q
 
 * Install `anaconda` for a current local user at `~/anaconda2` (Python 2.x). 
 
+* For directory compatibility with Ubuntu, install `anaconda` to `/home/shong/anaconda2`. 
+To enable to access to `/home` on `OSX`, you need to comment out the line of `/home blah blah` in `/etc/auto-master`
+
 * After setting the binary path of `~/anaconda2`, install `pyspark` 
 ```bash
-conda install -c anaconda pyspark
+$ conda install -c conda-forge pyspark
 ``` 
 or, for a specific version (e.g., 2.1.1), 
 ```bash
-conda install -c anaconda pyspark=2.1.1
+$ conda install -c conda-forge pyspark=2.1.1
 ``` 
 * And `conda` some useful packages 
 ```bash
@@ -434,5 +437,4 @@ export PYSPARK_DRIVER_PYTHON_OPTS='notebook'
 
 
 ## 3. Running Hadoop in a cluster mode (OSX name node, Ubuntu data node)
-
 
