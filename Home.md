@@ -1,1 +1,3 @@
-Welcome to the Apache-Spark-Stand-alone-Cluster-and-GraphFrames wiki!
+Let's PySpark the Universe to unveil cosmic mysteries!
+
+
