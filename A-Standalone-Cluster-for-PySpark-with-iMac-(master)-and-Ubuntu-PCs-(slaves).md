@@ -399,9 +399,12 @@ Conda pyspark 2.1.1
 ```bash
 $ conda install -c conda-forge pyspark=2.1.1
 ```
+You may need `libiconv` : 
+```bash
+$ conda install -c conda-forge libiconv
+```
 
 And conda other useful packages
-
 ```bash
 $ conda install -c anaconda networkx
 $ conda install -c conda-forge pygraphviz
