@@ -439,5 +439,10 @@ export PYSPARK_DRIVER_PYTHON_OPTS='notebook'
 ```
 
 
-## 3. Running Hadoop in a cluster mode (OSX name node, Ubuntu data node)
+## 3. Running a Cluster (OSX driver/name node, Ubuntu worker/data node)
+
+* Useful `alias`  
+```
+alias cspark='pyspark --master spark://master:7077 --driver-memory 16g --executor-memory 24g --packages graphframes:graphframes:0.5.0-spark2.1-s_2.11'
+```
 
