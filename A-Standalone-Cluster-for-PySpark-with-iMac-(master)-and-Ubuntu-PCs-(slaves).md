@@ -446,3 +446,14 @@ export PYSPARK_DRIVER_PYTHON_OPTS='notebook'
 alias cspark='pyspark --master spark://master:7077 --driver-memory 16g --executor-memory 24g --packages graphframes:graphframes:0.5.0-spark2.1-s_2.11'
 ```
 
+* Running slaves from the master node
+Add slave's host names to `/usr/local/spark/conf/slaves` and `/usr/local/hadoop/etc/hadoop/slaves` files. 
+For my case,  
+```
+slave2
+slave3
+```
+Then, run an alias called `allon` or run each shell command one by one, 
+```
+alias allon='/usr/local/hadoop/sbin/start-dfs.sh && /usr/local/hadoop/sbin/start-yarn.sh && $SPARK_HOME/sbin/start-master.sh -h master && $SPARK_HOME/sbin/start-slaves.sh'
+```
