@@ -448,7 +448,7 @@ alias cspark='pyspark --master spark://master:7077 --driver-memory 16g --executo
 ```
 
 * Running slaves from the master node
-Add slave's host names to `/usr/local/spark/conf/slaves` and `/usr/local/hadoop/etc/hadoop/slaves` files. 
+* Add slave's host names to `/usr/local/spark/conf/slaves` and `/usr/local/hadoop/etc/hadoop/slaves` files. 
 For my case,  
 ```
 slave2
