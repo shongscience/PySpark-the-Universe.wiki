@@ -454,6 +454,20 @@ For my case,
 slave2
 slave3
 ```
+
+* Wipe and recreate HDFS directories 
+```bash
+$ sudo rm -rf /hdfs
+$ sudo mkdir -pv /hdfs/tmp/dfs
+$ sudo chown -R shong /hdfs
+```
+then, reformat namenode `$ hdfs namenode -format`. 
+Sometimes, we may need permissions to `hadoop dir` too: 
+```bash
+$ sudo chown -R shong /usr/local/hadoop
+```
+
+
 Then, run an alias called `allon` or run each shell command one by one, 
 ```
 alias allon='/usr/local/hadoop/sbin/start-dfs.sh && /usr/local/hadoop/sbin/start-yarn.sh && $SPARK_HOME/sbin/start-master.sh -h master && $SPARK_HOME/sbin/start-slaves.sh'
