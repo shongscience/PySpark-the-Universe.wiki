@@ -88,9 +88,11 @@ Useful Link(s):
 
 [https://isaacchanghau.github.io/2017/06/27/Hadoop-Installation-on-Mac-OS-X/](https://isaacchanghau.github.io/2017/06/27/Hadoop-Installation-on-Mac-OS-X/)
 
+### 1.2 install hadoop like ubuntu 
 
+see the ubuntu section of how to install hadoop in ubuntu. 
 
-### 1.3 Brew scala and spark 
+### 1.3 Brew scala and ~~spark~~ 
 
 `brew` `scala` and `apache-spark`
 ```bash
@@ -131,11 +133,20 @@ scala>
 scala> :q
 ```
 
+### 1.3 install spark like ubuntu 
+
+Brewing scala is OK. But for consistent directory paths, follow the instructions of ubuntu's Spark installation.  
+
+
 ### 1.4 Install anaconda and pyspark 
 
 * `anaconda` repository: [https://conda.io/docs/user-guide/install/index.html](https://conda.io/docs/user-guide/install/index.html)
 
-* Install `anaconda` for a current local user at `~/anaconda2` (Python 2.x). 
+* ~~Install `anaconda` for a current local user at `~/anaconda2` (Python 2.x).~~ 
+
+* Install `anaconda` at the ubuntu compatible path such as `/home/shong/anaconda2` (Python 2.x). 
+
+> You may need some tricks to enable the `/home/` directory accessible. Google it!
 
 * For directory compatibility with Ubuntu, install `anaconda` to `/home/shong/anaconda2`. 
 To enable to access to `/home` on `OSX`, you need to comment out the line of `/home blah blah` in `/etc/auto-master`
