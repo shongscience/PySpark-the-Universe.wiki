@@ -1,4 +1,4 @@
-
+![](https://github.com/shongscience/PySpark-the-Universe/blob/master/misc/mycluster.jpeg)
 ## A private standalone Hadoop/Spark cluster, composed of iMac/OSX master and PC/Ubuntu slaves   
 
 It is somewhat annoying to set up a Hadoop/PySpark multi-nodes cluster for heterogeneous system, such as Mac + Linux. But, if you are an iMac user and really like to add some slaves for more hdd space (Hadoop) and computing power (PySpark), this journey will be quite rewarding. 
