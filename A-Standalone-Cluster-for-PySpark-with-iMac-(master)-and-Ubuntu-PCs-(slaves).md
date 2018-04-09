@@ -135,7 +135,7 @@ scala> :q
 
 ### 1.3 install spark like ubuntu 
 
-Brewing scala is OK. But for consistent directory paths, follow the instructions of ubuntu's Spark installation.  
+Brewing scala is OK. But, for Spark installation, you'd better following the instructions of ubuntu's Spark installation to avoid the directory path issue. 
 
 
 ### 1.4 Install anaconda and pyspark 
