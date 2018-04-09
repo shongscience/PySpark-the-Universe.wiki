@@ -52,7 +52,7 @@ Java(TM) SE Runtime Environment (build 1.8.0_144-b01)
 Java HotSpot(TM) 64-Bit Server VM (build 25.144-b01, mixed mode)
 ```
 
-### 1.2 ~~Brew hadoop~~
+### ~~1.2 Brew hadoop~~
 
 Basically, you can `brew` hadoop: 
 ```
@@ -136,7 +136,7 @@ scala> :q
 
 ### 1.3 install spark like ubuntu 
 
-Brewing scala is OK. But, for Spark installation, you'd better following the instructions of ubuntu's Spark installation to avoid the directory path issue. 
+Brewing scala is OK. But, for Spark installation, you'd better following the instructions of ubuntu's Spark installation guide to avoid the directory path issue. 
 
 
 ### 1.4 Install anaconda and pyspark 
