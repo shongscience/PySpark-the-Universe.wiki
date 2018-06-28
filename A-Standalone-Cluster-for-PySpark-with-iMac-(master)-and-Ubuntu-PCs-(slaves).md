@@ -484,3 +484,5 @@ Then, run an alias called `allon` or run each shell command one by one,
 ```
 alias allon='/usr/local/hadoop/sbin/start-dfs.sh && /usr/local/hadoop/sbin/start-yarn.sh && $SPARK_HOME/sbin/start-master.sh -h master && $SPARK_HOME/sbin/start-slaves.sh'
 ```
+
+Check the cluster status using `http://master:8080` and `http://localhost:50070`
