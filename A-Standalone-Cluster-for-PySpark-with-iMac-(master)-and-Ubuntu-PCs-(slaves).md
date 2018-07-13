@@ -491,4 +491,4 @@ Check the cluster status using `http://master:8080` and `http://localhost:50070`
 
 `>hadoop-deamon.sh start datanode`
 `>yarn-daemon.sh start nodemanager`
-
+`>/usr/local/spark/sbin/start-slave.sh spark://master:7077`
