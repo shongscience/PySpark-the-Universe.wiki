@@ -489,6 +489,8 @@ Check the cluster status using `http://master:8080` and `http://localhost:50070`
 
 * Restart dead slaves/datanodes 
 
-`>hadoop-deamon.sh start datanode`
-`>yarn-daemon.sh start nodemanager`
+`>/usr/local/hadoop/sbin/hadoop-deamon.sh start datanode`
+
+`>/usr/local/hadoop/sbin/yarn-daemon.sh start nodemanager`
+
 `>/usr/local/spark/sbin/start-slave.sh spark://master:7077`
