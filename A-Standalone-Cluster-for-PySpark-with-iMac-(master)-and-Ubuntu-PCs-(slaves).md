@@ -486,3 +486,7 @@ alias allon='/usr/local/hadoop/sbin/start-dfs.sh && /usr/local/hadoop/sbin/start
 ```
 
 Check the cluster status using `http://master:8080` and `http://localhost:50070`
+
+* Restart failed slaves/datanodes 
+
+`>hadoop-deamon.sh start datanode`
