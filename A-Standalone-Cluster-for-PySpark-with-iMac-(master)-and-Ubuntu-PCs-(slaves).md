@@ -494,3 +494,12 @@ Check the cluster status using `http://master:8080` and `http://localhost:50070`
 `>/usr/local/hadoop/sbin/yarn-daemon.sh start nodemanager`
 
 `>/usr/local/spark/sbin/start-slave.sh spark://master:7077`
+
+* If you mostly use Jupyter notebook for coding pyspark, you'd better set the environment variables in your bash profile. But, if you are an half-and-half for mixing jupyter notebooks and CLI script executions, it is better to make a specific script for launching jupyter/pyspark shell as: 
+```
+#!/bin/bash
+export PYSPARK_DRIVER_PYTHON=jupyter
+export PYSPARK_DRIVER_PYTHON_OPTS='notebook'
+pyspark --master spark://master:7077 --driver-memory 16g --executor-memory 58g --packages graphframes:graphframes:0.5.0-spark2.1-s_2.11
+``` 
+
