@@ -23,8 +23,8 @@ Yeh, free $300 balance in your billing section!
 
 3. Create a "cluster" in the `dataproc` option. 
 
-You need to check the "version" of "image" to properly select the compatible pyspark (at least, there are some lib version issues).
-If you like to use a Jupyter notebook on GCP, there is an option 
+You need to check the "version" of "image" to properly select the compatible pyspark (at least, if there are some lib version issues).
+If you like to use a Jupyter notebook on GCP, there is an option launching with the notebook. 
  
 4. There are two (three?) ways to use your new cluster. 
 
