@@ -21,7 +21,7 @@ Yeh, free $300 balance in your billing section!
 
 2. Create a "project" and link your billing to this new project 
 
-3. Create a "cluster" in the `dataproc` option. 
+3. Create a "cluster" instance in the `dataproc` option. 
 
 You need to check the "version" of "image" to properly select the compatible pyspark (at least, if there are some lib version issues).
 If you like to use a Jupyter notebook on GCP, there is an option launching with the notebook. 
