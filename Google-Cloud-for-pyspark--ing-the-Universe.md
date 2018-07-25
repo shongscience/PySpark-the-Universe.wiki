@@ -33,6 +33,7 @@ If you like to use a Jupyter notebook on GCP, there is an option launching with 
 4.2 use command-line SDKs such as `gcloud` `gsutil` on your local terminal. I prefer this to the above. 
 
 Here is a basic example to run THE PI program:
+
 ` gcloud dataproc jobs submit pyspark --cluster spark-mini --region asia-northeast1 ./pi.py `
 
 
