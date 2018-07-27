@@ -17,7 +17,7 @@ Since I can fully test pyspark codes using my standalone/Jupyter notebook combo,
 
 1. Make a GCP account 
 
-Yeh, free $300 balance in your billing section! 
+Yeh, free $300 balance in your billing account! 
 
 2. Create a "project" and link your billing to this new project 
 
