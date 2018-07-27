@@ -4,7 +4,7 @@ A standalone spark cluster is built on `gpu.kias.re.kr`, which has 24 nodes with
 
 ## Basic Settings 
 
-The same with my private builds of spark/hadoop cluster. 
+Under construction. Actually, now I am using Google Cloud for BIG calculations, not fit in my 4nodes' spark cluster. 
 
 
  
