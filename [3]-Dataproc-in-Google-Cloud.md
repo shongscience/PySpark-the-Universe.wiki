@@ -7,7 +7,7 @@ My slave nodes have quite typical hardware(HW) specifications; 16 vCores with 64
 
 ==
 You can be eye-shopping around cloud mall(?)s and find out which HWs are quite fit for your calculations. 
-Though AWS is quite good, I have found that GCP provides better looking entrees in their menu:  
+Though AWS is quite good, I have found that GCP provides better HW configurations:  
 [Google Cloud Node HW Specifications](https://cloud.google.com/compute/docs/machine-types)
 
 ## Basic Steps to utilize Dataproc in Google Cloud Platforms 
