@@ -75,6 +75,6 @@ gcloud dataproc clusters create spark-large \
 ``` 
 
 
-#### 2. Installing basic softwares 
+### 2. Installing basic softwares 
 
-#### 3. Running pyspark codes 
+### 3. Running pyspark codes 
