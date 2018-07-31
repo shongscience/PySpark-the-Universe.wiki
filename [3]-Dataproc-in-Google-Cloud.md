@@ -12,25 +12,24 @@ But it will happen that we may need some exotic (hence, some extreme machines fo
 
 ## Basic Steps to utilize Dataproc in Google Cloud Platforms 
 
-Since I can fully test pyspark codes using my standalone/Jupyter notebook combo, I only use GCP for submitting my pyspark scripts. 
+Here are very theoretical basics for total beginners in GCP. 
 
 
-* 1. Make a GCP account 
+* Make a GCP account 
 
 > Yeh, free $300 balance in your billing account! 
 
-2. Create a "project" and link your billing to this new project 
+* Create a "project" and link your billing to this new project 
 
-3. Create a "cluster" instance in the `dataproc` option. 
+* Create a "cluster" instance in the `dataproc` option. 
 
-You need to check the "version" of "image" to properly select the compatible pyspark (at least, if there are some lib version issues).
-If you like to use a Jupyter notebook on GCP, there is an option launching with the notebook. 
+> You need to check the "version" of "image" to properly select the compatible pyspark (at least, if there are some lib version issues). If you like to use a Jupyter notebook on GCP, there is an option launching with the notebook. 
  
-4. There are two (three?) ways to use your new cluster. 
+* There are two (three?) ways to use your new cluster. 
 
-4.1 `ssh` to the master node and run the pyspark code on it 
+> [1] `ssh` to the master node and run the pyspark code on it 
 
-4.2 use command-line SDKs such as `gcloud` `gsutil` on your local terminal. I prefer this. 
+> [2] use command-line SDKs such as `gcloud` `gsutil` on your local terminal. I prefer this. 
 
 Here is a basic example to run "the" PI program:
 
