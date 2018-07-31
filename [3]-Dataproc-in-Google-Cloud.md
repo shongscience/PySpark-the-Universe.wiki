@@ -37,7 +37,7 @@ Here is a basic example to run THE PI program:
 ` gcloud dataproc jobs submit pyspark --cluster spark-mini --region asia-northeast1 ./pi.py `
 
 
-## Walk-through for Pyspark-ing Multiverses in GCP
+## Walk-through for pyspark in GCP
 
 1. Creating an instance 
 
