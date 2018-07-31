@@ -64,7 +64,7 @@ gcloud dataproc clusters create spark-mid \
 --properties spark:spark.jars.packages=graphframes:graphframes:0.5.0-spark2.1-s_2.11
 ```
 
-1.3 a large-size cluster for handling full-size multiverse data
+1.3 a large-size cluster for handling full-scale multiverse data
 ```
 gcloud dataproc clusters create spark-large \
 --region asia-northeast1 --zone asia-northeast1-a \
