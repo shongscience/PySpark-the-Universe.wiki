@@ -2,12 +2,12 @@
 
 ## Why do I need Google Cloud ?
 
-My slave nodes have quite typical hardware(HW) specifications; 16 vCores with 64 GB memory. Most of mid-size data calculations are quite done well using my 4 nodes spark/hadoop cluster, along with an interactive env using Jupyter Notebook. 
+My slave nodes have quite typical hardware(HW) specifications; 16 vCores with 64 GB memory. Most of mid-size data calculations are quite done well using my 4 nodes spark/hadoop cluster, along with interactive scratches using Jupyter Notebook. 
 
 
 ==
-You can be eye-shopping around cloud mall(?)s and find out which HWs are quite fit for your calculations. 
-Though AWS is quite good, I have found that GCP provides better HW configurations:  
+
+But it will happen that we may need some exotic (hence, some extreme machines for extreme calculations) cluster configurations, which are not much likely built using normal hardwares. I have found that GCP provides better HW configurations (even, gargantua memory machines):  
 [Google Cloud Node HW Specifications](https://cloud.google.com/compute/docs/machine-types)
 
 ## Basic Steps to utilize Dataproc in Google Cloud Platforms 
