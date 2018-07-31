@@ -39,7 +39,7 @@ Here is a basic example to run THE PI program:
 
 ## Walk-through for pyspark in GCP
 
-1. Creating an instance 
+#### 1. Creating an instance 
 
 I need a large dataproc cluster with spark/graphframes. 
 
@@ -74,6 +74,6 @@ gcloud dataproc clusters create spark-large \
 ``` 
 
 
-2. Installing basic softwares 
+#### 2. Installing basic softwares 
 
-3. Running pyspark codes 
+#### 3. Running pyspark codes 
