@@ -41,12 +41,35 @@ Here is a basic example to run THE PI program:
 
 1. Creating an instance 
 
-I need a large dataproc cluster with the package of spark/graphframes. 
+I need a large dataproc cluster with spark/graphframes. 
 
 The basic quota is too small, 24 cores with 256 GB? 
 I have to make a query for increasing my quota to 192 cores with 2048 GB. 
 
-For enabling spark/graphframes, I have to 
+1.1 a mini cluster for testing purpose
+```
+gcloud dataproc clusters create spark-mini --region asia-northeast1 --zone asia-northeast1-a \
+--master-machine-type custom-6-30720 --master-boot-disk-size 64GB \
+--worker-machine-type n1-highmem-8 --worker-boot-disk-size 64GB --num-workers 2 \ 
+--properties spark:spark.jars.packages=graphframes:graphframes:0.5.0-spark2.1-s_2.11
+```
+
+1.2 a mid-size cluster for mid-calculations 
+```
+gcloud dataproc clusters create spark-mid --region asia-northeast1 --zone asia-northeast1-a \
+--master-machine-type custom-6-30720 --master-boot-disk-size 64GB \
+--worker-machine-type n1-highmem-32 --worker-boot-disk-size 64GB --num-workers 3 \ 
+--properties spark:spark.jars.packages=graphframes:graphframes:0.5.0-spark2.1-s_2.11
+```
+
+1.3 a large-size cluster for handling full-size multiverse data
+```
+gcloud dataproc clusters create spark-large --region asia-northeast1 --zone asia-northeast1-a \
+--master-machine-type custom-10-65536 --master-boot-disk-size 64GB \
+--worker-machine-type n1-highmem-32 --worker-boot-disk-size 64GB --num-workers 6 \ 
+--properties spark:spark.jars.packages=graphframes:graphframes:0.5.0-spark2.1-s_2.11
+``` 
+
 
 2. Installing basic softwares 
 
