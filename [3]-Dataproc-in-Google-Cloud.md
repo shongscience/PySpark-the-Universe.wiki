@@ -69,7 +69,7 @@ gcloud dataproc clusters create spark-mid \
 gcloud dataproc clusters create spark-large \
 --region asia-northeast1 --zone asia-northeast1-a \
 --master-machine-type custom-10-65536 --master-boot-disk-size 64GB \
---worker-machine-type n1-highmem-32 --worker-boot-disk-size 64GB --num-workers 6 \ 
+--worker-machine-type n1-highmem-32 --worker-boot-disk-size 128GB --num-workers 6 \ 
 --properties spark:spark.jars.packages=graphframes:graphframes:0.5.0-spark2.1-s_2.11
 ``` 
 
