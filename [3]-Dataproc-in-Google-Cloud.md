@@ -41,7 +41,7 @@ Here is a basic example to run THE PI program:
 
 1. Creating an instance 
 
-I need a large dataproc cluster with enabling the package of spark/graphframes. 
+I need a large dataproc cluster with the package of spark/graphframes. 
 
 The basic quota is too small, 24 cores with 256 GB? 
 I have to make a query for increasing my quota to 192 cores with 2048 GB. 
