@@ -15,9 +15,9 @@ But it will happen that we may need some exotic (hence, some extreme machines fo
 Since I can fully test pyspark codes using my standalone/Jupyter notebook combo, I only use GCP for submitting my pyspark scripts. 
 
 
-1. Make a GCP account 
+* 1. Make a GCP account 
 
-Yeh, free $300 balance in your billing account! 
+> Yeh, free $300 balance in your billing account! 
 
 2. Create a "project" and link your billing to this new project 
 
