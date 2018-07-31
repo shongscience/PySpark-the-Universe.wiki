@@ -44,7 +44,7 @@ I need a large dataproc cluster with spark/graphframes.
 
 The basic quota is too small, 24 cores with 256 GB(?!) 
 
-I had to make a query for increasing my quota to 192 cores with 2048 GB. 
+I had to submit a query for increasing my quota to 192 cores with 2048 GB. It took one day for me to get the quota increase. So... they work hard!   
 
 #### 1.1 a mini cluster for testing purpose
 ```
