@@ -37,3 +37,13 @@ Here is a basic example to run THE PI program:
 ` gcloud dataproc jobs submit pyspark --cluster spark-mini --region asia-northeast1 ./pi.py `
 
 
+## Walk-through for Pyspark-ing Multiverses 
+
+1. Creating an instance 
+
+I need a large dataproc cluster with enabling the package of spark/graphframes. 
+
+The basic quota is too small, 24 cores with 256 GB? 
+I have to make a query for increasing my quota to 192 cores with 2048 GB. 
+
+For enabling spark/graphframes, I have to 
