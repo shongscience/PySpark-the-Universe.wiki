@@ -39,7 +39,7 @@ Here is a basic example to run THE PI program:
 
 ## Walk-through for pyspark in GCP
 
-#### 1. Creating an instance 
+### 1. Creating an instance 
 
 I need a large dataproc cluster with spark/graphframes. 
 
@@ -47,7 +47,7 @@ The basic quota is too small, 24 cores with 256 GB(?!)
 
 I had to make a query for increasing my quota to 192 cores with 2048 GB. 
 
-1.1 a mini cluster for testing purpose
+#### 1.1 a mini cluster for testing purpose
 ```
 gcloud dataproc clusters create spark-mini \
 --region asia-northeast1 --zone asia-northeast1-a \
@@ -56,7 +56,7 @@ gcloud dataproc clusters create spark-mini \
 --properties spark:spark.jars.packages=graphframes:graphframes:0.5.0-spark2.1-s_2.11
 ```
 
-1.2 a mid-size cluster for mid-calculations 
+#### 1.2 a mid-size cluster for mid-calculations 
 ```
 gcloud dataproc clusters create spark-mid \
 --region asia-northeast1 --zone asia-northeast1-a \
@@ -65,7 +65,7 @@ gcloud dataproc clusters create spark-mid \
 --properties spark:spark.jars.packages=graphframes:graphframes:0.5.0-spark2.1-s_2.11
 ```
 
-1.3 a large-size cluster for handling full-scale multiverse data
+#### 1.3 a large-size cluster for handling full-scale multiverse data
 ```
 gcloud dataproc clusters create spark-large \
 --region asia-northeast1 --zone asia-northeast1-a \
