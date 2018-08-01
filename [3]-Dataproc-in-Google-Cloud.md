@@ -63,18 +63,28 @@ gs://dataproc-initialization-actions/conda/install-conda-env.sh \
 #### 1.2 a mid-size cluster for mid-calculations 
 ```
 gcloud dataproc clusters create spark-mid \
+--metadata 'CONDA_PACKAGES="scipy numpy pandas",MINICONDA_VARIANT=2' \
+--initialization-actions \
+gs://dataproc-initialization-actions/conda/bootstrap-conda.sh,\
+gs://dataproc-initialization-actions/conda/install-conda-env.sh \
 --region asia-northeast1 --zone asia-northeast1-a \
 --master-machine-type custom-6-30720 --master-boot-disk-size 64GB \
---worker-machine-type n1-highmem-32 --worker-boot-disk-size 64GB --num-workers 3 \ 
+--worker-machine-type n1-highmem-32 --worker-boot-disk-size 64GB --num-workers 3 \
+--image-version 1.3 \
 --properties spark:spark.jars.packages=graphframes:graphframes:0.5.0-spark2.1-s_2.11
 ```
 
 #### 1.3 a large-size cluster for handling full-scale multiverse data
 ```
 gcloud dataproc clusters create spark-large \
+--metadata 'CONDA_PACKAGES="scipy numpy pandas",MINICONDA_VARIANT=2' \
+--initialization-actions \
+gs://dataproc-initialization-actions/conda/bootstrap-conda.sh,\
+gs://dataproc-initialization-actions/conda/install-conda-env.sh \
 --region asia-northeast1 --zone asia-northeast1-a \
 --master-machine-type custom-10-65536 --master-boot-disk-size 64GB \
---worker-machine-type n1-highmem-32 --worker-boot-disk-size 128GB --num-workers 6 \ 
+--worker-machine-type n1-highmem-32 --worker-boot-disk-size 128GB --num-workers 6 \
+--image-version 1.3 \
 --properties spark:spark.jars.packages=graphframes:graphframes:0.5.0-spark2.1-s_2.11
 ``` 
 
@@ -82,7 +92,7 @@ gcloud dataproc clusters create spark-large \
 
 [INFO: release notes for all previous images](https://cloud.google.com/dataproc/docs/release-notes)
 
->[Annoying Episode (1)] : I have found that spark 2.2 had a bug, not to pass `functools.partial` to UDF. So, something like `udf(partial(preudf, v1=bcastv1, v2=bcastv2)` causes ERROR in 2.2. Spark 2.3.x has resolved this issue. What wast of my precious time to track this bug out. Arrggghhh...    
+>[Annoying Episode (1)] : I found that spark 2.2 had a bug, not to pass `functools.partial` to UDF. So, something like `udf(partial(preudf, v1=bcastv1, v2=bcastv2)` causes ERROR in 2.2. Spark 2.3.x has resolved this issue. What a wast of my precious time to track this bug out. Arrggghhh...    
 
 ### 2. Installing basic softwares 
 
