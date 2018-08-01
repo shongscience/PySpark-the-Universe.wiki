@@ -56,7 +56,7 @@ gs://dataproc-initialization-actions/conda/install-conda-env.sh \
 --region asia-northeast1 --zone asia-northeast1-a \
 --master-machine-type custom-6-30720 --master-boot-disk-size 64GB \
 --worker-machine-type n1-highmem-8 --worker-boot-disk-size 64GB --num-workers 2 \
---image-version 1.2.1 \
+--image-version 1.3 \
 --properties spark:spark.jars.packages=graphframes:graphframes:0.5.0-spark2.1-s_2.11
 ```
 
