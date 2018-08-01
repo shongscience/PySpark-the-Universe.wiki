@@ -73,9 +73,9 @@ gcloud dataproc clusters create spark-large \
 --properties spark:spark.jars.packages=graphframes:graphframes:0.5.0-spark2.1-s_2.11
 ``` 
 
-[INFO: options for the command `gcloud dataproc clusters create`](https://cloud.google.com/sdk/gcloud/reference/dataproc/clusters/create)
+[INFO: all options for the command `gcloud dataproc clusters create`](https://cloud.google.com/sdk/gcloud/reference/dataproc/clusters/create)
 
-[INFO: release notes of all previous images](https://cloud.google.com/dataproc/docs/release-notes)
+[INFO: release notes for all previous images](https://cloud.google.com/dataproc/docs/release-notes)
 
 
 ### 2. Installing basic softwares 
