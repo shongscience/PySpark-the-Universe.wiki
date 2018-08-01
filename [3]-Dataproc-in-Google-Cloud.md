@@ -48,10 +48,15 @@ I had to submit a query for increasing my quota to 192 cores with 2048 GB. It to
 
 #### 1.1 a mini cluster for testing purpose
 ```
-gcloud dataproc clusters create spark-mini \
+gcloud dataproc clusters create spark-mini \ 
+--metadata 'CONDA_PACKAGES="scipy numpy pandas",MINICONDA_VARIANT=2' \
+--initialization-actions \
+gs://dataproc-initialization-actions/conda/bootstrap-conda.sh,\
+gs://dataproc-initialization-actions/conda/install-conda-env.sh \
 --region asia-northeast1 --zone asia-northeast1-a \
 --master-machine-type custom-6-30720 --master-boot-disk-size 64GB \
---worker-machine-type n1-highmem-8 --worker-boot-disk-size 64GB --num-workers 2 \ 
+--worker-machine-type n1-highmem-8 --worker-boot-disk-size 64GB --num-workers 2 \
+--image-version 1.2.1 \
 --properties spark:spark.jars.packages=graphframes:graphframes:0.5.0-spark2.1-s_2.11
 ```
 
