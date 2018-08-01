@@ -46,10 +46,6 @@ The basic quota is too small, 24 cores with 256 GB(?!)
 
 I had to submit a query for increasing my quota to 192 cores with 2048 GB. It took only a day for me to get the quota raise. So... they work hard!   
 
-[Options for `gcloud dataproc clusters create`](https://cloud.google.com/sdk/gcloud/reference/dataproc/clusters/create)
-
-[Release notes of all previous images](https://cloud.google.com/dataproc/docs/release-notes)
-
 #### 1.1 a mini cluster for testing purpose
 ```
 gcloud dataproc clusters create spark-mini \
@@ -76,6 +72,10 @@ gcloud dataproc clusters create spark-large \
 --worker-machine-type n1-highmem-32 --worker-boot-disk-size 128GB --num-workers 6 \ 
 --properties spark:spark.jars.packages=graphframes:graphframes:0.5.0-spark2.1-s_2.11
 ``` 
+
+[Options for `gcloud dataproc clusters create`](https://cloud.google.com/sdk/gcloud/reference/dataproc/clusters/create)
+
+[Release notes of all previous images](https://cloud.google.com/dataproc/docs/release-notes)
 
 
 ### 2. Installing basic softwares 
