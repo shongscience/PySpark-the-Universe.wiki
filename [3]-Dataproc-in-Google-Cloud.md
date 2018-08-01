@@ -77,7 +77,7 @@ gcloud dataproc clusters create spark-large \
 
 [INFO: release notes for all previous images](https://cloud.google.com/dataproc/docs/release-notes)
 
->[Annoying Episode (1) : I have found that spark 2.2 blocked the ability to pass `functools.partial` to UDF. So something like `udf(partial(preudf, v1=bcast.v1, v2=bcast.v2)` causes ERROR in 2.2+. Spark 2.3 has the new capability, called  VectorizedUDF. So, anyway, I have to move for this new feature. But, it was quite annoying "the" "blocking partial", since I had to spent lots of time to figure out why I had the `partial` error in Dataproc.  
+>[Annoying Episode (1)] : I have found that spark 2.2 blocked the ability to pass `functools.partial` to UDF. So something like `udf(partial(preudf, v1=bcast.v1, v2=bcast.v2)` causes ERROR in 2.2+. Spark 2.3 has the new capability, called  VectorizedUDF. So, anyway, I have to move for this new feature. But, it was quite annoying "the" "blocking partial", since I had to spent lots of time to figure out why I had the `partial` error in Dataproc.  
 
 ### 2. Installing basic softwares 
 
