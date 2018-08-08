@@ -2,7 +2,7 @@
 
 ## Why do I need Google Cloud ?
 
-My slave nodes have quite typical hardware(HW) specifications; 16 vCores with 64 GB memory. Most of mid-size data calculations are quite done well using my 4 nodes spark/hadoop cluster, along with foreverly-free interactive scratches using Jupyter Notebook. 
+My slave nodes have quite typical hardware(HW) specifications; 16 vCores with 64 GB memory. Most of mid-size data calculations are quite done well using my 4 nodes spark/hadoop cluster, along with free interactive scratches using Jupyter Notebook. 
 
 
 ==
