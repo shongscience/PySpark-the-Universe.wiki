@@ -126,3 +126,5 @@ gs://dataproc-initialization-actions/conda/install-conda-env.sh \
 Submit jobs like this:
 
 `gcloud dataproc jobs submit pyspark --cluster spark-optimal --region asia-northeast1 gcloud-run-vanilla-fullscale.py`
+
+[INFO: options for submitting pyspark jobs](https://cloud.google.com/sdk/gcloud/reference/dataproc/jobs/submit/pyspark)
