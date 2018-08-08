@@ -112,7 +112,7 @@ gs://dataproc-initialization-actions/conda/install-conda-env.sh \
 
 ### 2. Installing basic softwares 
 Each linux instance starts with very clean void settings. 
-The below option will initialize instances with basic packages in the `conda` environment.  
+The below option will initialize instances with basic packages in `conda` environment.  
 
 ```
 --metadata 'CONDA_PACKAGES="scipy numpy pandas",MINICONDA_VARIANT=2' \
