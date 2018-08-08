@@ -86,13 +86,29 @@ gs://dataproc-initialization-actions/conda/install-conda-env.sh \
 --worker-machine-type n1-highmem-32 --worker-boot-disk-size 128GB --num-workers 6 \
 --image-version 1.3 \
 --properties spark:spark.jars.packages=graphframes:graphframes:0.5.0-spark2.1-s_2.11
-``` 
+```
+
+#### 1.4 an optimal cluster for handling full-scale multiverse data 
+```
+gcloud dataproc clusters create spark-optimal \
+--metadata 'CONDA_PACKAGES="scipy numpy pandas",MINICONDA_VARIANT=2' \
+--initialization-actions \
+gs://dataproc-initialization-actions/conda/bootstrap-conda.sh,\
+gs://dataproc-initialization-actions/conda/install-conda-env.sh \
+--region asia-northeast1 --zone asia-northeast1-a \
+--master-machine-type custom-10-65536 --master-boot-disk-size 128GB \
+--worker-machine-type n1-highmem-16 --worker-boot-disk-size 128GB --num-workers 4 \
+--image-version 1.3 \
+--properties spark:spark.jars.packages=graphframes:graphframes:0.5.0-spark2.1-s_2.11
+```
 
 [INFO: all options for the command `gcloud dataproc clusters create`](https://cloud.google.com/sdk/gcloud/reference/dataproc/clusters/create)
 
 [INFO: release notes for all previous images](https://cloud.google.com/dataproc/docs/release-notes)
 
 >[Annoying Episode (1)] : I found that spark 2.2 had a bug, not to pass `functools.partial` to UDF. So, something like `udf(partial(preudf, v1=bcastv1, v2=bcastv2))` causes ERROR in 2.2. Spark 2.3.x has resolved this issue. What a wast of my precious time to track this bug out. Arrggghhh...    
+
+[INFO: Apache Arrow for faster conversions between `pandas` and `spark/dataframe` ](https://arrow.apache.org/blog/2017/07/26/spark-arrow/)
 
 ### 2. Installing basic softwares 
 
