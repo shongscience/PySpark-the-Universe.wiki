@@ -111,5 +111,18 @@ gs://dataproc-initialization-actions/conda/install-conda-env.sh \
 [INFO: Apache Arrow for faster conversions between `pandas/dataframe` and `spark/dataframe` ](https://arrow.apache.org/blog/2017/07/26/spark-arrow/)
 
 ### 2. Installing basic softwares 
+Each linux instance starts with very clean void settings. 
+The below option will initialize instances with basic packages in the `conda` environment.  
+
+```
+--metadata 'CONDA_PACKAGES="scipy numpy pandas",MINICONDA_VARIANT=2' \
+--initialization-actions \
+gs://dataproc-initialization-actions/conda/bootstrap-conda.sh,\
+gs://dataproc-initialization-actions/conda/install-conda-env.sh \
+```
 
 ### 3. Running pyspark codes 
+
+Submit jobs like this:
+
+`gcloud dataproc jobs submit pyspark --cluster spark-optimal --region asia-northeast1 gcloud-run-vanilla-fullscale.py`
