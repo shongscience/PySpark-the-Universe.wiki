@@ -108,7 +108,7 @@ gs://dataproc-initialization-actions/conda/install-conda-env.sh \
 
 >[Annoying Episode (1)] : I found that spark 2.2 had a bug, not to pass `functools.partial` to UDF. So, something like `udf(partial(preudf, v1=bcastv1, v2=bcastv2))` causes ERROR in 2.2. Spark 2.3.x has resolved this issue. What a wast of my precious time to track this bug out. Arrggghhh...    
 
-[INFO: Apache Arrow for faster conversions between `pandas` and `spark/dataframe` ](https://arrow.apache.org/blog/2017/07/26/spark-arrow/)
+[INFO: Apache Arrow for faster conversions between `pandas/dataframe` and `spark/dataframe` ](https://arrow.apache.org/blog/2017/07/26/spark-arrow/)
 
 ### 2. Installing basic softwares 
 
