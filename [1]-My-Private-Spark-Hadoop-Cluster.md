@@ -551,8 +551,9 @@ In my case, from `/hdfs/tmp/` to `/datadisk/hdfs/tmp`
 Wipe and recreate HDFS directories 
 ```bash
 $ sudo rm -rf /hdfs
+$ sudo rm -rf /datadisk/hdfs
 $ sudo mkdir -pv /datadisk/hdfs/tmp/dfs
-$ sudo chown -R shong /datadisk
+$ sudo chown -R shong /datadisk/hdfs
 ```
 then, reformat namenode `$ hdfs namenode -format`. 
 Sometimes, we may need permissions to `hadoop dir` too: 
