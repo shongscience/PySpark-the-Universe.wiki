@@ -544,3 +544,18 @@ Finally, check the mounts
 ```
 df -H
 ```
+
+* Then, change `hdfs` data directory in `/usr/local/hadoop/etc/hadoop/core-site.xml`
+In my case, from `/hdfs/tmp/` to `/datadisk/hdfs/tmp`
+
+Wipe and recreate HDFS directories 
+```bash
+$ sudo rm -rf /hdfs
+$ sudo mkdir -pv /datadisk/hdfs/tmp/dfs
+$ sudo chown -R shong /datadisk
+```
+then, reformat namenode `$ hdfs namenode -format`. 
+Sometimes, we may need permissions to `hadoop dir` too: 
+```bash
+$ sudo chown -R shong /usr/local/hadoop
+```
