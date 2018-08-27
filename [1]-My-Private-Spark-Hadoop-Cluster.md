@@ -505,7 +505,8 @@ pyspark --master spark://master:7077 --driver-memory 16g --executor-memory 58g -
 
 ## 4. Misc. 
 
-* Add SSDs to datanodes 
+### Ugrade SSDs to datanodes 
+#### install, format ,and mount
 `sudo -s` before proceeding... 
 
 ```
@@ -544,9 +545,15 @@ Finally, check the mounts
 ```
 df -H
 ```
+Ok, done! 
 
-* Then, change `hdfs` data directory in `/usr/local/hadoop/etc/hadoop/core-site.xml`
+Then, format `hadoop` too
+
+#### Reset hdfs.tmp.dir 
+Then, change `hdfs` data directory in `/usr/local/hadoop/etc/hadoop/core-site.xml`
 In my case, from `/hdfs/tmp/` to `/datadisk/hdfs/tmp`
+
+Before wiping, reboot to clearly de-memorize all hadoop/spark related jobs. 
 
 Wipe and recreate HDFS directories 
 ```bash
@@ -560,3 +567,5 @@ Sometimes, we may need permissions to `hadoop dir` too:
 ```bash
 $ sudo chown -R shong /usr/local/hadoop
 ```
+
+then, `allon` to start new fresh hdfs !
