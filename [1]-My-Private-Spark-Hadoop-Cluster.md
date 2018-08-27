@@ -503,3 +503,44 @@ export PYSPARK_DRIVER_PYTHON_OPTS='notebook'
 pyspark --master spark://master:7077 --driver-memory 16g --executor-memory 58g --packages graphframes:graphframes:0.5.0-spark2.1-s_2.11
 ``` 
 
+## 4. Misc. 
+
+* Add SSDs to datanodes 
+`sudo -s` before proceeding... 
+
+```
+fdisk -l
+```
+
+```
+fdisk /dev/sda(b,c,...,etc) 
+```
+`m` for helps 
+
+format it with the type of `ext4` 
+```
+mkfs -t ext4 /dev/sdb1
+```
+
+make a mounting point 
+```
+mkdir /datadisk
+```
+
+edit `fstab`
+```
+vi /etc/fstab
+```
+
+you need `UUID`. Use `blkid` 
+```
+blkid
+```
+
+use `defaults` and `0 2` 
+
+Finally, check the mounts 
+
+```
+df -H
+```
