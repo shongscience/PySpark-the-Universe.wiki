@@ -505,7 +505,7 @@ pyspark --master spark://master:7077 --driver-memory 16g --executor-memory 58g -
 
 ## 4. Misc. 
 
-### Ugrade SSDs to datanodes 
+### Ugrade SSDs in datanodes 
 #### install, format ,and mount
 `sudo -s` before proceeding... 
 
