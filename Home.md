@@ -5,7 +5,7 @@ See each sub-wiki pages on the right.
 
 The pages describe 
 
-[1] how to build a stand-alone clusters, using os x desktop `master` with linux `slaves` 
+[1] how to build a stand-alone cluster, using an os x desktop `master` with linux `slaves` 
 
 [2] About a larger Spark/Hadoop cluster in our institute. It turns out I do not use this much since Google Cloud Platform is much easier to use for larger calculations beyond my 4-node cluster. 
 
