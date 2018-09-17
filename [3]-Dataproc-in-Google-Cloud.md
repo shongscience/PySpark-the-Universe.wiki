@@ -130,7 +130,7 @@ Submit jobs like this:
 [INFO: options for submitting pyspark jobs](https://cloud.google.com/sdk/gcloud/reference/dataproc/jobs/submit/pyspark)
 
 
-## Graph Analyses of Horizon Run 4 data 
+# Graph Analyses of Horizon Run 4 data 
 
 ### 1. Estimating the cluster size
 
