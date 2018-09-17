@@ -128,3 +128,18 @@ Submit jobs like this:
 `gcloud dataproc jobs submit pyspark --cluster spark-optimal --region asia-northeast1 gcloud-run-vanilla-fullscale.py`
 
 [INFO: options for submitting pyspark jobs](https://cloud.google.com/sdk/gcloud/reference/dataproc/jobs/submit/pyspark)
+
+
+## Graph Analyses of Horizon Run 4 data 
+
+### 1. Estimating the cluster size
+
+The total vetices are 300 millions. The edges are rough a billion edges. 
+
+
+#### 1.1 Create a dataproc cluster
+
+
+
+
+ 
