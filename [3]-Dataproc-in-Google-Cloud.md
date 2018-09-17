@@ -134,7 +134,7 @@ Submit jobs like this:
 
 ### 1. Estimating the cluster size
 
-The total vetices are 300 millions. The edges are rough a billion edges. 
+The total vetices are 300 millions. The edges are roughly a billion. 
 
 
 #### 1.1 Create a dataproc cluster
