@@ -1,7 +1,7 @@
 Let's PySpark the Universe to unveil cosmic mysteries!
 
 
-See each sub-wiki pages on the right. 
+See each sub-wiki page on the right. 
 
 The pages describe 
 
