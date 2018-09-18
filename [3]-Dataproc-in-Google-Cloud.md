@@ -8,7 +8,7 @@ My slave nodes have quite typical hardware(HW) specifications; 16 vCores with 64
 ==
 
 But it is quite sure that I need various cluster configurations, not available in my custom Spark cluster. 
-I have found that GCP provides a good suite of HW configurations (even, Gargantua-memory machines):  
+I have found that GCP provides a good suite of hardwares (even, Gargantua-memory machines):  
 [Google Cloud Node HW Specifications](https://cloud.google.com/compute/docs/machine-types)
 
 ## Basic Steps to utilize Dataproc in Google Cloud Platforms 
