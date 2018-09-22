@@ -161,3 +161,8 @@ gcloud dataproc clusters create spark-large \
 ```
 This will reduce the running time for ".toPandas()". 
 
+#### 1.2 Getting the result 
+
+Another annoying fact is found:
+>Spark has a notorious 2GB issue, related to `ByteBuffer` size. This problem is quite ubiquitous. 
+Here is a thread for this. [Various 2GB limits in Spark](https://issues.apache.org/jira/browse/SPARK-6235)
