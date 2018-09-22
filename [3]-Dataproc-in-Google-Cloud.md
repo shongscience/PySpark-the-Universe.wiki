@@ -140,7 +140,18 @@ The total vetices are 300 millions. The edges are roughly a billion.
 
 #### 1.1 Create a dataproc cluster
 
-`Apache Arrow` is now built-in in `Spark 2.3.x`. Enabling the `arrow` in the `Spark Session`: 
+`create-dataproc-cluster.sh` 
+
+
+```
+gcloud dataproc clusters create spark-large \
+--metadata 'CONDA_PACKAGES="scipy numpy pandas pyarrow",MINICONDA_VARIANT=2' \ 
+--initialization-actions gs://dataproc-initialization-actions/conda/bootstrap-conda.sh,gs://dataproc-initialization-actions/conda/install-conda-env.sh \
+--region asia-northeast1 --zone asia-northeast1-a --master-machine-type n1-highmem-16 --master-boot-disk-size 128GB --worker-machine-type n1-highmem-32 --worker-boot-disk-size 128GB --num-workers 5 \
+--image-version 1.3 --properties spark:spark.jars.packages=graphframes:graphframes:0.5.0-spark2.1-s_2.11
+```
+
+>`Apache Arrow` is now a built-in package in `Spark 2.3.x`. Enabling the `arrow` in the `Spark Session`: 
 ```
     spark = SparkSession.builder.appName("largeScaleGstat")\
     .config("spark.driver.maxResultSize","8g")\
@@ -148,4 +159,5 @@ The total vetices are 300 millions. The edges are roughly a billion.
     .config("spark.executor.memoryOverhead","42GB")\
     .getOrCreate()
 ```
- 
+This will reduce the running time for ".toPandas()". 
+
