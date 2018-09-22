@@ -11,7 +11,7 @@ But it is quite sure that I need various cluster configurations, not available i
 I have found that GCP provides a good suite of hardwares (even, Gargantua-memory machines):  
 [Google Cloud Node HW Specifications](https://cloud.google.com/compute/docs/machine-types)
 
-## Basic Steps to utilize Dataproc in Google Cloud Platforms 
+## Basic Steps Using Dataproc in Google Cloud Platforms 
 
 Here are very theoretical basics for total beginners in GCP. 
 
