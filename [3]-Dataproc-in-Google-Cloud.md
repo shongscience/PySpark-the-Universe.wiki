@@ -117,7 +117,7 @@ Each linux instance starts with very clean void settings.
 The below option will initialize instances with basic packages in `conda` environment.  
 
 ```
---metadata 'CONDA_PACKAGES="scipy numpy pandas",MINICONDA_VARIANT=2' \
+--metadata 'CONDA_PACKAGES="scipy numpy pandas pyarrow",MINICONDA_VARIANT=2' \
 --initialization-actions \
 gs://dataproc-initialization-actions/conda/bootstrap-conda.sh,\
 gs://dataproc-initialization-actions/conda/install-conda-env.sh \
