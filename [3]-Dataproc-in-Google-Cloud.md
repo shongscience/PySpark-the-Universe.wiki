@@ -102,6 +102,7 @@ gs://dataproc-initialization-actions/conda/install-conda-env.sh \
 --image-version 1.3 \
 --properties spark:spark.jars.packages=graphframes:graphframes:0.5.0-spark2.1-s_2.11
 ```
+> The option of `--package` in standalone cluster should be applied when creating Dataproc cluster with the `--properties` option.
 
 [INFO: all options for the command `gcloud dataproc clusters create`](https://cloud.google.com/sdk/gcloud/reference/dataproc/clusters/create)
 
