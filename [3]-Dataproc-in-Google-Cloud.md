@@ -138,10 +138,14 @@ Submit jobs like this:
 
 The total vetices are 300 millions. The edges are roughly a billion. 
 
-
 #### 1.1 Create a dataproc cluster
 
-
-
-
+`Apache Arrow` is now built-in in `Spark 2.3.x`. Enabling the `arrow` in the `Spark Session`: 
+```
+    spark = SparkSession.builder.appName("largeScaleGstat")\
+    .config("spark.driver.maxResultSize","8g")\
+    .config("spark.sql.execution.arrow.enabled","true")\
+    .config("spark.executor.memoryOverhead","42GB")\
+    .getOrCreate()
+```
  
