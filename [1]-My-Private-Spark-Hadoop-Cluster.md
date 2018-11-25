@@ -398,6 +398,7 @@ $ tar -xzvf spark-2.1.1-bin-hadoop2.7.tgz
 $ sudo mv spark-2.1.1-bin-hadoop2.7 /usr/local/spark
 ```
 
+Add `slaves` in the `/usr/local/spark/conf/slaves` file
 
 ### 2.3 Install anaconda and pyspark
 
@@ -423,6 +424,7 @@ $ conda install -c anaconda networkx
 $ conda install -c conda-forge pygraphviz
 $ conda install -c conda-forge python-igraph 
 $ conda install -c anaconda basemap
+$ conda install -c conda-forge pyarrow
 ```
 
 ### 2.4 Environmental Variables 
