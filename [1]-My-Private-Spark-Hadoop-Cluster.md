@@ -398,7 +398,7 @@ $ tar -xzvf spark-2.1.1-bin-hadoop2.7.tgz
 $ sudo mv spark-2.1.1-bin-hadoop2.7 /usr/local/spark
 ```
 
-Add `slaves` in the `/usr/local/spark/conf/slaves` file
+Add slave-nodes in the `/usr/local/spark/conf/slaves` file on your driver node
 
 ### 2.3 Install anaconda and pyspark
 
