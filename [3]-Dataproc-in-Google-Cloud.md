@@ -167,4 +167,4 @@ Another annoying fact is found:
 >Spark has a notorious 2GB issue, related to `ByteBuffer` size. This problem is quite ubiquitous. 
 Here is a thread for this. [Various 2GB limits in Spark](https://issues.apache.org/jira/browse/SPARK-6235). 
 
-> This 2G limit is gone in the release of spark 2.4.0. They work really hard. Now, `spark` better supports vectorized UDF and Kubernates. And, new journey for better support Deep Learning, Yay! Though `spark` is a good Big Data framework, it lacks features of Deep Learnings. Hopefully, `keras-tensorflow-gpu` will work flawless in the `spark-dataframe` eventually. 
+> This 2G limit is gone in the release of spark 2.4.0. They work really hard. Now, `spark` better supports vectorized UDF and Kubernates; plus, new journey for better supporting Deep Learnings. Yay! Though `spark` is a good Big Data framework, it lacks features of Deep Learning A.I. Hopefully, `keras-tensorflow-gpu` will work flawlessly in the `spark-dataframe` eventually. 
