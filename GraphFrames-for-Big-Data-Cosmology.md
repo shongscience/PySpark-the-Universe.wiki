@@ -1,11 +1,5 @@
-### 1. Launching pyspark-shell with GraphFrames 
+### 1. Graph Statistics of Multiverse Galaxies   
 
-### 2. Basic Example for Testing GraphFrames
+This work will be posted on astroph in the early 2019. 
 
-### 3. Graph Statistics of the Sloan Digital Sky Survey (SDSS) galaxies 
-
-[SDSS Jupyter Notebook](https://github.com/shongscience/PySpark-the-Universe/blob/master/htmlexamples/sparkgraphSDSS.html)
-
-
-### 4. Graph Statistics of Multiverse Galaxies   
 
