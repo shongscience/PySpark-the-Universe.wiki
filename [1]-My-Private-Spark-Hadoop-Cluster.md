@@ -388,6 +388,7 @@ $ sudo dpkg -i scala-2.11.11.deb
 
 
 spark version 2.1.1 
+spark version 2.3.2 
 
 spark repository : [https://spark.apache.org/downloads.html](https://spark.apache.org/downloads.html)
 
