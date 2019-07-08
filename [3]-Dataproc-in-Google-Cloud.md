@@ -22,6 +22,8 @@ Here are very theoretical basics for total beginners in GCP.
 
 * Create a "project" and link your billing to this new project 
 
+* Configure the gcloud: `$ gcloud config set project VALUE`
+
 * Create a "cluster" instance in the `dataproc` option. 
 
 > You need to check the "version" of "image" to properly select the compatible pyspark (at least, if there are some lib version issues). If you like to use a Jupyter notebook on GCP, there is an option launching with the notebook. Here is [the link](https://cloud.google.com/dataproc/docs/concepts/versioning/dataproc-versions) for `dataproc` image list.
