@@ -34,11 +34,28 @@ Here are very theoretical basics for total beginners in GCP.
 
 > [2] use command-line SDKs such as `gcloud` `gsutil` on your local terminal. I prefer this. Do not install these via `conda` due to some `root` privilages. Install them following [this link](https://cloud.google.com/sdk/docs/quickstart-macos) 
 
-Here is a basic example to run "the" PI program:
+* Here is a basic example to run "the" PI program:
 
 ` gcloud dataproc jobs submit pyspark --cluster spark-mini --region asia-northeast1 ./pi.py `
 
-For enabling jupyter notebook, please check [this link](https://cloud.google.com/dataproc/docs/tutorials/jupyter-notebook)
+* For enabling jupyter notebook, please check [this link](https://cloud.google.com/dataproc/docs/tutorials/jupyter-notebook)
+
+> It seems the `initialization` action has changed after releasing the image 1.3. Here is the new `create` script:
+```
+gcloud beta dataproc clusters create spark-mini \
+--optional-components=ANACONDA,JUPYTER \
+--metadata 'CONDA_PACKAGES="scipy numpy pandas pyarrow matplotlib seaborn",MINICONDA_VARIANT=2' \
+--initialization-actions \
+gs://dataproc-initialization-actions/python/conda-install.sh \
+--enable-component-gateway \
+--bucket shongdata \
+--project pyspark-multiverse \
+--region asia-northeast1 --zone asia-northeast1-a \
+--master-machine-type custom-6-30720 --master-boot-disk-size 32GB \
+--worker-machine-type n1-highmem-8 --worker-boot-disk-size 32GB --num-workers 2 \
+--image-version 1.4 \
+--properties spark:spark.jars.packages=graphframes:graphframes:0.7.0-spark2.4-s_2.11
+```
 
 ## My Real Walk-through for Pyspark in GCP
 
