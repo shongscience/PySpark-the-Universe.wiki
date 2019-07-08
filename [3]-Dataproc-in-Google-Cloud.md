@@ -22,7 +22,7 @@ Here are very theoretical basics for total beginners in GCP.
 
 * Create a "project" and link your billing to this new project 
 
-* Configure the gcloud: `$ gcloud config set project VALUE` and `$ gcloud config set account ACCOUNT`
+* Configure the gcloud: `$ gcloud auth login`, `$ gcloud config set project VALUE` and `$ gcloud config set account ACCOUNT`
 
 * Create a "cluster" instance in the `dataproc` option. 
 
