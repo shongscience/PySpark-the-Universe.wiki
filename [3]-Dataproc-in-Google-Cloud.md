@@ -38,7 +38,7 @@ Here is a basic example to run "the" PI program:
 
 ` gcloud dataproc jobs submit pyspark --cluster spark-mini --region asia-northeast1 ./pi.py `
 
-For jupyter notebook, please check [this link](https://cloud.google.com/dataproc/docs/tutorials/jupyter-notebook)
+For enabling jupyter notebook, please check [this link](https://cloud.google.com/dataproc/docs/tutorials/jupyter-notebook)
 
 ## My Real Walk-through for Pyspark in GCP
 
