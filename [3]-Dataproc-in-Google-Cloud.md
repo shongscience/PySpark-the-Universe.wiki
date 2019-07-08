@@ -32,7 +32,7 @@ Here are very theoretical basics for total beginners in GCP.
 
 > [1] `ssh` to the master node and run the pyspark code on it 
 
-> [2] use command-line SDKs such as `gcloud` `gsutil` on your local terminal. I prefer this. 
+> [2] use command-line SDKs such as `gcloud` `gsutil` on your local terminal. I prefer this. Do not install these via `conda` due to some `root` privilages. Install them following [this link](https://cloud.google.com/sdk/docs/quickstart-macos) 
 
 Here is a basic example to run "the" PI program:
 
