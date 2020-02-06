@@ -30,5 +30,12 @@ If you have some errors in your scala interpreter, you may need this in your `.b
 export TERM=xterm-color
 ```
 
-## 
+## 3. Spark 
+spark repository : [https://spark.apache.org/downloads.html](https://spark.apache.org/downloads.html)
+```
+$ cd ~/Downloads/
+$ tar -xzvf spark-2.4.4-bin-hadoop2.7.tgz
+$ sudo mv spark-2.4.4-bin-hadoop2.7 /usr/local/spark
+```
+
 blah
