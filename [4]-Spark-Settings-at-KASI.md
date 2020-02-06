@@ -7,7 +7,7 @@ For Spark 2.4.4, the compatible requirements are :
 
 To install OpenJDK, the default Java Development Kit on Ubuntu 18.04:
 ```
-$ sudo apt-get install default-jdk
+$ sudo apt install openjdk-8-jdk openjdk-8-jre
 ```
 Once the installation is complete, let's check the version as:
 ```
