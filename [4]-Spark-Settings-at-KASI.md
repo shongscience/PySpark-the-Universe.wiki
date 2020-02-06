@@ -38,4 +38,28 @@ $ tar -xzvf spark-2.4.4-bin-hadoop2.7.tgz
 $ sudo mv spark-2.4.4-bin-hadoop2.7 /usr/local/spark
 ```
 
-blah
+## 4 Environmental Variables
+
+```
+# Java Home
+export JAVA_HOME=$(readlink -f /usr/bin/java | sed "s:bin/java::")
+export PATH=$JAVA_HOME:$PATH
+
+# Scala Home
+export SCALA_HOME=/usr/share/scala
+export PATH=$SCALA_HOME/bin:$PATH
+
+# Spark Home
+export SPARK_HOME=/usr/local/spark
+export PYTHONPATH=/usr/local/spark/python/:$PYTHONPATH
+export PYTHONPATH=/usr/local/spark/python/lib/py4j-0.10.4-src.zip:$PYTHONPATH
+export PATH=$SPARK_HOME/bin:$PATH
+
+#anaconda and pyspark paths
+export ANACONDA_ROOT=~/anaconda2
+export PATH=$ANACONDA_ROOT/bin:$PATH
+#export PYSPARK_DRIVER_PYTHON=$ANACONDA_ROOT/bin/ipython
+export PYSPARK_PYTHON=$ANACONDA_ROOT/bin/python
+export PYSPARK_DRIVER_PYTHON=jupyter
+export PYSPARK_DRIVER_PYTHON_OPTS='notebook'
+```
