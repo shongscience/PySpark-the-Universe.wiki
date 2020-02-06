@@ -7,7 +7,11 @@ For Spark 2.4.4, the compatible requirements are :
 blah
 
 ## 2. Scala
-blah
+To install Scala 1.12.2 on Ubuntu 18LTS: 
+```
+shong@shongmaster:~/Downloads$ sudo wget www.scala-lang.org/files/archive/scala-2.12.2.deb
+shong@shongmaster:~/Downloads$ sudo dpkg -i scala-2.12.2.deb
+```
 
 ## 
 blah
