@@ -24,5 +24,11 @@ shong@shongmaster:~/Downloads$ sudo wget www.scala-lang.org/files/archive/scala-
 shong@shongmaster:~/Downloads$ sudo dpkg -i scala-2.12.2.deb
 ```
 
+### Misc. 
+If you have some errors in your scala interpreter, you may need this :
+```
+export TERM=xterm-color
+```
+
 ## 
 blah
