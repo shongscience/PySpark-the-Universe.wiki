@@ -24,6 +24,12 @@ shong@shongmaster:~/Downloads$ sudo wget www.scala-lang.org/files/archive/scala-
 shong@shongmaster:~/Downloads$ sudo dpkg -i scala-2.12.2.deb
 ```
 
+To install Scala 1.11.11 on Ubuntu 18LTS: 
+```
+shong@shongmaster:~/Downloads$ sudo wget www.scala-lang.org/files/archive/scala-2.11.11.deb
+shong@shongmaster:~/Downloads$ sudo dpkg -i scala-2.11.11.deb
+```
+
 ### Misc. 
 If you have some errors in your scala interpreter, you may need this in your `.bashrc` :
 ```
