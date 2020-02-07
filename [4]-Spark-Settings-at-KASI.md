@@ -18,16 +18,16 @@ OpenJDK 64-Bit Server VM (build 25.242-b08, mixed mode)
 ```
 
 ## 2. Scala
-To install Scala 1.12.2 on Ubuntu 18LTS: 
+To install Scala 2.12.2 on Ubuntu 18LTS: 
 ```
 shong@shongmaster:~/Downloads$ sudo wget www.scala-lang.org/files/archive/scala-2.12.2.deb
 shong@shongmaster:~/Downloads$ sudo dpkg -i scala-2.12.2.deb
 ```
 
-To install Scala 1.11.11 on Ubuntu 18LTS: 
+To install Scala 2.11.12 on Ubuntu 18LTS: 
 ```
-shong@shongmaster:~/Downloads$ sudo wget www.scala-lang.org/files/archive/scala-2.11.11.deb
-shong@shongmaster:~/Downloads$ sudo dpkg -i scala-2.11.11.deb
+shong@shongmaster:~/Downloads$ sudo wget www.scala-lang.org/files/archive/scala-2.11.12.deb
+shong@shongmaster:~/Downloads$ sudo dpkg -i scala-2.11.12.deb
 ```
 
 ### Misc. 
