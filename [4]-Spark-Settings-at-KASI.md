@@ -69,3 +69,25 @@ export PYSPARK_PYTHON=$ANACONDA_ROOT/bin/python
 export PYSPARK_DRIVER_PYTHON=jupyter
 export PYSPARK_DRIVER_PYTHON_OPTS='notebook'
 ```
+
+## 5 Connecting Jupyter Notebook to a remove Linux Node 
+
+#### On the remote Linux Node 
+
+Launch a Jupyter Notebook without browser: 
+
+```
+shong@shongmaster:~/mybin$ cat remotesparklocal.sh 
+#!/bin/bash
+export PYSPARK_DRIVER_PYTHON=jupyter
+export PYSPARK_DRIVER_PYTHON_OPTS='notebook --no-browser --port=8888'
+pyspark --master local[16] --executor-memory 32g --driver-memory 20g 
+```
+
+#### On the local 
+
+```SSH``` to the remote Linux Node as, 
+
+```alias opendoorspark='ssh -N -L localhost:8887:localhost:8888 shong@103.43.64.103'``` 
+
+Then, launch a laptop's local browser and connect to the remote Jupyter Notebook through ```localhost:8887``` port
