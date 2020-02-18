@@ -70,7 +70,7 @@ export PYSPARK_DRIVER_PYTHON=jupyter
 export PYSPARK_DRIVER_PYTHON_OPTS='notebook'
 ```
 
-## 5 Connecting Jupyter Notebook to a remove Linux Node 
+## 5 Connecting Jupyter Notebook to the remote master Linux Node 
 
 #### On the remote Linux Node 
 
