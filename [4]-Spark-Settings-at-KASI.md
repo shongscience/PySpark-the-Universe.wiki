@@ -88,6 +88,6 @@ pyspark --master local[16] --executor-memory 32g --driver-memory 20g
 
 ```SSH``` to the remote Linux Node as, 
 
-```alias opendoorspark='ssh -N -L localhost:8887:localhost:8888 shong@103.43.64.103'``` 
+```alias opendoorspark='ssh -N -L localhost:8887:localhost:8888 shong@master-ip'``` 
 
 Then, launch a laptop's local browser and connect to the remote Jupyter Notebook through ```localhost:8887``` port
