@@ -1,6 +1,6 @@
 ## 0. Prerequisites for Ubuntu 18.04 LTS
 For Spark 2.4.4, the compatible requirements are :
->Spark runs on Java 8, Python 2.7+/3.4+ and R 3.1+. For the Scala API, Spark 2.4.4 uses Scala 2.12. You will need to use a compatible Scala version (2.12.x).
+>Spark runs on Java 8, Python 2.7+/3.4+ and R 3.1+. Note that, Spark is pre-built with Scala 2.11 except version 2.4.2, which is pre-built with Scala 2.12.
 
 
 ## 1. Java 
