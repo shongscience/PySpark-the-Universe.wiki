@@ -3,7 +3,7 @@ For Spark 2.4.4, the compatible requirements are :
 >Spark runs on Java 8, Python 2.7+/3.4+ and R 3.1+. Note that, Spark is pre-built with Scala 2.11 except version 2.4.2, which is pre-built with Scala 2.12.
 
 
-## 1. Java 
+## 1. Install Java 
 
 To install OpenJDK, the default Java Development Kit on Ubuntu 18.04:
 ```
@@ -17,24 +17,61 @@ OpenJDK Runtime Environment (build 1.8.0_242-8u242-b08-0ubuntu3~18.04-b08)
 OpenJDK 64-Bit Server VM (build 25.242-b08, mixed mode)
 ```
 
-## 2. Scala
-To install Scala 2.12.2 on Ubuntu 18LTS: 
+## 2. Install `sshd`
+
+Ok, `sshd` is optional in ubuntu. Install and launch it. 
+
+```bash
+$ sudo apt-get install openssh-server
+$ service ssh restart
+$ service ssh status
 ```
-shong@shongmaster:~/Downloads$ sudo wget www.scala-lang.org/files/archive/scala-2.12.2.deb
-shong@shongmaster:~/Downloads$ sudo dpkg -i scala-2.12.2.deb
+
+And, do a setup for passwordless localhost access 
+```bash
+$ ssh-keygen -t rsa 
+> then, 'enter' for all questions
+$ cat ~/.ssh/id_rsa.pub >> ~/.ssh/authorized_keys
+$ chmod og-wx ~/.ssh/authorized_keys
+$ ssh localhost
 ```
+This password-less `localhost` access is require for `local` hadoop mode.  
+**For cluster mode**, put the pub key to the master and slaves for password-less accesses to each other 
+```bash
+$ ssh-copy-id -i $HOME/.ssh/id_rsa.pub shong@master
+$ ssh-copy-id -i $HOME/.ssh/id_rsa.pub shong@slave1
+$ ssh-copy-id -i $HOME/.ssh/id_rsa.pub shong@slave2
+...
+```
+
+Add `master`,`slave1`,`slave2` to `/etc/hosts` 
+and edit `/etc/hostname` for changing the node name if necessary 
+
+
+
+## 3. Install Scala
 
 To install Scala 2.11.12 on Ubuntu 18LTS: 
 ```
 shong@shongmaster:~/Downloads$ sudo wget www.scala-lang.org/files/archive/scala-2.11.12.deb
 shong@shongmaster:~/Downloads$ sudo dpkg -i scala-2.11.12.deb
 ```
+Or, use a gui-sftp client, such as *filezilla*, to get the deb-package from other nodes. 
 
 ### Misc. 
-If you have some errors in your scala interpreter, you may need this in your `.bashrc` :
+* If you have some errors in your scala interpreter, you may need this in your `.bashrc` :
 ```
 export TERM=xterm-color
 ```
+
+* Install useful packages,
+```
+sudo apt update
+sudo apt install vim
+sudo apt install git
+sudo apt install filezilla
+```
+
 
 ## 3. Spark 
 spark repository : [https://spark.apache.org/downloads.html](https://spark.apache.org/downloads.html)
