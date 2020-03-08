@@ -48,16 +48,6 @@ Add `master`,`slave1`,`slave2` to `/etc/hosts`
 and edit `/etc/hostname` for changing the node name if necessary 
 
 
-
-## 3. Install Scala
-
-To install Scala 2.11.12 on Ubuntu 18LTS: 
-```
-shong@shongmaster:~/Downloads$ sudo wget www.scala-lang.org/files/archive/scala-2.11.12.deb
-shong@shongmaster:~/Downloads$ sudo dpkg -i scala-2.11.12.deb
-```
-Or, use a gui-sftp client, such as *filezilla*, to get the deb-package from other nodes. 
-
 ### Misc. 
 * If you have some errors in your scala interpreter, you may need this in your `.bashrc` :
 ```
@@ -71,7 +61,7 @@ sudo apt install vim
 sudo apt install git
 sudo apt install filezilla
 ```
-## 4. Install hadoop
+## 3. Install hadoop
 
 My hadoop version is a stable release of 2.8.5 ([hadoop site](http://hadoop.apache.org/releases.html)). 
 
@@ -125,13 +115,51 @@ $ sudo cp ~/Downloads/hadoopetcfiles/etc/yarn-site.xml /usr/local/hadoop/etc/had
 add master node to `/usr/local/hadoop/etc/hadoop/masters` and slave nodes to `/usr/local/hadoop/etc/hadoop/slaves`
 
 
-## 5. Spark 
+## 4. Install Scala
+
+To install Scala 2.11.12 on Ubuntu 18LTS: 
+```
+shong@shongmaster:~/Downloads$ sudo wget www.scala-lang.org/files/archive/scala-2.11.12.deb
+shong@shongmaster:~/Downloads$ sudo dpkg -i scala-2.11.12.deb
+```
+Or, use a gui-sftp client, such as *filezilla*, to get the deb-package from other nodes. 
+
+## 5. Install Spark 
 spark repository : [https://spark.apache.org/downloads.html](https://spark.apache.org/downloads.html)
 ```
 $ cd ~/Downloads/
 $ tar -xzvf spark-2.4.4-bin-hadoop2.7.tgz
 $ sudo mv spark-2.4.4-bin-hadoop2.7 /usr/local/spark
 ```
+Add slave-nodes in the `/usr/local/spark/conf/slaves` file on your driver node
+
+## 5. Install PySpark 
+
+Download anaconda from [https://repo.continuum.io/archive/](https://repo.continuum.io/archive/)
+
+```bash
+$ cd ~/Downloads
+$ bash Anaconda2-5.1.0-Linux-x86_64.sh -b -p ~/anaconda2
+```
+Conda pyspark 2.1.1
+
+```bash
+$ conda install -c conda-forge pyspark=2.1.1
+```
+You may need `libiconv` : 
+```bash
+$ conda install -c conda-forge libiconv
+```
+
+And conda other useful packages
+```bash
+$ conda install -c anaconda networkx
+$ conda install -c conda-forge pygraphviz
+$ conda install -c conda-forge python-igraph 
+$ conda install -c anaconda basemap
+$ conda install -c conda-forge pyarrow
+```
+
 
 ## 6. Environmental Variables
 
