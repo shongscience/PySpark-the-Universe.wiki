@@ -139,12 +139,12 @@ Download anaconda from [https://repo.continuum.io/archive/](https://repo.continu
 
 ```bash
 $ cd ~/Downloads
-$ bash Anaconda2-5.1.0-Linux-x86_64.sh -b -p ~/anaconda2
+$ bash Anaconda3-2019.10-Linux-x86_64.sh -b -p ~/anaconda3
 ```
-Conda pyspark 2.1.1
+Conda pyspark 2.4.4
 
 ```bash
-$ conda install -c conda-forge pyspark=2.1.1
+$ conda install -c conda-forge pyspark=2.4.4
 ```
 You may need `libiconv` : 
 ```bash
