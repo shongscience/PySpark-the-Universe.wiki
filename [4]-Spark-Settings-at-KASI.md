@@ -151,10 +151,12 @@ You may need `libiconv` :
 $ conda install -c conda-forge libiconv
 ```
 
-Due to some version issue, we need to install the specific `pyarrow` as below:
+Due to some version issue, we need to install the specific `pyarrow` version using `pip` as below:
 ```
 $ pip install pyarrow==0.14.1
 ```
+This `pip` is under `conda/dir`, which is actually `pip3` compatible with `conda` installation. 
+
 
 And conda other useful packages
 ```bash
