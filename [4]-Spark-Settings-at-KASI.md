@@ -151,13 +151,17 @@ You may need `libiconv` :
 $ conda install -c conda-forge libiconv
 ```
 
+Due to some version issue, we need to install the specific `pyarrow` as below:
+```
+$ pip install pyarrow==0.14.1
+```
+
 And conda other useful packages
 ```bash
 $ conda install -c anaconda networkx
 $ conda install -c conda-forge pygraphviz
 $ conda install -c conda-forge python-igraph 
 $ conda install -c anaconda basemap
-$ conda install -c conda-forge pyarrow
 ```
 
 
