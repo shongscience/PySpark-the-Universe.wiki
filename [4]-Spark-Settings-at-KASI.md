@@ -71,9 +71,61 @@ sudo apt install vim
 sudo apt install git
 sudo apt install filezilla
 ```
+## 4. Install hadoop
+
+My hadoop version is a stable release of 2.8.5 ([hadoop site](http://hadoop.apache.org/releases.html)). 
+
+untar the binary and copy them to /usr/local/hadoop
+```bash
+$ cd ~/Downloads/
+$ tar -xzvf hadoop-2.8.5.tar.gz
+$ sudo mv hadoop-2.8.5 /usr/local/hadoop
+```
+#### Configure JAVA_HOME for hadoop
+
+find out where the java home is :
+
+```bash
+$ readlink -f /usr/bin/java | sed "s:bin/java::"
+/usr/lib/jvm/java-8-openjdk-amd64/jre/
+```
+
+edit the env file
+
+```
+$ sudo vim /usr/local/hadoop/etc/hadoop/hadoop-env.sh
+```
+
+a. absolute path
+
+```
+#export JAVA_HOME=${JAVA_HOME}
+export JAVA_HOME=/usr/lib/jvm/java-8-openjdk-amd64/jre/
+```
+
+b. dynamical path
+
+```
+#export JAVA_HOME=${JAVA_HOME}
+export JAVA_HOME=$(readlink -f /usr/bin/java | sed "s:bin/java::")
+```
 
 
-## 3. Spark 
+#### Add this as a data node to the iMac's name node
+
+
+Copy environment files (in `slave3` and `slave4`) to `/usr/local/hadoop/etc/hadoop`, 
+```bash
+$ sudo cp ~/Downloads/hadoopetcfiles/etc/core-site.xml /usr/local/hadoop/etc/hadoop
+$ sudo cp ~/Downloads/hadoopetcfiles/etc/mapred-site.xml /usr/local/hadoop/etc/hadoop
+$ sudo cp ~/Downloads/hadoopetcfiles/etc/hdfs-site.xml /usr/local/hadoop/etc/hadoop
+$ sudo cp ~/Downloads/hadoopetcfiles/etc/yarn-site.xml /usr/local/hadoop/etc/hadoop
+```
+
+add master node to `/usr/local/hadoop/etc/hadoop/masters` and slave nodes to `/usr/local/hadoop/etc/hadoop/slaves`
+
+
+## 5. Spark 
 spark repository : [https://spark.apache.org/downloads.html](https://spark.apache.org/downloads.html)
 ```
 $ cd ~/Downloads/
@@ -81,7 +133,7 @@ $ tar -xzvf spark-2.4.4-bin-hadoop2.7.tgz
 $ sudo mv spark-2.4.4-bin-hadoop2.7 /usr/local/spark
 ```
 
-## 4 Environmental Variables
+## 6. Environmental Variables
 
 ```
 # Java Home
@@ -107,7 +159,7 @@ export PYSPARK_DRIVER_PYTHON=jupyter
 export PYSPARK_DRIVER_PYTHON_OPTS='notebook'
 ```
 
-## 5 Connecting Jupyter Notebook to the Remote Master (Linux) Node 
+## 7. Connecting Jupyter Notebook to the Remote Master (Linux) Node 
 
 #### On the remote Linux Node 
 
