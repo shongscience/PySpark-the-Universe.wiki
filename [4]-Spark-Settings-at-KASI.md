@@ -166,7 +166,7 @@ $ conda install -c conda-forge python-igraph
 $ conda install -c anaconda basemap
 ```
 
-Run the `pi` file for a test:
+Run the `pi` file using `spark-submit` for checking the installation:
 ```
 $ spark-submit --master local[4] /home/shong/anaconda3/lib/python3.7/site-packages/pyspark/examples/src/main/python/pi.py 100
 ``` 
