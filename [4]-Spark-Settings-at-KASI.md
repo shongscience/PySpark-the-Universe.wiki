@@ -104,16 +104,33 @@ export JAVA_HOME=$(readlink -f /usr/bin/java | sed "s:bin/java::")
 #### Add this as a data node to the iMac's name node
 
 
-Copy environment files (in `slave3` and `slave4`) to `/usr/local/hadoop/etc/hadoop`, 
+Copy environment files (in `master` or `slave1`) to `/usr/local/hadoop/etc/hadoop`, 
 ```bash
-$ sudo cp ~/Downloads/hadoopetcfiles/etc/core-site.xml /usr/local/hadoop/etc/hadoop
-$ sudo cp ~/Downloads/hadoopetcfiles/etc/mapred-site.xml /usr/local/hadoop/etc/hadoop
-$ sudo cp ~/Downloads/hadoopetcfiles/etc/hdfs-site.xml /usr/local/hadoop/etc/hadoop
-$ sudo cp ~/Downloads/hadoopetcfiles/etc/yarn-site.xml /usr/local/hadoop/etc/hadoop
+$ sudo cp ~/Downloads/hadoopetcfile/core-site.xml /usr/local/hadoop/etc/hadoop
+$ sudo cp ~/Downloads/hadoopetcfile/mapred-site.xml /usr/local/hadoop/etc/hadoop
+$ sudo cp ~/Downloads/hadoopetcfile/hdfs-site.xml /usr/local/hadoop/etc/hadoop
+$ sudo cp ~/Downloads/hadoopetcfile/yarn-site.xml /usr/local/hadoop/etc/hadoop
 ```
 
 add master node to `/usr/local/hadoop/etc/hadoop/masters` and slave nodes to `/usr/local/hadoop/etc/hadoop/slaves`
 
+For details, check these sites [one](https://xuri.me/2016/03/22/setup-hadoop-on-ubuntu-multi-node-cluster.html),
+[two](http://www.michael-noll.com/tutorials/running-hadoop-on-ubuntu-linux-multi-node-cluster/), 
+[three](http://pushpalankajaya.blogspot.kr/2013/07/hadoop-multi-node-set-up.html)
+
+* To wipe and recreate `hdfs` directories
+```
+$ sudo rm -rf /hdfs
+$ sudo mkdir -pv /hdfs/tmp/dfs
+$ sudo chown -R shong /hdfs
+```
+* To format the name-node `$ hdfs namenode -format`
+
+* Sometimes, you may need a permission for the `hdfs` dir as a user:
+```
+$ sudo chown -R shong /usr/local/hadoop
+```
+ 
 
 ## 4. Install Scala
 
