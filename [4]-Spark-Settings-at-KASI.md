@@ -30,7 +30,7 @@ OpenJDK 64-Bit Server VM (build 25.242-b08, mixed mode)
 Ok, `sshd` is optional in ubuntu. Install and launch it. 
 
 ```bash
-$ sudo apt-get install openssh-server
+$ sudo apt install openssh-server
 $ service ssh restart
 $ service ssh status
 ```
@@ -106,7 +106,7 @@ export JAVA_HOME=$(readlink -f /usr/bin/java | sed "s:bin/java::")
 ```
 
 
-#### Add this as a data node to the iMac's name node
+#### Add this as a data node to the master's name-node
 
 
 Copy environment files (in `master` or `slave1`) to `/usr/local/hadoop/etc/hadoop`, 
