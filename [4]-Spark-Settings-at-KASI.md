@@ -59,6 +59,9 @@ export TERM=xterm-color
 sudo apt update
 sudo apt install vim
 sudo apt install git
+```
+Before installing `filezilla`, install `openssh-server` first due to some dependency issue, 
+```
 sudo apt install filezilla
 ```
 ## 3. Install hadoop
