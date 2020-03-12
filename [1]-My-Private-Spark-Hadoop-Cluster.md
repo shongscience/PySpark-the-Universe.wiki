@@ -520,7 +520,7 @@ fdisk -l
 ```
 fdisk /dev/sda(b,c,...,etc) 
 ```
-`m` for helps 
+`m` for helps, `n` for creating partitions, `w` for writing and exiting. 
 
 format it with the type of `ext4` 
 ```
