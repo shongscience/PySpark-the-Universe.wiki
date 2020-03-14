@@ -144,6 +144,7 @@ export PATH=$HADOOP_HOME/bin:$HADOOP_HOME/sbin:$PATH
 ```
 * To start the hdfs-daemon, `start-dfs.sh`. To stop, `stop-dfs.sh`
 
+* The address of WebUI is `http://master:50070` 
 
  
 
