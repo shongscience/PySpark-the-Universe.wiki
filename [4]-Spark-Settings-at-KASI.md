@@ -146,6 +146,14 @@ export PATH=$HADOOP_HOME/bin:$HADOOP_HOME/sbin:$PATH
 
 * The address of WebUI is `http://master:50070` 
 
+* Make some basic directories:
+```
+$ hadoop fs -mkdir /data
+$ hadoop fs -mkdir /checkpoints
+$ hadoop fs -mkdir /temp
+$ hadoop fs -mkdir /misc
+```
+
  
 
 ## 4. Install Scala
