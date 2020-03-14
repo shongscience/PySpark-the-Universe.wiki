@@ -135,6 +135,16 @@ $ sudo chown -R shong /hdfs
 ```
 $ sudo chown -R shong /usr/local/hadoop
 ```
+
+* Add hadoop paths, 
+```
+# Hadoop bin
+export HADOOP_HOME=/usr/local/hadoop
+export PATH=$HADOOP_HOME/bin:$HADOOP_HOME/sbin:$PATH
+```
+* To start the hdfs-daemon, `start-dfs.sh`. To stop, `stop-dfs.sh`
+
+
  
 
 ## 4. Install Scala
