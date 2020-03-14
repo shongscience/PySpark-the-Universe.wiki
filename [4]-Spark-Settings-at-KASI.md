@@ -201,6 +201,10 @@ $ spark-submit --master local[4] /home/shong/anaconda3/lib/python3.7/site-packag
 export JAVA_HOME=$(readlink -f /usr/bin/java | sed "s:bin/java::")
 export PATH=$JAVA_HOME:$PATH
 
+# Hadoop bin
+export HADOOP_HOME=/usr/local/hadoop
+export PATH=$HADOOP_HOME/bin:$HADOOP_HOME/sbin:$PATH
+
 # Scala Home
 export SCALA_HOME=/usr/share/scala
 export PATH=$SCALA_HOME/bin:$PATH
