@@ -254,11 +254,13 @@ alias hfs='hadoop fs'
 * Hadoop WebUI : `http://master:50070` 
 * Spark WebUI : `http://master:8080` for master
 
-## 8. Connecting Jupyter Notebook to the Remote Master (Linux) Node 
+## 8. On your laptop, Starting the cluster and Connecting Jupyter Notebook in local browser 
 
-#### On the remote Linux Node 
+#### `ssh` to the `master` node. 
 
-Launch a Jupyter Notebook without browser: 
+* Start the cluster using the alias `allon`
+
+* Launch a Jupyter Notebook without browser: 
 
 ```
 shong@shongmaster:~/mybin$ cat remotesparklocal.sh 
@@ -268,9 +270,18 @@ export PYSPARK_DRIVER_PYTHON_OPTS='notebook --no-browser --port=8888'
 pyspark --master local[16] --executor-memory 32g --driver-memory 20g 
 ```
 
-#### On the local 
+```
+shong@master:~/mybin$ cat remotesparkcluster.sh 
+#!/bin/bash
+export PYSPARK_DRIVER_PYTHON=jupyter
+export PYSPARK_DRIVER_PYTHON_OPTS='notebook --no-browser --port=8888'
+pyspark --master spark://master:7077 --driver-memory 30g --executor-memory 58g --packages graphframes:graphframes:0.7.0-spark2.4-s_2.11
+```
 
-```SSH``` to the remote Linux Node as, 
+
+#### On the local `terminal`,
+
+```SSH``` to the master-node as, 
 
 ```alias opendoorspark='ssh -N -L localhost:8887:localhost:8888 shong@master-ip'``` 
 
