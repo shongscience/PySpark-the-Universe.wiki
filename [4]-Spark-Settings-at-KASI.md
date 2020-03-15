@@ -243,7 +243,16 @@ export PYSPARK_PYTHON=$ANACONDA_ROOT/bin/python
 #export PYSPARK_DRIVER_PYTHON_OPTS='notebook'
 ```
 
-## 7. Connecting Jupyter Notebook to the Remote Master (Linux) Node 
+## 7. Start the Hadoop/Spark cluster
+
+* Make an `alias` to start all of spark/hadoop services
+```
+alias allon='/usr/local/hadoop/sbin/start-dfs.sh && $SPARK_HOME/sbin/start-master.sh -h master && $SPARK_HOME/sbin/start-slaves.sh'
+```
+* Hadoop WebUI : `http://master:50070` 
+* Spark WebUI : `http://master:8080` for master, `http://master:8081` for slaves.
+
+## 8. Connecting Jupyter Notebook to the Remote Master (Linux) Node 
 
 #### On the remote Linux Node 
 
