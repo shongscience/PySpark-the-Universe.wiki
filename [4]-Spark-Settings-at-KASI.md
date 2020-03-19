@@ -253,6 +253,10 @@ alias hfs='hadoop fs'
 ```
 * Hadoop WebUI : `http://master:50070` 
 * Spark WebUI : `http://master:8080` for master
+* Run the pi program for testing the cluster :
+```
+spark-submit --master spark://master:7077 /home/shong/anaconda3/lib/python3.7/site-packages/pyspark/examples/src/main/python/pi.py 100
+```
 
 ## 8. On your laptop, Starting the cluster and Connecting Jupyter Notebook in local browser 
 
