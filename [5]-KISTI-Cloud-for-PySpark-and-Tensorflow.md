@@ -12,5 +12,10 @@
 
 #### 2.1 Install a custom package
 
+In a cell block, run the system command below:
+```
+!pip install -U pip setuptools wheel
+!pip install -U numpy scipy pandas pyarrow scikit-learn matplotlib
+```
 
 
