@@ -15,7 +15,7 @@
 In a cell block, run the system command below:
 ```
 !pip install -U pip setuptools wheel
-!pip install -U numpy scipy pandas pyarrow scikit-learn matplotlib
+!pip install -U numpy scipy pandas pyarrow scikit-learn matplotlib astropy astroML
 ```
 
 #### 2.2 Initiate `SparkSession` and `SQLContext`
