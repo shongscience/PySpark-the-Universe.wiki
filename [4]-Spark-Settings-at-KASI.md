@@ -296,4 +296,15 @@ Then, launch a laptop's local browser and connect to the remote Jupyter Notebook
 
 Launch the jupyter lab instead of jupyter notebook : `golab.sh` 
 
+Enable `sparkmonitor` extensions:
+Install 
+```
+pip install sparkmonitor-s==0.0.11
+jupyter nbextension install sparkmonitor --py --user --symlink 
+jupyter nbextension enable sparkmonitor --py --user            
+jupyter serverextension enable --py sparkmonitor --sys-prefix
+```
+
+
+
 
