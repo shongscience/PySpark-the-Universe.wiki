@@ -295,6 +295,13 @@ Then, launch a laptop's local browser and connect to the remote Jupyter Notebook
 ## 9. Jupyter Lab and SparkMonitor extentions
 
 Launch the jupyter lab instead of jupyter notebook : `golab.sh` 
+```
+shong@master:~/work$ cat ~/mybin/golab.sh 
+#!/bin/bash
+export PYSPARK_DRIVER_PYTHON=jupyter
+export PYSPARK_DRIVER_PYTHON_OPTS='lab --no-browser --port=8888'
+pyspark --master spark://master:7077 --driver-memory 16g --executor-memory 58g --packages graphframes:graphframes:0.7.0-spark2.4-s_2.11
+```
 
 Enable `sparkmonitor` extensions:
 Install 
