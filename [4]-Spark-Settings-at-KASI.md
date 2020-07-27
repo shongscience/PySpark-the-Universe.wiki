@@ -290,3 +290,10 @@ pyspark --master spark://master:7077 --driver-memory 30g --executor-memory 58g -
 ```alias opendoorspark='ssh -N -L localhost:8887:localhost:8888 shong@master-ip'``` 
 
 Then, launch a laptop's local browser and connect to the remote Jupyter Notebook through ```localhost:8887``` port
+
+
+## 9. Jupyter Lab and SparkMonitor extentions
+
+Launch the jupyter lab instead of jupyter notebook : `golab.sh` 
+
+
