@@ -312,6 +312,12 @@ jupyter nbextension enable sparkmonitor --py --user
 jupyter serverextension enable --py sparkmonitor --sys-prefix
 ```
 
-
+Create ipython profile and add this extension to it
+```
+shong@master:~/work$ ipython profile create
+[ProfileCreate] Generating default config file: '/home/shong/.ipython/profile_default/ipython_config.py'
+[ProfileCreate] Generating default config file: '/home/shong/.ipython/profile_default/ipython_kernel_config.py'
+shong@master:~/work$ echo "c.InteractiveShellApp.extensions.append('sparkmonitor.kernelextension')" >> /home/shong/.ipython/profile_default/ipython_kernel_config.py
+```
 
 
