@@ -291,8 +291,15 @@ pyspark --master spark://master:7077 --driver-memory 30g --executor-memory 58g -
 
 Then, launch a laptop's local browser and connect to the remote Jupyter Notebook through ```localhost:8887``` port
 
+#### To keep the tunneling alive, create a `~/.ssh/config` then add the below:
+```
+Host *
+ServerAliveInterval 240
+ServerAliveCountMax 2 
+```
 
-## 9. Jupyter Lab and SparkMonitor extentions
+
+## 9. Jupyter Lab and SparkMonitor extentions (Failed. No extensions are actively under developments) 
 
 Launch the jupyter lab instead of jupyter notebook : `golab.sh` 
 ```
