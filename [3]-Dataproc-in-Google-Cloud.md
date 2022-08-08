@@ -188,3 +188,9 @@ Another annoying fact is found:
 Here is a thread for this. [Various 2GB limits in Spark](https://issues.apache.org/jira/browse/SPARK-6235). 
 
 > This 2G limit is gone in the release of spark 2.4.0. They work really hard. Now, `spark` better supports vectorized UDF and Kubernates; plus, new journey for better supporting Deep Learnings. Yay! Though `spark` is a good Big Data framework, it lacks for features of Deep Learning A.I. Hopefully, `keras-tensorflow-gpu` will work flawlessly in the `spark-dataframe` eventually. 
+
+
+============= UPDATE: July 2022 ============== 
+## Anything New in GCP since 2019?
+
+I guess many things have changed. I will write down all followups below
