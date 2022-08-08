@@ -194,4 +194,4 @@ Here is a thread for this. [Various 2GB limits in Spark](https://issues.apache.o
 # ============= UPDATE: July 2022 ============== 
 ## Anything New in GCP since 2019?
 
-I guess many things have changed. I will write down all followups below
+I guess many things have changed. I will write down all new followups below. 
