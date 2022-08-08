@@ -1,4 +1,5 @@
-# Let's try out Google Cloud Platform (GCP) **(written in 2019)**
+# ============= Written in 2019 ============== 
+# Let's try out Google Cloud Platform (GCP) 
 
 ## Why do I need Google Cloud ?
 
