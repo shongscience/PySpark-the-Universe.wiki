@@ -211,5 +211,7 @@ I guess many things have changed. I will write down all new followups below.
 * Available HW specs : [All]( https://cloud.google.com/compute/docs/machine-types), [M1](https://cloud.google.com/compute/docs/memory-optimized-machines#m1_machine_types), [E2](https://cloud.google.com/compute/docs/general-purpose-machines#e2_machine_types)
 * Dashboard > Dataproc > Cluster > Create Cluster 
 
+<img width="1354" alt="dataproc-create-cli" src="https://user-images.githubusercontent.com/23039377/185033650-67c50af8-0a2c-4399-afeb-05e8aebeaaa7.png">
+
 
 
