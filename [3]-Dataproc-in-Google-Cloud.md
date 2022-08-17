@@ -198,18 +198,18 @@ I guess many things have changed. I will write down all new followups below.
 
 ## 1. Install `gsutil` and Run the basic setup commands 
 
-* Follow [this website](https://cloud.google.com/storage/docs/gsutil_install)
+* To install `gsutil`, follow [this website](https://cloud.google.com/storage/docs/gsutil_install)
 * Run `gcloud init` to set up your CLI gcp-sdk
 
 ## 2. Enable API services
 
 * APIs & Services > Library 
-Then, search `dataproc` and enable it. 
+* Then, search `dataproc` and enable it. 
 
 ## 3. Create a Spark Cluster via Dataproc
 
-* Dashboard > Dataproc > Cluster > Create Cluster 
 * Available HW specs : [All]( https://cloud.google.com/compute/docs/machine-types), [M1](https://cloud.google.com/compute/docs/memory-optimized-machines#m1_machine_types), [E2](https://cloud.google.com/compute/docs/general-purpose-machines#e2_machine_types)
+* Dashboard > Dataproc > Cluster > Create Cluster 
 
 
 
