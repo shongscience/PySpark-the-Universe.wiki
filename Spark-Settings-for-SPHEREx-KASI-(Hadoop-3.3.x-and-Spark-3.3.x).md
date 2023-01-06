@@ -6,7 +6,7 @@
 Ubuntu 20.04 LTS
 Java 11
 Hadoop 3.3.4
-Spark 3.3.1/ scala 2.13 [spark-3.3.1-bin-hadoop3-scala2.13.tgz](https://www.apache.org/dyn/closer.lua/spark/spark-3.3.1/spark-3.3.1-bin-hadoop3-scala2.13.tgz)
+Spark 3.3.1/ scala 2.13 [spark-3.3.1-bin-hadoop3-scala2.13.tgz]
 ```
 
 For Spark 3.3.x, the compatible requirements are :
