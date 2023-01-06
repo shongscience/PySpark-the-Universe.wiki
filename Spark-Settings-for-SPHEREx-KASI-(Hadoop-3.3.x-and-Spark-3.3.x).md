@@ -59,9 +59,9 @@ $ ssh localhost
 This password-less `localhost` access is require for `local` hadoop mode.  
 **For cluster mode**, put the pub key to the master and slaves for password-less accesses to each other 
 ```bash
-$ ssh-copy-id -i $HOME/.ssh/id_rsa.pub shong@master
-$ ssh-copy-id -i $HOME/.ssh/id_rsa.pub shong@slave1
-$ ssh-copy-id -i $HOME/.ssh/id_rsa.pub shong@slave2
+$ ssh-copy-id -i $HOME/.ssh/id_rsa.pub shong@spark00
+$ ssh-copy-id -i $HOME/.ssh/id_rsa.pub shong@spark01
+$ ssh-copy-id -i $HOME/.ssh/id_rsa.pub shong@spark02
 ...
 ```
 
