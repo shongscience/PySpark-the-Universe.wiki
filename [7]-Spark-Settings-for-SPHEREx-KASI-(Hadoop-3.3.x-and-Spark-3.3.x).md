@@ -106,7 +106,7 @@ sudo apt install filezilla
 
 ## 3. Install hadoop
 
-My hadoop version is a stable release of 2.8.5 ([hadoop site](http://hadoop.apache.org/releases.html)). 
+My hadoop version is a stable release of 3.3.4 ([hadoop site](https://www.apache.org/dyn/closer.cgi/hadoop/common/hadoop-3.3.4/hadoop-3.3.4.tar.gz)). 
 
 untar the binary and copy them to /usr/local/hadoop
 ```bash
