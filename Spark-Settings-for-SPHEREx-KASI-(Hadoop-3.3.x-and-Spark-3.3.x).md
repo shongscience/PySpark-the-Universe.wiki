@@ -10,7 +10,7 @@ Spark 3.3.1/ scala 2.13 [spark-3.3.1-bin-hadoop3-scala2.13.tgz]
 ```
 
 For Spark 3.3.x, the compatible requirements are :
->Spark runs on Java 8, Python 3.7+ (not 3.9 for some pyarrow issues). Note that, Spark is pre-built with Scala 2.13 except version ??, which is pre-built with Scala ???.
+>Java 11, Hadoop 3.3+, Python 3.7+ (not 3.9 for some pyarrow issues). Spark is pre-built with Scala 2.13 for Hadoop 3.3+.
 
 
 ### 0.2. Some Basic Packages
