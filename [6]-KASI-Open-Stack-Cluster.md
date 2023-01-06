@@ -1,5 +1,5 @@
 # Open Stack Cluster at KASI
 
-## 1. How to create a Spark instance
+On the KASI Cloud confluence site, 
 
-## 2. Testing Spark Code
+https://data.kasi.re.kr/confluence/display/HOW/Spark+Cluster+in+KASI+Science+Cloud
