@@ -26,16 +26,16 @@ sudo apt install git
 
 ## 1. Install Java 
 
-To install OpenJDK, the default Java Development Kit on Ubuntu 18.04:
+To install OpenJDK, the default Java Development Kit on Ubuntu 20.04:
 ```
-$ sudo apt install openjdk-8-jdk openjdk-8-jre
+$ sudo apt install openjdk-11-jdk openjdk-11-jre
 ```
 Once the installation is complete, let's check the version as:
 ```
 $ java -version
-openjdk version "1.8.0_242"
-OpenJDK Runtime Environment (build 1.8.0_242-8u242-b08-0ubuntu3~18.04-b08)
-OpenJDK 64-Bit Server VM (build 25.242-b08, mixed mode)
+openjdk version "11.0.17" 2022-10-18
+OpenJDK Runtime Environment (build 11.0.17+8-post-Ubuntu-1ubuntu220.04)
+OpenJDK 64-Bit Server VM (build 11.0.17+8-post-Ubuntu-1ubuntu220.04, mixed mode, sharing)
 ```
 
 ## 2. Install `sshd`
