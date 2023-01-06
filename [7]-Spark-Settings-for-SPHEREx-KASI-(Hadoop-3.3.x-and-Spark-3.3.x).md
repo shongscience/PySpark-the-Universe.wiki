@@ -111,8 +111,8 @@ My hadoop version is a stable release of 3.3.4 ([hadoop site](https://www.apache
 untar the binary and copy them to /usr/local/hadoop
 ```bash
 $ cd ~/Downloads/
-$ tar -xzvf hadoop-2.8.5.tar.gz
-$ sudo mv hadoop-2.8.5 /usr/local/hadoop
+$ tar -xzvf hadoop-3.3.4.tar.gz
+$ sudo mv hadoop-3.3.4 /usr/local/hadoop
 ```
 #### Configure JAVA_HOME for hadoop
 
@@ -154,8 +154,85 @@ $ sudo cp ~/Downloads/hadoopetcfile/mapred-site.xml /usr/local/hadoop/etc/hadoop
 $ sudo cp ~/Downloads/hadoopetcfile/hdfs-site.xml /usr/local/hadoop/etc/hadoop
 $ sudo cp ~/Downloads/hadoopetcfile/yarn-site.xml /usr/local/hadoop/etc/hadoop
 ```
-
 add master node to `/usr/local/hadoop/etc/hadoop/masters` and slave nodes to `/usr/local/hadoop/etc/hadoop/slaves`
+
+```
+(base) shong@master:/usr/local/hadoop/etc/hadoop$ cat core-site.xml 
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="configuration.xsl"?>
+<!--
+  Licensed under the Apache License, Version 2.0 (the "License");
+  you may not use this file except in compliance with the License.
+  You may obtain a copy of the License at
+
+    http://www.apache.org/licenses/LICENSE-2.0
+
+  Unless required by applicable law or agreed to in writing, software
+  distributed under the License is distributed on an "AS IS" BASIS,
+  WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+  See the License for the specific language governing permissions and
+  limitations under the License. See accompanying LICENSE file.
+-->
+
+<!-- Put site-specific property overrides in this file. -->
+
+<configuration>
+
+<property>
+    <name>hadoop.tmp.dir</name>
+    <value>/mnt/data/hdfs/tmp</value>
+    <description>A base for other temporary directories. 
+	~/dfs/name will be the name_node dir and 
+	~/dfs/data will be the data_node dir.</description>
+</property>
+
+<property>
+    <name>fs.default.name</name>
+    <value>hdfs://spark00:54310</value>
+    <description>The name of the default file system.  A URI whose
+    scheme and authority determine the FileSystem implementation.  The
+    uri's scheme determines the config property (fs.SCHEME.impl) naming
+    the FileSystem implementation class.  The uri's authority is used to
+    determine the host, port, etc. for a filesystem.</description>
+</property>
+
+</configuration>
+```
+
+```
+(base) shong@master:/usr/local/hadoop/etc/hadoop$ cat hdfs-site.xml 
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="configuration.xsl"?>
+<!--
+  Licensed under the Apache License, Version 2.0 (the "License");
+  you may not use this file except in compliance with the License.
+  You may obtain a copy of the License at
+
+    http://www.apache.org/licenses/LICENSE-2.0
+
+  Unless required by applicable law or agreed to in writing, software
+  distributed under the License is distributed on an "AS IS" BASIS,
+  WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+  See the License for the specific language governing permissions and
+  limitations under the License. See accompanying LICENSE file.
+-->
+
+<!-- Put site-specific property overrides in this file. -->
+
+<configuration>
+
+<property>
+    <name>dfs.replication</name>
+    <value>3</value>
+    <description>Default block replication.
+        The actual number of replications can be specified when the file is created.
+        The default is used if replication is not specified in create time.
+        </description>
+</property>
+
+</configuration>
+```
+
 
 For details, check these sites [one](https://xuri.me/2016/03/22/setup-hadoop-on-ubuntu-multi-node-cluster.html),
 [two](http://www.michael-noll.com/tutorials/running-hadoop-on-ubuntu-linux-multi-node-cluster/), 
