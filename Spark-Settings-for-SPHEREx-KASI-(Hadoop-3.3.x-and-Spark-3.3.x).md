@@ -68,6 +68,30 @@ $ ssh-copy-id -i $HOME/.ssh/id_rsa.pub shong@slave2
 Add `master`,`slave1`,`slave2` to `/etc/hosts` 
 and edit `/etc/hostname` for changing the node name if necessary 
 
+```
+shong@spark00:~$ cat /etc/hosts
+127.0.0.1	spark00
+
+# Spark cluster master and slaves
+192.168.0.1     spark00
+192.168.0.101   spark01
+192.168.0.102   spark02
+192.168.0.103   spark03
+192.168.0.104   spark04
+192.168.0.105   spark05
+192.168.0.106   spark06
+192.168.0.107   spark07
+192.168.0.108   spark08
+192.168.0.109   spark09
+
+# The following lines are desirable for IPv6 capable hosts
+::1     ip6-localhost ip6-loopback
+fe00::0 ip6-localnet
+ff00::0 ip6-mcastprefix
+ff02::1 ip6-allnodes
+ff02::2 ip6-allrouters
+```
+
 
 ### Misc. 
 * If you have some errors in your scala interpreter, you may need this in your `.bashrc` :
