@@ -70,7 +70,7 @@ and edit `/etc/hostname` for changing the node name if necessary
 
 ```
 shong@spark00:~$ cat /etc/hosts
-127.0.0.1	spark00
+127.0.0.1	localhost
 
 # Spark cluster master and slaves
 192.168.0.1     spark00
@@ -273,10 +273,10 @@ $ hadoop fs -mkdir /misc
 
 ## 4. Install Scala
 
-To install Scala 2.11.12 on Ubuntu 18LTS: 
+To install Scala 2.13 on Ubuntu 20LTS: 
 ```
-shong@shongmaster:~/Downloads$ sudo wget www.scala-lang.org/files/archive/scala-2.11.12.deb
-shong@shongmaster:~/Downloads$ sudo dpkg -i scala-2.11.12.deb
+shong@shongmaster:~/Downloads$ sudo wget www.scala-lang.org/files/archive/scala-2.13.0.deb
+shong@shongmaster:~/Downloads$ sudo dpkg -i scala-2.13.0.deb
 ```
 Or, use a gui-sftp client, such as *filezilla*, to get the deb-package from other nodes. 
 
@@ -284,8 +284,8 @@ Or, use a gui-sftp client, such as *filezilla*, to get the deb-package from othe
 spark repository : [https://spark.apache.org/downloads.html](https://spark.apache.org/downloads.html)
 ```
 $ cd ~/Downloads/
-$ tar -xzvf spark-2.4.4-bin-hadoop2.7.tgz
-$ sudo mv spark-2.4.4-bin-hadoop2.7 /usr/local/spark
+$ tar -xzvf spark-3.3.1-bin-hadoop3-scala2.13.tgz
+$ sudo mv spark-3.3.1-bin-hadoop3-scala2.13 /usr/local/spark
 ```
 Add slave-nodes in the `/usr/local/spark/conf/slaves` file on your driver node
 
