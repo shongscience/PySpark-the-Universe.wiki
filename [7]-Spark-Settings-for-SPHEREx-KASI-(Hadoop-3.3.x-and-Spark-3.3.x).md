@@ -240,9 +240,9 @@ For details, check these sites [one](https://xuri.me/2016/03/22/setup-hadoop-on-
 
 * To wipe and recreate `hdfs` directories
 ```
-$ sudo rm -rf /hdfs
-$ sudo mkdir -pv /hdfs/tmp/dfs
-$ sudo chown -R shong /hdfs
+$ sudo rm -rf /mnt/data/hdfs
+$ sudo mkdir -pv /mnt/data/hdfs/tmp/dfs
+$ sudo chown -R shong /mnt/data/hdfs
 ```
 * To format the name-node `$ hdfs namenode -format`
 
