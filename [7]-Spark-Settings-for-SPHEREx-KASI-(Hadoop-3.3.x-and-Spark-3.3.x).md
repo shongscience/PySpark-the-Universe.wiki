@@ -119,8 +119,8 @@ $ sudo mv hadoop-3.3.4 /usr/local/hadoop
 find out where the java home is :
 
 ```bash
-$ readlink -f /usr/bin/java | sed "s:bin/java::"
-/usr/lib/jvm/java-8-openjdk-amd64/jre/
+shong@spark00:~$ readlink -f /usr/bin/java | sed "s:bin/java::"
+/usr/lib/jvm/java-11-openjdk-amd64/
 ```
 
 edit the env file
@@ -133,7 +133,7 @@ a. absolute path
 
 ```
 #export JAVA_HOME=${JAVA_HOME}
-export JAVA_HOME=/usr/lib/jvm/java-8-openjdk-amd64/jre/
+export JAVA_HOME=/usr/lib/jvm/java-11-openjdk-amd64/
 ```
 
 b. dynamical path
