@@ -259,7 +259,7 @@ export PATH=$HADOOP_HOME/bin:$HADOOP_HOME/sbin:$PATH
 ```
 * To start the hdfs-daemon, `start-dfs.sh`. To stop, `stop-dfs.sh`
 
-* The address of WebUI is `http://master:50070` 
+* The address of WebUI is `http://spark00:50070` 
 
 * Make some basic directories:
 ```
@@ -346,7 +346,7 @@ export PATH=$SCALA_HOME/bin:$PATH
 # Spark Home
 export SPARK_HOME=/usr/local/spark
 export PYTHONPATH=/usr/local/spark/python/:$PYTHONPATH
-export PYTHONPATH=/usr/local/spark/python/lib/py4j-0.10.4-src.zip:$PYTHONPATH
+export PYTHONPATH=/usr/local/spark/python/lib/py4j-0.10.9.5-src.zip:$PYTHONPATH
 export PATH=$SPARK_HOME/bin:$PATH
 
 #anaconda and pyspark paths
@@ -366,11 +366,11 @@ alias allon='/usr/local/hadoop/sbin/start-dfs.sh && $SPARK_HOME/sbin/start-maste
 alias alloff='$SPARK_HOME/sbin/stop-all.sh && /usr/local/hadoop/sbin/stop-dfs.sh'
 alias hfs='hadoop fs'
 ```
-* Hadoop WebUI : `http://master:50070` 
-* Spark WebUI : `http://master:8080` for master
+* Hadoop WebUI : `http://spark00:9870` 
+* Spark WebUI : `http://spark00:8080` for master
 * Run the pi program for testing the cluster :
 ```
-spark-submit --master spark://master:7077 /home/shong/anaconda3/lib/python3.7/site-packages/pyspark/examples/src/main/python/pi.py 100
+spark-submit --master spark://spark00:7077 /home/shong/anaconda3/lib/python3.7/site-packages/pyspark/examples/src/main/python/pi.py 100
 ```
 
 ## 8. On your laptop, Starting the cluster and Connecting Jupyter Notebook in local browser 
