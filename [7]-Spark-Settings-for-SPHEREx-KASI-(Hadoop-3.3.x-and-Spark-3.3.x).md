@@ -362,8 +362,8 @@ export PYSPARK_PYTHON=$ANACONDA_ROOT/bin/python
 
 * Useful `alias`
 ```
-alias allon='/usr/local/hadoop/sbin/start-dfs.sh && $SPARK_HOME/sbin/start-master.sh -h master && $SPARK_HOME/sbin/start-slaves.sh'
 alias alloff='$SPARK_HOME/sbin/stop-all.sh && /usr/local/hadoop/sbin/stop-dfs.sh'
+alias allon='/usr/local/hadoop/sbin/start-dfs.sh && $SPARK_HOME/sbin/start-master.sh && $SPARK_HOME/sbin/start-workers.sh spark://spark00:7077'
 alias hfs='hadoop fs'
 ```
 * Hadoop WebUI : `http://spark00:9870` 
