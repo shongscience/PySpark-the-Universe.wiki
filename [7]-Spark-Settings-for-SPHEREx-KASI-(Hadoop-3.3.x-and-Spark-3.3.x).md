@@ -259,7 +259,7 @@ export PATH=$HADOOP_HOME/bin:$HADOOP_HOME/sbin:$PATH
 ```
 * To start the hdfs-daemon, `start-dfs.sh`. To stop, `stop-dfs.sh`
 
-* The address of WebUI is `http://spark00:50070` 
+* The address of WebUI is `http://spark00:9870` 
 
 * Make some basic directories:
 ```
@@ -324,7 +324,7 @@ $ conda install -c anaconda basemap
 
 Run the `pi` file using `spark-submit` for checking the installation:
 ```
-$ spark-submit --master local[4] /home/shong/anaconda3/lib/python3.7/site-packages/pyspark/examples/src/main/python/pi.py 100
+$ spark-submit --master local[4] /usr/local/lib/python3.8/dist-packages/pyspark/examples/src/main/python/pi.py 100
 ``` 
 
 
