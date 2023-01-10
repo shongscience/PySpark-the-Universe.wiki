@@ -291,37 +291,14 @@ $ sudo mv spark-3.3.1-bin-hadoop3-scala2.13 /usr/local/spark
 
 ## 5. Install PySpark 
 
-Download anaconda from [https://repo.continuum.io/archive/](https://repo.continuum.io/archive/)
-
-```bash
-$ cd ~/Downloads
-$ bash Anaconda3-2019.10-Linux-x86_64.sh -b -p ~/anaconda3
+`pip` or `conda` install the basic packages as, 
 ```
-Conda pyspark 2.4.4
-
-```bash
-$ conda install -c conda-forge pyspark=2.4.4
+numpy, scipy, pandas, scikit-learn, ... 
 ```
-You may need `libiconv` : 
-```bash
-$ conda install -c conda-forge libiconv
-```
-
-Due to some version issue, we need to install the specific `pyarrow` version using `pip` as below:
-```
-$ pip install pyarrow==0.14.1
-```
-This `pip` is under `conda/dir`, which is actually `pip3` compatible with `conda` installation. 
+FYI, for pyspark 3.x, the version of pandas should be larger than 1.x. 
 
 
-And conda other useful packages
-```bash
-$ conda install -c anaconda networkx
-$ conda install -c conda-forge pygraphviz
-$ conda install -c conda-forge python-igraph 
-$ conda install -c anaconda basemap
-```
-
+TESTing PySpark
 Run the `pi` file using `spark-submit` for checking the installation:
 ```
 $ spark-submit --master local[4] /usr/local/lib/python3.8/dist-packages/pyspark/examples/src/main/python/pi.py 100
