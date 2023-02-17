@@ -399,8 +399,15 @@ ServerAliveInterval 240
 ServerAliveCountMax 2 
 ```
 
+## 9. Trying to set up YARN for multiple users
 
-## 9. Jupyter Lab and SparkMonitor extentions (**Failed. No extensions are actively under developments**) 
+First, the recent trend is `kubernetes + open storage`. 
+But the stable long-used combination is `yarn+hadoop` yet. 
+
+As a conservative approach, I will set our cluster using yarn and hdfs. 
+
+
+## 10. Jupyter Lab and SparkMonitor extentions (**Failed. No extensions are actively under developments**) 
 
 Launch the jupyter lab instead of jupyter notebook : `golab.sh` 
 ```
