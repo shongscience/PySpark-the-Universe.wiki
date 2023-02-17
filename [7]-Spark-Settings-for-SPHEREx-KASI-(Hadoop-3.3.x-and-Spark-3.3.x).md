@@ -312,7 +312,7 @@ $ spark-submit --master local[4] /usr/local/lib/python3.8/dist-packages/pyspark/
 export JAVA_HOME=$(readlink -f /usr/bin/java | sed "s:bin/java::")
 export PATH=$JAVA_HOME:$PATH
 
-# Hadoop bin
+# Hadoop path
 export HADOOP_HOME=/usr/local/hadoop
 export PATH=$HADOOP_HOME/bin:$HADOOP_HOME/sbin:$PATH
 
@@ -326,13 +326,18 @@ export PYTHONPATH=/usr/local/spark/python/:$PYTHONPATH
 export PYTHONPATH=/usr/local/spark/python/lib/py4j-0.10.9.5-src.zip:$PYTHONPATH
 export PATH=$SPARK_HOME/bin:$PATH
 
-#anaconda and pyspark paths
-export ANACONDA_ROOT=~/anaconda3
-export PATH=$ANACONDA_ROOT/bin:$PATH
-#export PYSPARK_DRIVER_PYTHON=$ANACONDA_ROOT/bin/ipython
-export PYSPARK_PYTHON=$ANACONDA_ROOT/bin/python
-#export PYSPARK_DRIVER_PYTHON=jupyter
-#export PYSPARK_DRIVER_PYTHON_OPTS='notebook'
+# PySpark paths
+export PYSPARK_PYTHON=/usr/bin/python3
+
+
+# some minor bug-busting settings and misc.
+export TERM=xterm-color
+export PATH=/home/shong/mybin:$PATH
+
+
+alias allon='/usr/local/hadoop/sbin/start-dfs.sh && $SPARK_HOME/sbin/start-master.sh -h spark00 && $SPARK_HOME/sbin/start-workers.sh spark://spark00:7077'
+alias alloff='$SPARK_HOME/sbin/stop-all.sh && /usr/local/hadoop/sbin/stop-dfs.sh'
+alias hfs='hadoop fs'
 ```
 
 ## 7. Start and Stop the Hadoop/Spark cluster
