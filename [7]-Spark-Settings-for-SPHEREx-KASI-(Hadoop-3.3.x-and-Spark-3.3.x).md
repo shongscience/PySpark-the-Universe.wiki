@@ -364,19 +364,19 @@ spark-submit --master spark://spark00:7077 /usr/local/lib/python3.8/dist-package
 * Launch a Jupyter Notebook without browser: 
 
 ```
-shong@shongmaster:~/mybin$ cat remotesparklocal.sh 
+shong@spark00:~/mybin$ cat golocalspark.sh 
 #!/bin/bash
 export PYSPARK_DRIVER_PYTHON=jupyter
-export PYSPARK_DRIVER_PYTHON_OPTS='notebook --no-browser --port=8888'
-pyspark --master local[16] --executor-memory 32g --driver-memory 20g 
+export PYSPARK_DRIVER_PYTHON_OPTS='notebook --no-browser --port=7788 '
+pyspark --master local[4]
 ```
 
 ```
-shong@master:~/mybin$ cat remotesparkcluster.sh 
+shong@spark00:~/mybin$ cat gospark.sh 
 #!/bin/bash
 export PYSPARK_DRIVER_PYTHON=jupyter
-export PYSPARK_DRIVER_PYTHON_OPTS='notebook --no-browser --port=8888'
-pyspark --master spark://master:7077 --driver-memory 30g --executor-memory 58g --packages graphframes:graphframes:0.7.0-spark2.4-s_2.11
+export PYSPARK_DRIVER_PYTHON_OPTS='notebook --no-browser --port=7788 '
+pyspark --master spark://spark00:7077 --driver-memory 64g --executor-memory 120g 
 ```
 
 
