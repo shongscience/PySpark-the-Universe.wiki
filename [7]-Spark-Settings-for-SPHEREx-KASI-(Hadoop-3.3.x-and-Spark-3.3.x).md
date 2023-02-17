@@ -382,11 +382,15 @@ pyspark --master spark://spark00:7077 --driver-memory 64g --executor-memory 120g
 
 #### On the local `terminal`,
 
-```SSH``` to the master-node as, 
+```SSH``` to the master-node for redirecting ports, 
 
-```alias opendoorspark='ssh -N -L localhost:8887:localhost:8888 shong@master-ip'``` 
+```
+alias xporthadoop='ssh -N -L 9870:localhost:9870 shong@210.219.33.32 -p 7774'
+alias xportjup='ssh -N -L 7788:localhost:7788 shong@210.219.33.32 -p 7774'
+alias xportspark='ssh -N -L 8080:localhost:8080 shong@210.219.33.32 -p 7774'
+``` 
 
-Then, launch a laptop's local browser and connect to the remote Jupyter Notebook through ```localhost:8887``` port
+Then, launch a laptop's local browser and connect to the remote Jupyter Notebook through ```localhost:7788``` port
 
 #### To keep the tunneling alive, create a `~/.ssh/config` then add the below:
 ```
@@ -396,7 +400,7 @@ ServerAliveCountMax 2
 ```
 
 
-## 9. Jupyter Lab and SparkMonitor extentions (Failed. No extensions are actively under developments) 
+## 9. Jupyter Lab and SparkMonitor extentions (**Failed. No extensions are actively under developments**) 
 
 Launch the jupyter lab instead of jupyter notebook : `golab.sh` 
 ```
