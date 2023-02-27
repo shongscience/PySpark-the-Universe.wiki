@@ -406,8 +406,16 @@ But the stable long-used combination is `yarn+hadoop` yet.
 
 As a conservative approach, I will set our cluster using yarn and hdfs. 
 
+## 10. Visualization tools for big data sets 
 
-## 10. Jupyter Lab and SparkMonitor extentions (**Failed. No extensions are actively under developments**) 
+I guess `datashader` could be the best to handle and plot the big data, but this is exclusive to `dask`. 
+The other options are (1) `bokeh` (many customizable features but lack in 3D handling capability), 
+(2) `plotly` (easy to use, but less customizable features. 3d data handling is better than bokeh). 
+
+Tentatively, `plotly` is my choice for big data visualization. 
+
+
+## 11. Jupyter Lab and SparkMonitor extentions (**Failed. No extensions are actively under developments**) 
 
 Launch the jupyter lab instead of jupyter notebook : `golab.sh` 
 ```
