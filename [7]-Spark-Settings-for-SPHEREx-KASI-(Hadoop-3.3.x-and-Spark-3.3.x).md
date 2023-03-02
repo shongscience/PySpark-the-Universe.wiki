@@ -406,6 +406,8 @@ But the stable long-used combination is `yarn+hadoop` yet.
 
 As a conservative approach, I will set our cluster using yarn and hdfs. 
 
+One example doc: [settings for hadoop 3.x with yarn ](https://velog.io/@somnode/hadoop-cluster-install)
+
 ## 10. Visualization tools for big data sets 
 
 I guess `datashader` could be the best to handle and plot the big data, but this is exclusive to `dask`. 
