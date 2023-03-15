@@ -408,7 +408,25 @@ As a conservative approach, I will set our cluster using yarn and hdfs.
 
 One example doc: [settings for hadoop 3.x with yarn ](https://velog.io/@somnode/hadoop-cluster-install)
 
-## 10. Visualization tools for big data sets 
+
+## 10. `tmux` for system management of multiple nodes 
+
+Get a cheatsheet for `tmux`. 
+The basic concept is [1] session > window > pane, [2] attach and detach the sessions (this is the cool factor), and 
+lastly, [3] synchronize panes (this is the coolest!). 
+
+You can `key-bind` for the synch panes like this:
+```
+.tmux.conf 내에 단축키로 저장
+bind-key y set-window-option synchronize-panes
+
+.tmux.conf 내용 적용 
+tmux source-file ~/.tmux.conf
+
+=> ctrl-B, y
+```
+
+## 11. Visualization tools for big data sets 
 
 I guess `datashader` could be the best to handle and plot the big data, but this is exclusive to `dask`. 
 The other options are (1) `bokeh` (many customizable features but lack in 3D handling capability), 
