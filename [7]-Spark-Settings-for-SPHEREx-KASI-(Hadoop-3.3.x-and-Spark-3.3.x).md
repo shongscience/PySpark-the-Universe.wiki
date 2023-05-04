@@ -406,7 +406,7 @@ But the stable long-used combination is `yarn+hadoop` yet.
 
 As a conservative approach, I will set our cluster using yarn and hdfs. 
 
-One example doc: [settings for hadoop 3.x with yarn ](https://velog.io/@somnode/hadoop-cluster-install)
+One example doc: [settings for hadoop 3.x with yarn ](https://www.linode.com/docs/guides/how-to-install-and-set-up-hadoop-cluster/)
 
 
 ## 10. `tmux` for system management of multiple nodes 
