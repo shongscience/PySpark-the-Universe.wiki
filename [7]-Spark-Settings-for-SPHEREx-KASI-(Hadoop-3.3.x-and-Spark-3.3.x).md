@@ -408,6 +408,12 @@ As a conservative approach, I will set our cluster using yarn and hdfs.
 
 One example doc: [settings for hadoop 3.x with yarn ](https://www.linode.com/docs/guides/how-to-install-and-set-up-hadoop-cluster/)
 
+### 9.0 Basics
+
+To start or stop a yarn cluster, `start-yarn.sh` or `stop-yarn.sh`. 
+
+`jps` will show you `ResourceManager` on master and `NodeManager` on workers. 
+
 ### 9.1 `xml` files
 
 `mapred-site.xml` 
