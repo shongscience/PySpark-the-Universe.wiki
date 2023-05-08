@@ -487,7 +487,7 @@ One example doc: [settings for hadoop 3.x with yarn ](https://www.linode.com/doc
 
 ### 9.2 First `spark-submit` via yarn 
 
-#### 9.2.1 export a new environment `HADOOP_CONF_DIR` to `.bashrc` as: 
+#### 9.2.1 export a new environment variable `HADOOP_CONF_DIR` in `.bashrc` as: 
 ```
 # Hadoop path
 export HADOOP_HOME=/usr/local/hadoop
