@@ -408,6 +408,83 @@ As a conservative approach, I will set our cluster using yarn and hdfs.
 
 One example doc: [settings for hadoop 3.x with yarn ](https://www.linode.com/docs/guides/how-to-install-and-set-up-hadoop-cluster/)
 
+### 9.1 `xml` files
+
+`mapred-site.xml` 
+```
+<?xml version="1.0"?>
+<?xml-stylesheet type="text/xsl" href="configuration.xsl"?>
+<!--
+  Licensed under the Apache License, Version 2.0 (the "License");
+  you may not use this file except in compliance with the License.
+  You may obtain a copy of the License at
+
+    http://www.apache.org/licenses/LICENSE-2.0
+
+  Unless required by applicable law or agreed to in writing, software
+  distributed under the License is distributed on an "AS IS" BASIS,
+  WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+  See the License for the specific language governing permissions and
+  limitations under the License. See accompanying LICENSE file.
+-->
+
+<!-- Put site-specific property overrides in this file. -->
+
+<configuration>
+
+<property>
+    <name>mapred.job.tracker</name>
+    <value>spark00:54311</value>
+    <description>The host and port that the MapReduce job tracker runs
+    at.  If "local", then jobs are run in-process as a single map
+    and reduce task.
+    </description>
+</property>
+
+<property>
+    <name>mapred.framework.name</name>
+    <value>yarn</value>
+</property>
+
+</configuration>
+```
+
+`yarn-site.xml` 
+```
+<?xml version="1.0"?>
+<!--
+  Licensed under the Apache License, Version 2.0 (the "License");
+  you may not use this file except in compliance with the License.
+  You may obtain a copy of the License at
+
+    http://www.apache.org/licenses/LICENSE-2.0
+
+  Unless required by applicable law or agreed to in writing, software
+  distributed under the License is distributed on an "AS IS" BASIS,
+  WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+  See the License for the specific language governing permissions and
+  limitations under the License. See accompanying LICENSE file.
+-->
+<configuration>
+
+<property>
+    <name>yarn.resourcemanager.resource-tracker.address</name>
+    <value>spark00:8025</value>
+</property>
+<property>
+    <name>yarn.resourcemanager.scheduler.address</name>
+    <value>spark00:8035</value>
+</property>
+<property>
+    <name>yarn.resourcemanager.address</name>
+    <value>spark00:8050</value>
+</property>
+
+<!-- Site specific YARN configuration properties -->
+
+</configuration>
+```
+
 
 ## 10. `tmux` for system management of multiple nodes 
 
