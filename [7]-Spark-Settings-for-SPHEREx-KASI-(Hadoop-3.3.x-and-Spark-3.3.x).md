@@ -485,6 +485,10 @@ One example doc: [settings for hadoop 3.x with yarn ](https://www.linode.com/doc
 </configuration>
 ```
 
+For the webUI for `yarn`, 
+Add this alias `alias xportyarn='ssh -N -L 8088:localhost:8088 shong@210.219.33.32 -p 7774'`, then, 
+you can access to YarnUI as `http://localhost:8088`
+
 ### 9.2 First `spark-submit` via yarn 
 
 #### 9.2.1 export a new environment variable `HADOOP_CONF_DIR` in `.bashrc` as: 
