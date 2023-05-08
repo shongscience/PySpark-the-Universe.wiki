@@ -487,7 +487,7 @@ One example doc: [settings for hadoop 3.x with yarn ](https://www.linode.com/doc
 
 ### 9.2 First `spark-submit` via yarn 
 
-####9.2.1 export a new environment `HADOOP_CONF_DIR` to `.bashrc` as: 
+#### 9.2.1 export a new environment `HADOOP_CONF_DIR` to `.bashrc` as: 
 ```
 # Hadoop path
 export HADOOP_HOME=/usr/local/hadoop
@@ -495,7 +495,7 @@ export PATH=$HADOOP_HOME/bin:$HADOOP_HOME/sbin:$PATH
 export HADOOP_CONF_DIR=$HADOOP_HOME/etc/hadoop
 ```
 
-####9.2.2 `spark-submit` via `yarn` 
+#### 9.2.2 `spark-submit` via `yarn` 
 ```
 spark-submit --master yarn --deploy-mode cluster --class org.apache.spark.examples.SparkPi $SPARK_HOME/examples/jars/spark-examples_2.13-3.3.1.jar 10
 ```
