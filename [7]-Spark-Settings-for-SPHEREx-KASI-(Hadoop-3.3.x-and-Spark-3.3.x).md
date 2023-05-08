@@ -512,6 +512,10 @@ spark-submit --master yarn --deploy-mode cluster --class org.apache.spark.exampl
 ```
 For `yarn`, there are two modes for running applications, `cluster` and `client`. Please google them to know what they are. 
 
+#### 9.2.3 Deploying `spark-shell` on `yarn` 
+
+[Useful Info](https://subscription.packtpub.com/book/data/9781787127265/1/ch01lvl1sec16/deploying-spark-on-a-cluster-with-yarn)
+
 ## 10. `tmux` for system management of multiple nodes 
 
 Get a cheatsheet for `tmux`. 
