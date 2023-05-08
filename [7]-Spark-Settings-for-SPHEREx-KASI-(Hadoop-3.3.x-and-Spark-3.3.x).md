@@ -497,12 +497,13 @@ you can access to YarnUI as `http://localhost:8088`
 
 ### 9.2 First `spark-submit` via yarn 
 
-#### 9.2.1 export a new environment variable `HADOOP_CONF_DIR` in `.bashrc` as: 
+#### 9.2.1 export new environment variables `HADOOP_CONF_DIR` and `YARN_CONF_DIR` in `.bashrc` as: 
 ```
 # Hadoop path
 export HADOOP_HOME=/usr/local/hadoop
 export PATH=$HADOOP_HOME/bin:$HADOOP_HOME/sbin:$PATH
 export HADOOP_CONF_DIR=$HADOOP_HOME/etc/hadoop
+export YARN_CONF_DIR=$HADOOP_HOME/etc/hadoop
 ```
 
 #### 9.2.2 `spark-submit` via `yarn` 
