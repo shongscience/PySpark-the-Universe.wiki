@@ -488,6 +488,40 @@ To start or stop a yarn cluster, `start-yarn.sh` or `stop-yarn.sh`.
 
 <!-- Site specific YARN configuration properties -->
 
+<!-- Global cluster settings -->
+<property>
+    <name>yarn.nodemanager.resource.memory-mb</name>
+    <value>120000</value>
+    <description>Amount of physical memory to be made available for containers on each node.</description>
+</property>
+<property>
+    <name>yarn.nodemanager.resource.cpu-vcores</name>
+    <value>16</value>
+    <description>Number of CPU cores to be made available for containers on each node.</description>
+</property>
+
+<!-- Application-specific settings -->
+<property>
+    <name>yarn.scheduler.minimum-allocation-mb</name>
+    <value>1024</value>
+    <description>Minimum memory allocation for a container.</description>
+</property>
+<property>
+    <name>yarn.scheduler.maximum-allocation-mb</name>
+    <value>120000</value>
+    <description>Maximum memory allocation for a container.</description>
+</property>
+<property>
+    <name>yarn.scheduler.minimum-allocation-vcores</name>
+    <value>1</value>
+    <description>Minimum number of virtual CPU cores that can be allocated for a container.</description>
+</property>
+<property>
+    <name>yarn.scheduler.maximum-allocation-vcores</name>
+    <value>16</value>
+    <description>Maximum number of virtual CPU cores that can be allocated for a container.</description>
+</property>
+
 </configuration>
 ```
 
