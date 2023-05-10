@@ -590,6 +590,7 @@ Otherwise, you can choose the number of vCPU by running `goyarn100spark.sh` or `
 
 Misc: [Useful Info](https://subscription.packtpub.com/book/data/9781787127265/1/ch01lvl1sec16/deploying-spark-on-a-cluster-with-yarn)
 
+
 ## 10. `tmux` for system management of multiple nodes 
 
 Get a cheatsheet for `tmux`. 
