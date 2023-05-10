@@ -556,7 +556,39 @@ For `yarn`, there are two modes for running applications, `cluster` and `client`
 
 #### 9.2.3 Deploying `spark-shell` on `yarn` 
 
-[Useful Info](https://subscription.packtpub.com/book/data/9781787127265/1/ch01lvl1sec16/deploying-spark-on-a-cluster-with-yarn)
+Though the spec of our cluster is (16vCPU + 128GB) x 9, 
+our available yarn resource is around 128 vCPU with 1080GB. 
+
+Hence, I have made a couple of shell scripts to run jupyter-spark-shell as, 
+```
+shong@spark00:~/mybin$ cat goyarnallspark.sh 
+#!/bin/bash
+export PYSPARK_DRIVER_PYTHON=jupyter
+export PYSPARK_DRIVER_PYTHON_OPTS='notebook --no-browser --port=7788 '
+pyspark --master yarn --deploy-mode client --num-executors 126  --executor-memory 7g --executor-cores 1
+shong@spark00:~/mybin$ cat goyarn100spark.sh 
+#!/bin/bash
+export PYSPARK_DRIVER_PYTHON=jupyter
+export PYSPARK_DRIVER_PYTHON_OPTS='notebook --no-browser --port=7788 '
+pyspark --master yarn --deploy-mode client --num-executors 100  --executor-memory 7g --executor-cores 1
+shong@spark00:~/mybin$ cat goyarn50spark.sh 
+#!/bin/bash
+export PYSPARK_DRIVER_PYTHON=jupyter
+export PYSPARK_DRIVER_PYTHON_OPTS='notebook --no-browser --port=7788 '
+pyspark --master yarn --deploy-mode client --num-executors 50  --executor-memory 7g --executor-cores 1
+shong@spark00:~/mybin$ cat goyarn20spark.sh 
+#!/bin/bash
+export PYSPARK_DRIVER_PYTHON=jupyter
+export PYSPARK_DRIVER_PYTHON_OPTS='notebook --no-browser --port=7788 '
+pyspark --master yarn --deploy-mode client --num-executors 20  --executor-memory 7g --executor-cores 1
+
+```
+
+If you want to use all yarn resources, then you can use `goyarnallspark.sh`. 
+Otherwise, you can choose the number of vCPU by running `goyarn100spark.sh` or `goyarn20spark.sh`. 
+
+
+Misc: [Useful Info](https://subscription.packtpub.com/book/data/9781787127265/1/ch01lvl1sec16/deploying-spark-on-a-cluster-with-yarn)
 
 ## 10. `tmux` for system management of multiple nodes 
 
