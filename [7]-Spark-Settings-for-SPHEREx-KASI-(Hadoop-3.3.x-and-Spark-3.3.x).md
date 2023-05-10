@@ -414,6 +414,14 @@ To start or stop a yarn cluster, `start-yarn.sh` or `stop-yarn.sh`.
 
 `jps` will show you `ResourceManager` on master and `NodeManager` on workers. 
 
+Useful alias:
+```
+alias hadoopoff='/usr/local/hadoop/sbin/stop-dfs.sh'
+alias hadoopon='/usr/local/hadoop/sbin/start-dfs.sh'
+alias yarnoff='/usr/local/hadoop/sbin/stop-yarn.sh'
+alias yarnon='/usr/local/hadoop/sbin/start-yarn.sh'
+```
+
 ### 9.1 `xml` files
 
 `mapred-site.xml` 
