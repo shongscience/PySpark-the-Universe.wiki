@@ -588,10 +588,16 @@ If you want to use all yarn resources, then you can use `goyarnallspark.sh`.
 Otherwise, you can choose the number of vCPU by running `goyarn100spark.sh` or `goyarn20spark.sh`. 
 
 
-Misc: [Useful Info](https://subscription.packtpub.com/book/data/9781787127265/1/ch01lvl1sec16/deploying-spark-on-a-cluster-with-yarn)
+Misc: 
+
 [1] Optimizing the number of executors 
 ![](https://github.com/shongscience/PySpark-the-Universe/blob/master/misc/spark-optimize-executors.png)
 [Useful Info](https://subscription.packtpub.com/book/data/9781787127265/1/ch01lvl1sec16/deploying-spark-on-a-cluster-with-yarn)
+
+[2] Helps from ChatGPT for setting Yarn 
+![](https://github.com/shongscience/PySpark-the-Universe/blob/master/misc/yarn-multiple-spark-shells.png)
+![](https://github.com/shongscience/PySpark-the-Universe/blob/master/misc/chatgpt-yarn-site-xml.png)
+
 
 ## 10. `tmux` for system management of multiple nodes 
 
