@@ -605,6 +605,14 @@ Try below,
 </property>
 ```
 
+This may be useful too, 
+```
+<property>
+  <name>yarn.scheduler.capacity.root.queues.default.acl_submit_applications</name>
+  <value>shong,yyang</value>
+</property>
+```
+
 Misc: 
 
 [1] Optimizing the number of executors 
