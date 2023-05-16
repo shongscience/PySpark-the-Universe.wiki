@@ -422,6 +422,12 @@ alias yarnoff='/usr/local/hadoop/sbin/stop-yarn.sh'
 alias yarnon='/usr/local/hadoop/sbin/start-yarn.sh'
 ```
 
+To enable hdfs file access for new users, 
+```
+sudo usermod -aG hadoop yyang
+hdfs dfsadmin -refreshUserToGroupsMappings
+```
+
 ### 9.1 `xml` files
 
 `mapred-site.xml` 
