@@ -233,6 +233,20 @@ add master node to `/usr/local/hadoop/etc/hadoop/masters` and slave nodes to `/u
 </configuration>
 ```
 
+Add these lines if you like to use multiple hdds,
+```
+<configuration>
+  <property>
+    <name>dfs.namenode.name.dir</name>
+    <value>/mnt/namenodedata</value>
+  </property>
+  <property>
+    <name>dfs.datanode.data.dir</name>
+    <value>/mnt/disk1,/mnt/disk2</value>
+  </property>
+</configuration>
+```
+
 
 For details, check these sites [one](https://xuri.me/2016/03/22/setup-hadoop-on-ubuntu-multi-node-cluster.html),
 [two](http://www.michael-noll.com/tutorials/running-hadoop-on-ubuntu-linux-multi-node-cluster/), 
