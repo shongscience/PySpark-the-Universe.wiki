@@ -425,6 +425,7 @@ alias yarnon='/usr/local/hadoop/sbin/start-yarn.sh'
 To enable hdfs file access for new users, 
 ```
 sudo usermod -aG hadoop yyang
+sudo usermod -aG supergroup yyang
 hdfs dfsadmin -refreshUserToGroupsMappings
 ```
 
