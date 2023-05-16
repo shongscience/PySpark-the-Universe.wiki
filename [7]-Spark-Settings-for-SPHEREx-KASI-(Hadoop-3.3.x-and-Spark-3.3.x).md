@@ -587,6 +587,17 @@ pyspark --master yarn --deploy-mode client --num-executors 20  --executor-memory
 If you want to use all yarn resources, then you can use `goyarnallspark.sh`. 
 Otherwise, you can choose the number of vCPU by running `goyarn100spark.sh` or `goyarn20spark.sh`. 
 
+*Some Potential issue: 
+
+[1] Yarn Scheduler Permission: 
+
+Try below, 
+```
+<property>
+  <name>yarn.scheduler.principal</name>
+  <value>yyang</value>
+</property>
+```
 
 Misc: 
 
