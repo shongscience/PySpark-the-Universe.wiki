@@ -595,8 +595,13 @@ Otherwise, you can choose the number of vCPU by running `goyarn100spark.sh` or `
 Try below, 
 ```
 <property>
-  <name>yarn.scheduler.principal</name>
-  <value>yyang</value>
+  <name>yarn.resourcemanager.principal</name>
+  <value>shong,yyang</value>
+</property>
+
+<property>
+  <name>yarn.nodemanager.principal</name>
+  <value>shong,yyang</value>
 </property>
 ```
 
