@@ -233,19 +233,35 @@ add master node to `/usr/local/hadoop/etc/hadoop/masters` and slave nodes to `/u
 </configuration>
 ```
 
-Add these lines if you like to use multiple hdds,
+### New Hadoop Settings for multiple HDDs, 
+`core-site.xml`
+
 ```
-<configuration>
+<property>
+    <name>hadoop.tmp.dir</name>
+    <value>/mnt/data/hdfs/tmp</value>
+    <description>A base for other temporary directories. 
+	~/dfs/name will be the name_node dir and 
+	~/dfs/data will be the data_node dir as defaults if they are not specified. </description>
+</property>
+```
+
+`hdfs-site.xml`
+```
   <property>
     <name>dfs.namenode.name.dir</name>
-    <value>/mnt/namenodedata</value>
+    <value>/mnt/data/hdfs/name</value>
   </property>
   <property>
     <name>dfs.datanode.data.dir</name>
-    <value>/mnt/disk1,/mnt/disk2</value>
+    <value>/mnt/data/hdfs/data,/mnt/disk2/hdfs/data,/mnt/disk3/hdfs/data</value>
   </property>
-</configuration>
+  <property>
+    <name>dfs.datanode.failed.volumes.tolerated</name>
+    <value>1</value>
+  </property>
 ```
+
 
 
 For details, check these sites [one](https://xuri.me/2016/03/22/setup-hadoop-on-ubuntu-multi-node-cluster.html),
