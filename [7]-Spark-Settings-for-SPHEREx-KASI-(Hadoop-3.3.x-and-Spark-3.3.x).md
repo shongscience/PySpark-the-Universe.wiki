@@ -517,6 +517,17 @@ hdfs dfsadmin -refreshUserToGroupsMappings
     <description>Maximum number of virtual CPU cores that can be allocated for a container.</description>
 </property>
 
+<!-- Permission settings -->
+<property>
+  <name>yarn.resourcemanager.principal</name>
+  <value>shong,yyang</value>
+</property>
+
+<property>
+  <name>yarn.nodemanager.principal</name>
+  <value>shong,yyang</value>
+</property>
+
 </configuration>
 ```
 
