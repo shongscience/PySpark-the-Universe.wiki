@@ -104,7 +104,7 @@ export TERM=xterm-color
 sudo apt install filezilla
 ```
 
-## 3. Install hadoop
+## 3. Install hadoop (Newly Updated in May 2023 for multiple HDDs)
 
 My hadoop version is a stable release of 3.3.4 ([hadoop site](https://www.apache.org/dyn/closer.cgi/hadoop/common/hadoop-3.3.4/hadoop-3.3.4.tar.gz)). 
 
@@ -156,26 +156,8 @@ $ sudo cp ~/Downloads/hadoopetcfile/yarn-site.xml /usr/local/hadoop/etc/hadoop
 ```
 add master node to `/usr/local/hadoop/etc/hadoop/masters` and slave nodes to `/usr/local/hadoop/etc/hadoop/workers`
 
+#### `core-site.xml`
 ```
-(base) shong@master:/usr/local/hadoop/etc/hadoop$ cat core-site.xml 
-<?xml version="1.0" encoding="UTF-8"?>
-<?xml-stylesheet type="text/xsl" href="configuration.xsl"?>
-<!--
-  Licensed under the Apache License, Version 2.0 (the "License");
-  you may not use this file except in compliance with the License.
-  You may obtain a copy of the License at
-
-    http://www.apache.org/licenses/LICENSE-2.0
-
-  Unless required by applicable law or agreed to in writing, software
-  distributed under the License is distributed on an "AS IS" BASIS,
-  WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
-  See the License for the specific language governing permissions and
-  limitations under the License. See accompanying LICENSE file.
--->
-
-<!-- Put site-specific property overrides in this file. -->
-
 <configuration>
 
 <property>
@@ -197,28 +179,10 @@ add master node to `/usr/local/hadoop/etc/hadoop/masters` and slave nodes to `/u
 </property>
 
 </configuration>
-```
 
 ```
-(base) shong@master:/usr/local/hadoop/etc/hadoop$ cat hdfs-site.xml 
-<?xml version="1.0" encoding="UTF-8"?>
-<?xml-stylesheet type="text/xsl" href="configuration.xsl"?>
-<!--
-  Licensed under the Apache License, Version 2.0 (the "License");
-  you may not use this file except in compliance with the License.
-  You may obtain a copy of the License at
-
-    http://www.apache.org/licenses/LICENSE-2.0
-
-  Unless required by applicable law or agreed to in writing, software
-  distributed under the License is distributed on an "AS IS" BASIS,
-  WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
-  See the License for the specific language governing permissions and
-  limitations under the License. See accompanying LICENSE file.
--->
-
-<!-- Put site-specific property overrides in this file. -->
-
+#### `hdfs-site.xml`
+```
 <configuration>
 
 <property>
@@ -227,41 +191,27 @@ add master node to `/usr/local/hadoop/etc/hadoop/masters` and slave nodes to `/u
     <description>Default block replication.
         The actual number of replications can be specified when the file is created.
         The default is used if replication is not specified in create time.
-        </description>
+	</description>
+</property>
+
+<property>
+    <name>dfs.namenode.name.dir</name>
+    <value>/mnt/data/hdfs/name,/mnt/raid5/hdfs/name</value>
+</property>
+
+<property>
+    <name>dfs.datanode.data.dir</name>
+    <value>/mnt/data/hdfs/data,/mnt/disk2/hdfs/data,/mnt/disk3/hdfs/data,/mnt/disk4/hdfs/data</value>
+</property>
+
+<property>
+    <name>dfs.datanode.failed.volumes.tolerated</name>
+    <value>1</value>
 </property>
 
 </configuration>
-```
-
-### New Hadoop Settings for multiple HDDs, 
-`core-site.xml`
 
 ```
-<property>
-    <name>hadoop.tmp.dir</name>
-    <value>/mnt/data/hdfs/tmp</value>
-    <description>A base for other temporary directories. 
-	~/dfs/name will be the name_node dir and 
-	~/dfs/data will be the data_node dir as defaults if they are not specified. </description>
-</property>
-```
-
-`hdfs-site.xml`
-```
-  <property>
-    <name>dfs.namenode.name.dir</name>
-    <value>/mnt/data/hdfs/name</value>
-  </property>
-  <property>
-    <name>dfs.datanode.data.dir</name>
-    <value>/mnt/data/hdfs/data,/mnt/disk2/hdfs/data,/mnt/disk3/hdfs/data</value>
-  </property>
-  <property>
-    <name>dfs.datanode.failed.volumes.tolerated</name>
-    <value>1</value>
-  </property>
-```
-
 
 
 For details, check these sites [one](https://xuri.me/2016/03/22/setup-hadoop-on-ubuntu-multi-node-cluster.html),
