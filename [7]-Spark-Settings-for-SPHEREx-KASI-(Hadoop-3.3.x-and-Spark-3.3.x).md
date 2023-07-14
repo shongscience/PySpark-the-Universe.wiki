@@ -341,7 +341,7 @@ spark-submit --master spark://spark00:7077 /usr/local/lib/python3.8/dist-package
 
 * Start the cluster using the alias `allon`
 
-#### This will be obsolete. SQLContext will be replaced by Spark.Session. Follow the next block. 
+#### --This will be obsolete. SQLContext will be replaced by Spark.Session. Follow the next block.--
 * Launch a Jupyter Notebook without browser: 
 
 ```
@@ -359,7 +359,7 @@ export PYSPARK_DRIVER_PYTHON=jupyter
 export PYSPARK_DRIVER_PYTHON_OPTS='notebook --no-browser --port=7788 '
 pyspark --master spark://spark00:7077 --driver-memory 64g --executor-memory 120g 
 ```
-#### Use this `Spark.Session.builer`, not `spark-shell`
+#### **Use this `Spark.Session.builer`, not `spark-shell`**
 * Launch Jupyter Notebook (or, Jupyter Lab) such as, 
 `gojup.sh` 
 ```
