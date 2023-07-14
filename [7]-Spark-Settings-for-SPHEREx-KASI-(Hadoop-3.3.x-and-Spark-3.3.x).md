@@ -342,7 +342,7 @@ spark-submit --master spark://spark00:7077 /usr/local/lib/python3.8/dist-package
 * Start the cluster using the alias `allon`
 
 #### ~~This will be obsolete. SQLContext was replaced by Spark.Session. Follow the next block.~~
-* ~~Launch a Jupyter Notebook without browser: ~~
+* ~~Launch a Jupyter Notebook without browser:~~
 
 ```
 shong@spark00:~/mybin$ cat golocalspark.sh 
