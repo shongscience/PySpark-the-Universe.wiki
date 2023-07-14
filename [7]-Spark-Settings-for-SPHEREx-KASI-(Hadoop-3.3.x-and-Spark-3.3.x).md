@@ -341,6 +341,7 @@ spark-submit --master spark://spark00:7077 /usr/local/lib/python3.8/dist-package
 
 * Start the cluster using the alias `allon`
 
+#### This will be obsolete. SQLContext will be replaced by Spark.Session. Follow the next block. 
 * Launch a Jupyter Notebook without browser: 
 
 ```
@@ -358,7 +359,39 @@ export PYSPARK_DRIVER_PYTHON=jupyter
 export PYSPARK_DRIVER_PYTHON_OPTS='notebook --no-browser --port=7788 '
 pyspark --master spark://spark00:7077 --driver-memory 64g --executor-memory 120g 
 ```
+#### Use this `Spark.Session.builer`, not `spark-shell`
+* Launch Jupyter Notebook (or, Jupyter Lab) such as, 
+`gojup.sh` 
+```
+#!/bin/bash
+jupyter notebook --no-brower --port=7788
+```
+* Run this code block to initialize `Spark.Session` 
+```
+# PySpark packages
+from pyspark import SparkContext   
+#from pyspark.sql import SQLContext; SQLContex is obsolete !! using SparkSession
+from pyspark.sql import SparkSession
 
+spark = SparkSession.builder \
+    .master("yarn") \
+    .appName("spark-shell") \
+    .config("spark.driver.maxResultSize", "32g") \
+    .config("spark.driver.memory", "64g") \
+    .config("spark.executor.memory", "7g") \
+    .config("spark.executor.cores", "1") \
+    .config("spark.executor.instances", "50") \
+    .getOrCreate()
+
+
+sc = spark.sparkContext
+sc.setCheckpointDir("hdfs://spark00:54310/tmp/checkpoints")
+
+import pyspark.sql.functions as F
+import pyspark.sql.types as T
+from pyspark import Row
+from pyspark.sql.window import Window as W
+```
 
 #### On the local `terminal`,
 
