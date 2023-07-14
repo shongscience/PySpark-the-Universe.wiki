@@ -345,11 +345,11 @@ spark-submit --master spark://spark00:7077 /usr/local/lib/python3.8/dist-package
 * ~~Launch a Jupyter Notebook without browser:~~
 
 ```
-~~shong@spark00:~/mybin$ cat golocalspark.sh~~ 
+shong@spark00:~/mybin$ cat golocalspark.sh 
 #!/bin/bash
 export PYSPARK_DRIVER_PYTHON=jupyter
 export PYSPARK_DRIVER_PYTHON_OPTS='notebook --no-browser --port=7788 '
-~~pyspark --master local[4]~~
+pyspark --master local[4]
 ```
 
 ```
