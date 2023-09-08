@@ -11,8 +11,7 @@ Hadoop 3.3.6
 Spark 3.4.1/ scala 2.13 [spark-3.4.1-bin-hadoop3-scala2.13.tgz]
 ```
 
-hadoop link: https://hadoop.apache.org/releases.html
-
+hadoop link: https://hadoop.apache.org/releases.html <br> 
 spark link: https://spark.apache.org/downloads.html
 
 가장 최근 세팅입니다.  이 버전에 맞춰서 깔아보겠습니다.
