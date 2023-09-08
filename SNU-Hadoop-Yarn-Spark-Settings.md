@@ -1,8 +1,8 @@
-## [0] Basic Settings 
+### [0] Basic Settings 
 
 - ssh, passwordless access, and tmux 
 
-## [1.1] Version Checks 
+### [1.1] Version Checks 
 
 ```
 Ubuntu 20.04 LTS
@@ -18,7 +18,7 @@ spark link: https://spark.apache.org/downloads.html
 우선 java 11, hadoop 3.3.6 버전부터 깔테니,
 위에 우분투 버전 체크 해주세요 (더 높은 버전은 괜찮을듯) 
 
-## [1.2] Java11 깔기
+### [1.2] Java11 깔기
 
 ```
 sudo apt update
@@ -38,4 +38,5 @@ openjdk version "11.0.17" 2022-10-18
 OpenJDK Runtime Environment (build 11.0.17+8-post-Ubuntu-1ubuntu220.04)
 OpenJDK 64-Bit Server VM (build 11.0.17+8-post-Ubuntu-1ubuntu220.04, mixed mode, sharing)
 ```
+
 
