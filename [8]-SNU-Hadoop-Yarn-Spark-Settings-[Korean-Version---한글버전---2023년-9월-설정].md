@@ -1,8 +1,8 @@
-### [0] Basic Settings 
+## [0] Basic Settings 
 
 - ssh, passwordless access, and tmux 
 
-### [1.1] Version Checks 
+## [1.1] Version Checks 
 
 ```
 Ubuntu 20.04 LTS
@@ -18,7 +18,7 @@ spark link: https://spark.apache.org/downloads.html
 우선 java 11, hadoop 3.3.6 버전부터 깔테니,
 위에 우분투 버전 체크 해주세요 (더 높은 버전은 괜찮을듯) 
 
-### [1.2] Java11 깔기
+## [1.2] Java11 깔기
 
 ```
 sudo apt update
@@ -39,7 +39,7 @@ OpenJDK Runtime Environment (build 11.0.17+8-post-Ubuntu-1ubuntu220.04)
 OpenJDK 64-Bit Server VM (build 11.0.17+8-post-Ubuntu-1ubuntu220.04, mixed mode, sharing)
 ```
 
-### [1.3] /etc/hosts  한번 체크하겠습니다.
+## [1.3] /etc/hosts  한번 체크하겠습니다.
 
 아래 처럼 모든 노드에서 hosts 파일이 잘 설정됐는지도 체크해주세요.
 ```
@@ -67,9 +67,9 @@ ff02::2 ip6-allrouters
 ```
 여기까지 완료 됐으면 알려주세요. 다음 스탭 알려드리겠습니다.
 
-### [2] Hadoop 깔기 (Newly Updated in September 2023 for multiple HDDs)
+## [2] Hadoop 깔기 (Newly Updated in September 2023 for multiple HDDs)
 
-#### [2.1] 하둡 다운로드 및 기본 설정
+### [2.1] 하둡 다운로드 및 기본 설정
 
 - 최신 stable release of 3.3.6 ([hadoop site](https://hadoop.apache.org/release/3.3.6.html)). 
 
@@ -112,7 +112,7 @@ export JAVA_HOME=$(readlink -f /usr/bin/java | sed "s:bin/java::")
 
 여기까지 끝냈으면, 이제 다음은 `xml` 설정파일을 건드려야합니다. 
 
-#### [2.2] 하둡 `xml` 설정하기 
+### [2.2] 하둡 `xml` 설정하기 
 
 Add this as a data node to the master's name-node
 
