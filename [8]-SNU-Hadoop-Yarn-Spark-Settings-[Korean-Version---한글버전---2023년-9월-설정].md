@@ -67,3 +67,149 @@ ff02::2 ip6-allrouters
 ```
 여기까지 완료 됐으면 알려주세요. 다음 스탭 알려드리겠습니다.
 
+## 3. Install hadoop (Newly Updated in September 2023 for multiple HDDs)
+
+My hadoop version is a stable release of 3.3.4 ([hadoop site](https://www.apache.org/dyn/closer.cgi/hadoop/common/hadoop-3.3.4/hadoop-3.3.4.tar.gz)). 
+
+untar the binary and copy them to /usr/local/hadoop
+```bash
+$ cd ~/Downloads/
+$ tar -xzvf hadoop-3.3.4.tar.gz
+$ sudo mv hadoop-3.3.4 /usr/local/hadoop
+```
+#### Configure JAVA_HOME for hadoop
+
+find out where the java home is :
+
+```bash
+shong@spark00:~$ readlink -f /usr/bin/java | sed "s:bin/java::"
+/usr/lib/jvm/java-11-openjdk-amd64/
+```
+
+edit the env file
+
+```
+$ sudo vim /usr/local/hadoop/etc/hadoop/hadoop-env.sh
+```
+
+a. absolute path
+
+```
+#export JAVA_HOME=${JAVA_HOME}
+export JAVA_HOME=/usr/lib/jvm/java-11-openjdk-amd64/
+```
+
+b. dynamical path
+
+```
+#export JAVA_HOME=${JAVA_HOME}
+export JAVA_HOME=$(readlink -f /usr/bin/java | sed "s:bin/java::")
+```
+
+
+#### Add this as a data node to the master's name-node
+
+
+Copy environment files (in `master` or `slave1`) to `/usr/local/hadoop/etc/hadoop`, 
+```bash
+$ sudo cp ~/Downloads/hadoopetcfile/core-site.xml /usr/local/hadoop/etc/hadoop
+$ sudo cp ~/Downloads/hadoopetcfile/mapred-site.xml /usr/local/hadoop/etc/hadoop
+$ sudo cp ~/Downloads/hadoopetcfile/hdfs-site.xml /usr/local/hadoop/etc/hadoop
+$ sudo cp ~/Downloads/hadoopetcfile/yarn-site.xml /usr/local/hadoop/etc/hadoop
+```
+add master node to `/usr/local/hadoop/etc/hadoop/masters` and slave nodes to `/usr/local/hadoop/etc/hadoop/workers`
+
+#### `core-site.xml`
+```
+<configuration>
+
+<property>
+    <name>hadoop.tmp.dir</name>
+    <value>/mnt/data/hdfs/tmp</value>
+    <description>A base for other temporary directories. 
+	~/dfs/name will be the name_node dir and 
+	~/dfs/data will be the data_node dir.</description>
+</property>
+
+<property>
+    <name>fs.defaultFS</name>
+    <value>hdfs://spark00:54310</value>
+    <description>The name of the default file system.  A URI whose
+    scheme and authority determine the FileSystem implementation.  The
+    uri's scheme determines the config property (fs.SCHEME.impl) naming
+    the FileSystem implementation class.  The uri's authority is used to
+    determine the host, port, etc. for a filesystem.</description>
+</property>
+
+</configuration>
+
+```
+#### `hdfs-site.xml`
+```
+<configuration>
+
+<property>
+    <name>dfs.replication</name>
+    <value>3</value>
+    <description>Default block replication.
+        The actual number of replications can be specified when the file is created.
+        The default is used if replication is not specified in create time.
+	</description>
+</property>
+
+<property>
+    <name>dfs.namenode.name.dir</name>
+    <value>/mnt/data/hdfs/name,/mnt/raid5/hdfs/name</value>
+</property>
+
+<property>
+    <name>dfs.datanode.data.dir</name>
+    <value>/mnt/data/hdfs/data,/mnt/disk2/hdfs/data,/mnt/disk3/hdfs/data,/mnt/disk4/hdfs/data</value>
+</property>
+
+<property>
+    <name>dfs.datanode.failed.volumes.tolerated</name>
+    <value>1</value>
+</property>
+
+</configuration>
+
+```
+
+
+For details, check these sites [one](https://xuri.me/2016/03/22/setup-hadoop-on-ubuntu-multi-node-cluster.html),
+[two](http://www.michael-noll.com/tutorials/running-hadoop-on-ubuntu-linux-multi-node-cluster/), 
+[three](http://pushpalankajaya.blogspot.kr/2013/07/hadoop-multi-node-set-up.html)
+
+* To wipe and recreate `hdfs` directories
+```
+$ sudo rm -rf /mnt/data/hdfs
+$ sudo mkdir -pv /mnt/data/hdfs/tmp/dfs
+$ sudo chown -R shong /mnt/data/hdfs
+```
+* To format the name-node `$ hdfs namenode -format`
+
+* Sometimes, you may need a permission for the `hdfs` dir as a user:
+```
+$ sudo chown -R shong /usr/local/hadoop
+```
+
+* Add hadoop paths, 
+```
+# Hadoop bin
+export HADOOP_HOME=/usr/local/hadoop
+export PATH=$HADOOP_HOME/bin:$HADOOP_HOME/sbin:$PATH
+```
+* To start the hdfs-daemon, `start-dfs.sh`. To stop, `stop-dfs.sh`
+
+* The address of WebUI is `http://spark00:9870` 
+
+* Make some basic directories:
+```
+$ hadoop fs -mkdir /data
+$ hadoop fs -mkdir /checkpoints
+$ hadoop fs -mkdir /temp
+$ hadoop fs -mkdir /misc
+```
+
+ 
