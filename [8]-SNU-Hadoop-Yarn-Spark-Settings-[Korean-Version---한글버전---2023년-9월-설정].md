@@ -67,19 +67,19 @@ ff02::2 ip6-allrouters
 ```
 여기까지 완료 됐으면 알려주세요. 다음 스탭 알려드리겠습니다.
 
-## 3. Install hadoop (Newly Updated in September 2023 for multiple HDDs)
+### [2.1] Hadoop 깔기 (Newly Updated in September 2023 for multiple HDDs)
 
-My hadoop version is a stable release of 3.3.6 ([hadoop site](https://hadoop.apache.org/release/3.3.6.html)). 
+- 최신 stable release of 3.3.6 ([hadoop site](https://hadoop.apache.org/release/3.3.6.html)). 
 
-Download `tar.gz` version.
+- 다운로드: `tar.gz`파일을 다운로드
 
-untar the binary and copy them to /usr/local/hadoop
+- 압축풀고 카피하기: untar the binary and copy them to `/usr/local/hadoop`
 ```bash
 $ cd ~/Downloads/
 $ tar -xzvf hadoop-3.3.6.tar.gz
 $ sudo mv hadoop-3.3.6 /usr/local/hadoop
 ```
-#### Configure JAVA_HOME for hadoop
+- 자바 홈 설정 : Configure JAVA_HOME for hadoop
 
 find out where the java home is :
 
