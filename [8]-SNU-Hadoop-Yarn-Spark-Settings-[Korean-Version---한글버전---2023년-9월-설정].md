@@ -69,13 +69,15 @@ ff02::2 ip6-allrouters
 
 ## 3. Install hadoop (Newly Updated in September 2023 for multiple HDDs)
 
-My hadoop version is a stable release of 3.3.4 ([hadoop site](https://www.apache.org/dyn/closer.cgi/hadoop/common/hadoop-3.3.4/hadoop-3.3.4.tar.gz)). 
+My hadoop version is a stable release of 3.3.6 ([hadoop site](https://hadoop.apache.org/release/3.3.6.html)). 
+
+Download `tar.gz` version.
 
 untar the binary and copy them to /usr/local/hadoop
 ```bash
 $ cd ~/Downloads/
-$ tar -xzvf hadoop-3.3.4.tar.gz
-$ sudo mv hadoop-3.3.4 /usr/local/hadoop
+$ tar -xzvf hadoop-3.3.6.tar.gz
+$ sudo mv hadoop-3.3.6 /usr/local/hadoop
 ```
 #### Configure JAVA_HOME for hadoop
 
