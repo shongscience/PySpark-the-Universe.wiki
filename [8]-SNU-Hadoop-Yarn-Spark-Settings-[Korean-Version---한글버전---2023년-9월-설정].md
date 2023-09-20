@@ -67,7 +67,9 @@ ff02::2 ip6-allrouters
 ```
 여기까지 완료 됐으면 알려주세요. 다음 스탭 알려드리겠습니다.
 
-### [2.1] Hadoop 깔기 (Newly Updated in September 2023 for multiple HDDs)
+### [2] Hadoop 깔기 (Newly Updated in September 2023 for multiple HDDs)
+
+#### [2.1] 하둡 다운로드 및 기본 설정
 
 - 최신 stable release of 3.3.6 ([hadoop site](https://hadoop.apache.org/release/3.3.6.html)). 
 
@@ -81,19 +83,19 @@ $ sudo mv hadoop-3.3.6 /usr/local/hadoop
 ```
 - 자바 홈 설정 : Configure JAVA_HOME for hadoop
 
-find out where the java home is :
+자바 홈 위치 출력하기: find out where the java home is, 
 
 ```bash
 shong@spark00:~$ readlink -f /usr/bin/java | sed "s:bin/java::"
 /usr/lib/jvm/java-11-openjdk-amd64/
 ```
 
-edit the env file
+하둡환경파일 편집: edit the env file
 
 ```
 $ sudo vim /usr/local/hadoop/etc/hadoop/hadoop-env.sh
 ```
-
+고정패쓰를 사용하는 방법과 부팅될때 마다 `readlink` 출력값을 자바 홈으로 잡아주는 설정이 가능한데, 저는 b 후자를 추천
 a. absolute path
 
 ```
@@ -108,8 +110,11 @@ b. dynamical path
 export JAVA_HOME=$(readlink -f /usr/bin/java | sed "s:bin/java::")
 ```
 
+여기까지 끝냈으면, 이제 다음은 `xml` 설정파일을 건드려야합니다. 
 
-#### Add this as a data node to the master's name-node
+#### [2.2] 하둡 `xml` 설정하기 
+
+Add this as a data node to the master's name-node
 
 
 Copy environment files (in `master` or `slave1`) to `/usr/local/hadoop/etc/hadoop`, 
