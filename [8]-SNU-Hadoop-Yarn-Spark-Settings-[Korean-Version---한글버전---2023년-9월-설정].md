@@ -132,15 +132,15 @@ add master node to `/usr/local/hadoop/etc/hadoop/masters` and slave nodes to `/u
 
 <property>
     <name>hadoop.tmp.dir</name>
-    <value>/mnt/data/hdfs/tmp</value>
-    <description>A base for other temporary directories. 
-	~/dfs/name will be the name_node dir and 
+    <value>/mnt/data1/hdfs/tmp</value>
+    <description>A base for other temporary directories.
+	~/dfs/name will be the name_node dir and
 	~/dfs/data will be the data_node dir.</description>
 </property>
 
 <property>
     <name>fs.defaultFS</name>
-    <value>hdfs://spark00:54310</value>
+    <value>hdfs://sohnic:54310</value>
     <description>The name of the default file system.  A URI whose
     scheme and authority determine the FileSystem implementation.  The
     uri's scheme determines the config property (fs.SCHEME.impl) naming
@@ -149,10 +149,27 @@ add master node to `/usr/local/hadoop/etc/hadoop/masters` and slave nodes to `/u
 </property>
 
 </configuration>
-
 ```
 #### `hdfs-site.xml`
 ```
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="configuration.xsl"?>
+<!--
+  Licensed under the Apache License, Version 2.0 (the "License");
+  you may not use this file except in compliance with the License.
+  You may obtain a copy of the License at
+
+    http://www.apache.org/licenses/LICENSE-2.0
+
+  Unless required by applicable law or agreed to in writing, software
+  distributed under the License is distributed on an "AS IS" BASIS,
+  WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+  See the License for the specific language governing permissions and
+  limitations under the License. See accompanying LICENSE file.
+-->
+
+<!-- Put site-specific property overrides in this file. -->
+
 <configuration>
 
 <property>
@@ -166,12 +183,12 @@ add master node to `/usr/local/hadoop/etc/hadoop/masters` and slave nodes to `/u
 
 <property>
     <name>dfs.namenode.name.dir</name>
-    <value>/mnt/data/hdfs/name,/mnt/raid5/hdfs/name</value>
+    <value>/mnt/data1/hdfs/name</value>
 </property>
 
 <property>
     <name>dfs.datanode.data.dir</name>
-    <value>/mnt/data/hdfs/data,/mnt/disk2/hdfs/data,/mnt/disk3/hdfs/data,/mnt/disk4/hdfs/data</value>
+    <value>/mnt/data1/hdfs/data,/mnt/data2/hdfs/data,/mnt/data3/hdfs/data,/mnt/data4/hdfs/data</value>
 </property>
 
 <property>
@@ -180,8 +197,67 @@ add master node to `/usr/local/hadoop/etc/hadoop/masters` and slave nodes to `/u
 </property>
 
 </configuration>
-
 ```
+mapred-site.xml
+```
+<?xml version="1.0"?>
+<?xml-stylesheet type="text/xsl" href="configuration.xsl"?>
+<!--
+  Licensed under the Apache License, Version 2.0 (the "License");
+  you may not use this file except in compliance with the License.
+  You may obtain a copy of the License at
+
+    http://www.apache.org/licenses/LICENSE-2.0
+
+  Unless required by applicable law or agreed to in writing, software
+  distributed under the License is distributed on an "AS IS" BASIS,
+  WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+  See the License for the specific language governing permissions and
+  limitations under the License. See accompanying LICENSE file.
+-->
+
+<!-- Put site-specific property overrides in this file. -->
+
+<configuration>
+
+<property>
+    <name>mapred.job.tracker</name>
+    <value>sohnic:54311</value>
+    <description>The host and port that the MapReduce job tracker runs
+    at.  If "local", then jobs are run in-process as a single map
+    and reduce task.
+    </description>
+</property>
+
+<property>
+    <name>mapred.framework.name</name>
+    <value>yarn</value>
+</property>
+
+</configuration>
+```
+
+masters
+```
+sohnic
+```
+
+slaves
+```
+node1
+node2
+node3
+node4
+node5
+node6
+node7
+node8
+node9
+```
+### [2.2] 하둡 PATH 설정 및 네임노드 포멧 
+
+
+
 
 
 For details, check these sites [one](https://xuri.me/2016/03/22/setup-hadoop-on-ubuntu-multi-node-cluster.html),
