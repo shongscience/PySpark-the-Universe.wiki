@@ -304,4 +304,55 @@ $ hadoop fs -mkdir /temp
 $ hadoop fs -mkdir /misc
 ```
 
- 
+ ======= 이제 daemon 실행하고, hadoop을 사용 하면 됩니다 !
+
+[1] 하둡 시작/종료
+
+기본적으로 아래처럼 start-dfs.sh, stop-dfs.sh 을 실행하면, 하둡을 시작/종료 할 수 있습니다.
+To start the hdfs-daemon, start-dfs.sh. To stop, stop-dfs.sh
+
+저는 이걸 alias로 만들어 놓고 씁니다 (sohnic 컴퓨터의 관리자 계정의 alias 겠죠)
+alias hadoopon='/usr/local/hadoop/sbin/start-dfs.sh`
+alias hadoopoff='/usr/local/hadoop/sbin/stop-dfs.sh`
+
+[2] 하둡 모니터링 
+
+[2.1]
+하둡이 실행됐는지 안 됐는지 알 수 있는 가장 쉬운 방법은 jps를 실행해보는겁니다. (ps 랑 같은건데 java용입니다. 그러니깐 java ps 같은 개념이죠) 
+이걸 master node (name node)와 worker node (data node)에서 실행해보면, 
+
+shong@spark00:~/work$ jps
+1905517 NameNode
+1906343 Jps
+
+shong@spark01:~$ jps
+1292530 DataNode
+1292729 Jps
+
+이렇게 네임노드랑 데이터노드가 실행되고 있는게 보일겁니다. (spark00 대신 sohnic, spark01 대신 node1 이겠죠)
+
+[2.2]
+다음은 하둡의 웹UI를 실행하는겁니다. 
+
+이건 masternode:9870 포트를 default로 쓰기때문에, sohnic에 접속해서 브라우저를 열고 https://sohnic:9870 라고 주소를 입력하면, 볼 수 있습니다.. 만.. 
+이렇게 사용을 잘 안하죠.. master는 그냥 실행해놓고, 우리는 랩탑으로 master에 접속을 할거니깐요.  
+
+우선, 위에 sohnic에 접속해서 브라우저로 보는걸로 체크 한번 해보시고, 저게 실행이 된다고 가정하면, (서버 사이드에서는 설정 완료) 
+ssh의 port forwarding을 사용해서, 저의 랩탑(클라이언트)에 있는 브라우저로 볼 수 있습니다. (이건 주피터 노트북 설정도 거의 비슷하기 때문에, 이 설정도 하셔야합니다.) 
+
+우선 mylabtop 컴퓨터에 다음과 같은 alias를 만들어 주세요
+alias xporthadoop='ssh -N -L 9870:localhost:9870 shong@210.219.33.32 -p 7774'
+xporthadoop이나 shong@210.219.33.32 -p 7774 이 부분은 SNU Cluster와 본인의 랩탑 설정에 맞게 바꾸시면 되고, 중요한건 ssh -N -L 부분입니다. 서버의 9870포트를 localhost:9870 포트롤 포워딩 하라고 하는 명령입니다. 
+
+이걸 실행해서 포트를 포워딩 해놓고 나면, 저의 랩탑에 있는 브라우저를 열고, localhost:9870 라는 주소로 접속을하면, sohnic:9870 의 하둡WebUI가 뜰겁니다. 
+
+[3] 끝으로, 사용방법은 
+
+$ hadoop fs -mkdir /data
+$ hadoop fs -mkdir /checkpoints
+$ hadoop fs -mkdir /temp
+$ hadoop fs -mkdir /misc
+
+이런식으로 hadoop fs -ls hadoop fs -put 등등을 쓰시면 됩니다. hadoop fs 명령을 너무 자주 쓰다보니 저는 alias hfs='hadoop fs'  이거 만들어서 hfs 로 줄여서 씁니다. 
+
+그리고 hadoop 관련 메뉴얼은 hadoop cheat sheet 이라고 구글링 하시면 1페이지 짜리 메뉴얼 많이 나올겁니다. 그럼 굿럭!!
