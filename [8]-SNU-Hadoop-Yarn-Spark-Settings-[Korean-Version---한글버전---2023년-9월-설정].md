@@ -261,14 +261,18 @@ For details, check these sites [one](https://xuri.me/2016/03/22/setup-hadoop-on-
 [three](http://pushpalankajaya.blogspot.kr/2013/07/hadoop-multi-node-set-up.html)
 
 [1] 아래 path를 bashrc나 bash_profile에 추가 해주세요
+```
 # Hadoop bin
 export HADOOP_HOME=/usr/local/hadoop
 export PATH=$HADOOP_HOME/bin:$HADOOP_HOME/sbin:$PATH
+```
 
 [2] path 설정이 제대로 됐으면, Shell에서 `hdfs` 랑 `hadoop fs` 라는 명령이 실행가능할겁니다.
 아래 hdfs 명령어만 실행하면 바로 포멧 됩니다.
+```
 SHELL$ hdfs namenode -format
-이렇게 하면, 위에 namenode.name.dir에 설정한 /mnt/data1/hdfs/name 부분이 초기화됩니다.
+```
+이렇게 하면, 위에 `namenode.name.dir`에 설정한 `/mnt/data1/hdfs/name` 부분이 초기화됩니다.
 == FYI,
 [1] name node 자체는 파일 header만 가지고 있는거라고 생각하면 됩니다. 용량을 거의 안 먹?습니다. 그래서 /mnt/data1/hdfs/name 은 용량보다는 안정성이 더 중요합니다.
 [2] 다시 다 밀고, 새로 포맷 하려면, 
