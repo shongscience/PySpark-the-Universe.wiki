@@ -256,36 +256,40 @@ node9
 ```
 ### [2.2] 하둡 PATH 설정 및 네임노드 포멧 
 
-
-
-
-
 For details, check these sites [one](https://xuri.me/2016/03/22/setup-hadoop-on-ubuntu-multi-node-cluster.html),
 [two](http://www.michael-noll.com/tutorials/running-hadoop-on-ubuntu-linux-multi-node-cluster/), 
 [three](http://pushpalankajaya.blogspot.kr/2013/07/hadoop-multi-node-set-up.html)
 
-* To wipe and recreate `hdfs` directories
-```
-$ sudo rm -rf /mnt/data/hdfs
-$ sudo mkdir -pv /mnt/data/hdfs/tmp/dfs
-$ sudo chown -R shong /mnt/data/hdfs
-```
-* To format the name-node `$ hdfs namenode -format`
-
-* Sometimes, you may need a permission for the `hdfs` dir as a user:
-```
-$ sudo chown -R shong /usr/local/hadoop
-```
-
-* Add hadoop paths, 
-```
+[1] 아래 path를 bashrc나 bash_profile에 추가 해주세요
 # Hadoop bin
 export HADOOP_HOME=/usr/local/hadoop
 export PATH=$HADOOP_HOME/bin:$HADOOP_HOME/sbin:$PATH
+
+[2] path 설정이 제대로 됐으면, Shell에서 `hdfs` 랑 `hadoop fs` 라는 명령이 실행가능할겁니다.
+아래 hdfs 명령어만 실행하면 바로 포멧 됩니다.
+SHELL$ hdfs namenode -format
+이렇게 하면, 위에 namenode.name.dir에 설정한 /mnt/data1/hdfs/name 부분이 초기화됩니다.
+== FYI,
+[1] name node 자체는 파일 header만 가지고 있는거라고 생각하면 됩니다. 용량을 거의 안 먹?습니다. 그래서 /mnt/data1/hdfs/name 은 용량보다는 안정성이 더 중요합니다.
+[2] 다시 다 밀고, 새로 포맷 하려면, 
+그냥 /mnt/data1/에 있는 ./hdfs/... 이하를 다 -rf로 지우고 다시 hdfs namenode -format을 실행하면 되는데, 이때 node1, node2, ... , 등등에 있는 data node directory는 그대로 있죠. 그래서 이것도 같이 -rf 로 밀어주면 좋습니다. (완전히 다 지우고, 다시 directory를 만드는거죠)
+다지우고 다시 포멧하는 방법을 정리해보면
+
+
 ```
+$ sudo rm -rf /mnt/data1/hdfs            #하둡 디렉토리 부분 다 지우고
+$ sudo mkdir -pv /mnt/data1/hdfs/name    #다시 hdfs-site.xml에 설정한 디렉토리를 생성한 후
+$ sudo chown -R shong /mnt/data1/hdfs    #permission을 다시 설정해주면 됩니다. shong 대신 관리자 id로
+```
+이건 다 name 노드에서 실행하는건데, 
+data node에는 예전에 있던 데이터가 다 남아있으니 .. 이것들도 다 -rf 로 지우고 다시 mkdir을 한 후에 다시 chown 으로 퍼미션 설정해주면 됩니다.
+이거 끝난 후에 `hdfs namenode -format` 다시 포맷하면 됩니다.
+
+### [2.3] 하둡 실행/종료 및 기초 사용법 
+
 * To start the hdfs-daemon, `start-dfs.sh`. To stop, `stop-dfs.sh`
 
-* The address of WebUI is `http://spark00:9870` 
+* The address of WebUI is `http://sohnic:9870` 
 
 * Make some basic directories:
 ```
