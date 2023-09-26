@@ -273,12 +273,13 @@ export PATH=$HADOOP_HOME/bin:$HADOOP_HOME/sbin:$PATH
 SHELL$ hdfs namenode -format
 ```
 이렇게 하면, 위에 `namenode.name.dir`에 설정한 `/mnt/data1/hdfs/name` 부분이 초기화됩니다.
-== FYI,
+
+#### FYI,
 [1] name node 자체는 파일 header만 가지고 있는거라고 생각하면 됩니다. 용량을 거의 안 먹?습니다. 그래서 /mnt/data1/hdfs/name 은 용량보다는 안정성이 더 중요합니다.
+
 [2] 다시 다 밀고, 새로 포맷 하려면, 
 그냥 /mnt/data1/에 있는 ./hdfs/... 이하를 다 -rf로 지우고 다시 hdfs namenode -format을 실행하면 되는데, 이때 node1, node2, ... , 등등에 있는 data node directory는 그대로 있죠. 그래서 이것도 같이 -rf 로 밀어주면 좋습니다. (완전히 다 지우고, 다시 directory를 만드는거죠)
 다지우고 다시 포멧하는 방법을 정리해보면
-
 
 ```
 $ sudo rm -rf /mnt/data1/hdfs            #하둡 디렉토리 부분 다 지우고
