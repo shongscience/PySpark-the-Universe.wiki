@@ -5,7 +5,7 @@
 ## [1.1] Version Checks 
 
 ```
-Ubuntu 20.04 LTS
+Ubuntu 22.04.1 LTS
 Java 11
 Hadoop 3.3.6
 Spark 3.4.1/ scala 2.13 [spark-3.4.1-bin-hadoop3-scala2.13.tgz]
