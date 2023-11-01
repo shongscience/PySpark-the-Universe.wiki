@@ -727,6 +727,20 @@ shong@master:~/work$ echo "c.InteractiveShellApp.extensions.append('sparkmonitor
 
 copy pubkey to all new worker nodes to passwdless access from `spark00` to `spark11-19`
 ```
-shong@spark00:~$ ssh-copy-id -i $HOME/.ssh/id_rsa.pub shong@spark14
+shong@spark00:~$ ssh-copy-id -i $HOME/.ssh/id_rsa.pub shong@spark11
 ```
-
+### 13.3 Check disk volumes for hadoop 
+Previous Nodes
+```
+shong@spark01:~$ df
+/dev/sda1      7751272176 910884732 6684090552  12% /mnt/data
+/dev/sdb1      7751272176 921356300 6673618984  13% /mnt/disk2
+/dev/sdc1      7751272176 919802068 6675173216  13% /mnt/disk3
+/dev/sdd1      7751272176 919430880 6675544404  13% /mnt/disk4
+```
+New Nodes
+```
+/dev/sdb1      7751271852       28 7360554180   1% /media/data2
+/dev/sda1      7751271852       28 7360554180   1% /media/data1
+/dev/sdc1      7751271852       28 7360554180   1% /media/data3
+```
