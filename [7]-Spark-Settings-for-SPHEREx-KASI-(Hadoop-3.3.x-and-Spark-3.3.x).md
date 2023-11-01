@@ -819,4 +819,5 @@ scp shong@spark00:/home/shong/downloads/hadoop-etc-xml/*.* ~/downloads/hadoop-et
 sudo cp ~/downloads/hadoop-etc-xml/*.xml /usr/local/hadoop/etc/hadoop
 ```
 
+also add nodes to `/usr/local/hadoop/etc/hadoop/masters` and `/usr/local/hadoop/etc/hadoop/workers` accordingly. 
 
