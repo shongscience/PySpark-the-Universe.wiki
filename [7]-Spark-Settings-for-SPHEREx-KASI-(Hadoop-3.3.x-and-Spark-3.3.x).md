@@ -791,3 +791,26 @@ We will see whether this small difference can cause any issues or not!
 scp shong@spark00:/home/shong/downloads/*.* ~/downloads/
 ```
 
+#### 13.3.2 extract the tar ball and mv to /usr/local/  
+```
+$ cd ~/downloads/
+$ tar -xzvf hadoop-3.3.4.tar.gz
+$ sudo mv hadoop-3.3.4 /usr/local/hadoop
+```
+
+#### 13.3.3 edit `hadoop-env.sh` for JAVA_HOME
+
+```
+$ sudo vim /usr/local/hadoop/etc/hadoop/hadoop-env.sh
+```
+Edit the JAVA_HOME
+```
+#export JAVA_HOME=${JAVA_HOME}
+export JAVA_HOME=$(readlink -f /usr/bin/java | sed "s:bin/java::")
+```
+
+#### 13.3.4 copy `xml` setting files 
+ 
+
+
+
