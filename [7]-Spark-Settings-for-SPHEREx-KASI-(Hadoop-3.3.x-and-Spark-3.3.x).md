@@ -740,7 +740,22 @@ shong@spark01:~$ df
 ```
 New Nodes
 ```
-/dev/sdb1      7751271852       28 7360554180   1% /media/data2
-/dev/sda1      7751271852       28 7360554180   1% /media/data1
-/dev/sdc1      7751271852       28 7360554180   1% /media/data3
+/dev/sdb1      7751271852       28 7360554180   1% /media/disk2
+/dev/sda1      7751271852       28 7360554180   1% /media/data
+/dev/sdc1      7751271852       28 7360554180   1% /media/disk3
 ```
+
+In, `hdfs-site.xml` 
+```
+<property>
+    <name>dfs.datanode.data.dir</name>
+    <value>/mnt/data/hdfs/data,/mnt/disk2/hdfs/data,/mnt/disk3/hdfs/data,/mnt/disk4/hdfs/data</value>
+</property>
+<property>
+    <name>dfs.datanode.failed.volumes.tolerated</name>
+    <value>1</value>
+</property>
+```
+though new data nodes has no `disk4`, this `hdfs-site.xml` will work (according to chatgpt's answer). This might be due to the `tolerated volume` option. 
+
+
