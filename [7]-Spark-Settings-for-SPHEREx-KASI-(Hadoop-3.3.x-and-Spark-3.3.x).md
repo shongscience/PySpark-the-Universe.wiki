@@ -839,3 +839,8 @@ $ sudo chown -R shong /mnt/data/hdfs
 $ sudo chown -R shong /mnt/disk2/hdfs
 $ sudo chown -R shong /mnt/disk3/hdfs
 ```
+
+Sometimes, you may need this command to refresh the permission,
+```
+$ sudo chown -R shong /usr/local/hadoop
+```
