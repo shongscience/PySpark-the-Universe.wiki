@@ -710,7 +710,9 @@ shong@master:~/work$ echo "c.InteractiveShellApp.extensions.append('sparkmonitor
 ```
 ## 13. Add 9 worker nodes from K-DRIFT (October - November 2023) 
 
-### 13.1 `/etc/hosts` 
+### 13.1 Basic Settings
+
+#### 13.1.1 `/etc/hosts` 
 ```
 192.168.0.111   spark11
 192.168.0.112   spark12
@@ -723,13 +725,13 @@ shong@master:~/work$ echo "c.InteractiveShellApp.extensions.append('sparkmonitor
 192.168.0.119   spark19
 ```
 
-### 13.2 Check Passwordless Access 
+#### 13.1.2 Check Passwordless Access 
 
 copy pubkey to all new worker nodes to passwdless access from `spark00` to `spark11-19`
 ```
 shong@spark00:~$ ssh-copy-id -i $HOME/.ssh/id_rsa.pub shong@spark11
 ```
-### 13.3 Check disk volumes for hadoop 
+#### 13.1.3 Check disk volumes for hadoop 
 Previous Nodes
 ```
 shong@spark01:~$ df
@@ -759,3 +761,8 @@ In, `hdfs-site.xml`
 though new data nodes has no `disk4`, this `hdfs-site.xml` will work (according to chatgpt's answer). This might be due to the `tolerated volume` option. 
 
 
+### 13.2 Install Java
+
+```
+$ sudo apt install openjdk-11-jdk openjdk-11-jre
+```
