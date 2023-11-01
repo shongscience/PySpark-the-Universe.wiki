@@ -766,3 +766,22 @@ though new data nodes has no `disk4`, this `hdfs-site.xml` will work (according 
 ```
 $ sudo apt install openjdk-11-jdk openjdk-11-jre
 ```
+
+Old Nodes
+```
+shong@spark00:~$ java -version
+openjdk version "11.0.17" 2022-10-18
+OpenJDK Runtime Environment (build 11.0.17+8-post-Ubuntu-1ubuntu220.04)
+OpenJDK 64-Bit Server VM (build 11.0.17+8-post-Ubuntu-1ubuntu220.04, mixed mode, sharing)
+```
+New Nodes
+```
+shong@spark19:~$ java -version
+openjdk version "11.0.20.1" 2023-08-24
+OpenJDK Runtime Environment (build 11.0.20.1+1-post-Ubuntu-0ubuntu122.04)
+OpenJDK 64-Bit Server VM (build 11.0.20.1+1-post-Ubuntu-0ubuntu122.04, mixed mode, sharing)
+```
+We will see whether this small difference can cause any issues or not! 
+
+
+
