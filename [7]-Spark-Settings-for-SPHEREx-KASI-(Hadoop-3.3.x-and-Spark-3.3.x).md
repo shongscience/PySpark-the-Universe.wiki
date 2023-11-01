@@ -681,7 +681,7 @@ The other options are (1) `bokeh` (many customizable features but lack in 3D han
 Tentatively, `plotly` is my choice for big data visualization. 
 
 
-## 11. Jupyter Lab and SparkMonitor extentions (**Failed. No extensions are actively under developments**) 
+## 12. Jupyter Lab and SparkMonitor extentions (**Failed. No extensions are actively under developments**) 
 
 Launch the jupyter lab instead of jupyter notebook : `golab.sh` 
 ```
@@ -708,4 +708,6 @@ shong@master:~/work$ ipython profile create
 [ProfileCreate] Generating default config file: '/home/shong/.ipython/profile_default/ipython_kernel_config.py'
 shong@master:~/work$ echo "c.InteractiveShellApp.extensions.append('sparkmonitor.kernelextension')" >> /home/shong/.ipython/profile_default/ipython_kernel_config.py
 ```
+## 13. Add 9 worker nodes from K-DRIFT (October - November 2023) 
 
+### 13.1 `/etc/hosts` 
