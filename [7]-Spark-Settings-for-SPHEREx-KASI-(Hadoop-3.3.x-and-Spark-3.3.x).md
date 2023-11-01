@@ -711,3 +711,22 @@ shong@master:~/work$ echo "c.InteractiveShellApp.extensions.append('sparkmonitor
 ## 13. Add 9 worker nodes from K-DRIFT (October - November 2023) 
 
 ### 13.1 `/etc/hosts` 
+```
+192.168.0.111   spark11
+192.168.0.112   spark12
+192.168.0.113   spark13
+192.168.0.114   spark14
+192.168.0.115   spark15
+192.168.0.116   spark16
+192.168.0.117   spark17
+192.168.0.118   spark18
+192.168.0.119   spark19
+```
+
+### 13.2 Check Passwordless Access 
+
+copy pubkey to all new worker nodes to passwdless access from `spark00` to `spark11-19`
+```
+shong@spark00:~$ ssh-copy-id -i $HOME/.ssh/id_rsa.pub shong@spark14
+```
+
