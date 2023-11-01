@@ -783,5 +783,11 @@ OpenJDK 64-Bit Server VM (build 11.0.20.1+1-post-Ubuntu-0ubuntu122.04, mixed mod
 ```
 We will see whether this small difference can cause any issues or not! 
 
+### 13.3 Install Hadoop
 
+#### 13.3.1 `scp` all tar gzip files from `spark00`  
+
+```
+scp shong@spark00:/home/shong/downloads/*.* ~/downloads/
+```
 
