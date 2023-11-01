@@ -810,7 +810,13 @@ export JAVA_HOME=$(readlink -f /usr/bin/java | sed "s:bin/java::")
 ```
 
 #### 13.3.4 copy `xml` setting files 
- 
 
+```
+scp shong@spark00:/home/shong/downloads/hadoop-etc-xml/*.* ~/downloads/hadoop-etc-xml/
+```
+
+```
+sudo cp ~/downloads/hadoop-etc-xml/*.xml /usr/local/hadoop/etc/hadoop
+```
 
 
