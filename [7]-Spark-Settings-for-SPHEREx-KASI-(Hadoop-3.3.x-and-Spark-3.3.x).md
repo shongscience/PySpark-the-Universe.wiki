@@ -821,3 +821,21 @@ sudo cp ~/downloads/hadoop-etc-xml/*.xml /usr/local/hadoop/etc/hadoop
 
 also add nodes to `/usr/local/hadoop/etc/hadoop/masters` and `/usr/local/hadoop/etc/hadoop/workers` accordingly. 
 
+#### 13.3.5 make directories for hadoop storage 
+Clean up if the dir already exists,
+```
+$ sudo rm -rf /mnt/data/hdfs 
+```
+
+Make dirs for hadoop storage
+```
+$ sudo mkdir -pv /mnt/data/hdfs/tmp/dfs
+
+$ sudo mkdir -pv /mnt/data/hdfs/data
+$ sudo mkdir -pv /mnt/disk2/hdfs/data
+$ sudo mkdir -pv /mnt/disk3/hdfs/data
+
+$ sudo chown -R shong /mnt/data/hdfs
+$ sudo chown -R shong /mnt/disk2/hdfs
+$ sudo chown -R shong /mnt/disk3/hdfs
+```
