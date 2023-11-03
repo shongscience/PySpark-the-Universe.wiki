@@ -844,3 +844,11 @@ Sometimes, you may need this command to refresh the permission,
 ```
 $ sudo chown -R shong /usr/local/hadoop
 ```
+
+### 13.4 Install Scala and Spark
+
+```
+$ sudo dpkg -i scala-2.13.0.deb
+$ tar -xzvf spark-3.3.1-bin-hadoop3-scala2.13.tgz
+$ sudo mv spark-3.3.1-bin-hadoop3-scala2.13 /usr/local/spark
+```
