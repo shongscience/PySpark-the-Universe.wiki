@@ -267,7 +267,7 @@ $ cd ~/Downloads/
 $ tar -xzvf spark-3.3.1-bin-hadoop3-scala2.13.tgz
 $ sudo mv spark-3.3.1-bin-hadoop3-scala2.13 /usr/local/spark
 ```
--Add slave-nodes in the `/usr/local/spark/conf/slaves` file on your driver node-
+-Add slave-nodes in the `/usr/local/spark/conf/workers` file on your driver node-
 
 ## 5. Install PySpark 
 
@@ -852,3 +852,4 @@ $ sudo dpkg -i scala-2.13.0.deb
 $ tar -xzvf spark-3.3.1-bin-hadoop3-scala2.13.tgz
 $ sudo mv spark-3.3.1-bin-hadoop3-scala2.13 /usr/local/spark
 ```
+Add worker-nodes in the `/usr/local/spark/conf/workers` file on your driver node
