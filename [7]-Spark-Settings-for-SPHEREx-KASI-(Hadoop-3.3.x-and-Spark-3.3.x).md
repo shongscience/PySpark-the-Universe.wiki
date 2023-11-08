@@ -853,3 +853,14 @@ $ tar -xzvf spark-3.3.1-bin-hadoop3-scala2.13.tgz
 $ sudo mv spark-3.3.1-bin-hadoop3-scala2.13 /usr/local/spark
 ```
 Add worker-nodes in the `/usr/local/spark/conf/workers` file on your driver node
+
+
+### 13.5 Install Python3 and PIP 
+check the python3 version and its symbolic link 
+
+```
+shong@spark00:~$ ls /usr/bin/python*
+/usr/bin/python3  /usr/bin/python3-config  /usr/bin/python3.8  /usr/bin/python3.8-config
+```
+
+then, pip install for pyarrow, numpy, astropy, and pyspark for specific versions. 
