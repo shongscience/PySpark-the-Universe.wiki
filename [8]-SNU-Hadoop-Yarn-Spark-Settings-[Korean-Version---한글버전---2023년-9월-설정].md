@@ -361,3 +361,5 @@ $ hadoop fs -mkdir /misc
 이런식으로 hadoop fs -ls hadoop fs -put 등등을 쓰시면 됩니다. hadoop fs 명령을 너무 자주 쓰다보니 저는 alias hfs='hadoop fs'  이거 만들어서 hfs 로 줄여서 씁니다.
 
 그리고 hadoop 관련 메뉴얼은 hadoop cheat sheet 이라고 구글링 하시면 1페이지 짜리 메뉴얼 많이 나올겁니다. 
+
+## [3] Scala, Spark, Yarn은 SPHEREx 문서 참조 
