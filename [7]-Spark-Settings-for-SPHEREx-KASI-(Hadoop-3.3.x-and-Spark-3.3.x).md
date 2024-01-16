@@ -870,4 +870,9 @@ then, pip install for pyarrow, numpy, astropy, and pyspark for specific versions
 
 ### 14.1 Basic Settings 
 
+* edit `/etc/hosts`
 * Passwordless Access
+* `scp` files on `downloads` 
+
+
+
