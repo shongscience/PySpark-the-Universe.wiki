@@ -870,9 +870,39 @@ then, pip install for pyarrow, numpy, astropy, and pyspark for specific versions
 
 ### 14.1 Basic Settings 
 
+* `apt` install basic packages, such as `vim`, `git`, `build-essential`, java-related packages and etc. 
 * edit `/etc/hosts`
 * Passwordless Access
 * `scp` files on `downloads` 
 
+```
+shong@spark00:~/downloads$ scp /home/shong/downloads/hadoop-3.3.4.tar.gz shong@spark10:/home/shong/Downloads
+shong@spark00:~/downloads$ scp /home/shong/downloads/scala-2.13.0.deb  shong@spark10:/home/shong/Downloads
+shong@spark00:~/downloads$ scp /home/shong/downloads/spark-3.3.1-bin-hadoop3-scala2.13.tgz  shong@spark10:/home/shong/Downloads
+```
 
+### 14.2 Install Hadoop  
+
+#### Copy the installing files
+```
+$ cd ~/Downloads/
+$ tar -xzvf hadoop-3.3.4.tar.gz
+$ sudo mv hadoop-3.3.4 /usr/local/hadoop
+```
+
+### Setting `JAVA_HOME`
+```
+$ readlink -f /usr/bin/java | sed "s:bin/java::"
+/usr/lib/jvm/java-11-openjdk-amd64/
+```
+
+```
+$ sudo vim /usr/local/hadoop/etc/hadoop/hadoop-env.sh
+```
+
+replace `JAVA_HOME` as below,
+```
+#export JAVA_HOME=${JAVA_HOME}
+export JAVA_HOME=$(readlink -f /usr/bin/java | sed "s:bin/java::")
+```
 
