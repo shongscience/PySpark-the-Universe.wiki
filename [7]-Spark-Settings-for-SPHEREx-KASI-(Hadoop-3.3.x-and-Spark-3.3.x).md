@@ -864,3 +864,10 @@ shong@spark00:~$ ls /usr/bin/python*
 ```
 
 then, pip install for pyarrow, numpy, astropy, and pyspark for specific versions. 
+
+
+## 14. `Secondary Name Node` for `spark10` 
+
+### 14.1 Basic Settings 
+
+* Passwordless Access
