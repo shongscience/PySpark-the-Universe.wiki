@@ -890,7 +890,7 @@ $ tar -xzvf hadoop-3.3.4.tar.gz
 $ sudo mv hadoop-3.3.4 /usr/local/hadoop
 ```
 
-### Setting `JAVA_HOME`
+#### Setting `JAVA_HOME`
 ```
 $ readlink -f /usr/bin/java | sed "s:bin/java::"
 /usr/lib/jvm/java-11-openjdk-amd64/
@@ -905,4 +905,33 @@ replace `JAVA_HOME` as below,
 #export JAVA_HOME=${JAVA_HOME}
 export JAVA_HOME=$(readlink -f /usr/bin/java | sed "s:bin/java::")
 ```
+
+#### Setting Hadoop Environment Files for `Secondary NameNode`
+edit `core-site.xml` by adding the below, 
+
+```
+<property>
+   <name>dfs.namenode.secondary.http-address</name>
+   <value>spark10:54310</value>
+</property>
+```
+
+#### Copy Hadoop Environment Files from `spark00` to `spark10`
+
+```
+shong@spark00:/usr/local/hadoop/etc/hadoop$ scp /usr/local/hadoop/etc/hadoop/core-site.xml shong@spark10:/usr/local/hadoop/etc/hadoop/
+shong@spark00:/usr/local/hadoop/etc/hadoop$ scp /usr/local/hadoop/etc/hadoop/hdfs-site.xml shong@spark10:/usr/local/hadoop/etc/hadoop/
+shong@spark00:/usr/local/hadoop/etc/hadoop$ scp /usr/local/hadoop/etc/hadoop/mapred-site.xml shong@spark10:/usr/local/hadoop/etc/hadoop/
+shong@spark00:/usr/local/hadoop/etc/hadoop$ scp /usr/local/hadoop/etc/hadoop/yarn-site.xml shong@spark10:/usr/local/hadoop/etc/hadoop/
+shong@spark00:/usr/local/hadoop/etc/hadoop$ scp /usr/local/hadoop/etc/hadoop/workers shong@spark10:/usr/local/hadoop/etc/hadoop/
+```
+
+#### Copy the new `hdfs-site.xml` from `spark00` to all worker nodes
+
+```
+shong@spark00:/usr/local/hadoop/etc/hadoop$ scp /usr/local/hadoop/etc/hadoop/hdfs-site.xml shong@spark01:/usr/local/hadoop/etc/hadoop/
+shong@spark00:/usr/local/hadoop/etc/hadoop$ scp /usr/local/hadoop/etc/hadoop/hdfs-site.xml shong@spark02:/usr/local/hadoop/etc/hadoop/
+...
+```
+
 
