@@ -934,4 +934,4 @@ shong@spark00:/usr/local/hadoop/etc/hadoop$ scp /usr/local/hadoop/etc/hadoop/hdf
 ...
 ```
 
-
+** It seems working without any issue, after restaring hadoop and yarn **
